@@ -256,6 +256,17 @@
    "version": 2,
    "file": "posts/nibtera-taxi.png",
    "status": "awaiting_review"
+  },
+  "nibtera-online-sofa": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ንብተራ ኦንላይን / የብልህዎች ምርጫ!",
+   "source": "source/nibtera-online-sofa.html",
+   "image": "posts/nibtera-online-sofa.png",
+   "inspo": "Talabat sofa ad supplied by Bamlak (Dec 1)",
+   "feedback_log": [
+    "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA 'ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code"
+   ]
   }
  },
  "standing_rules": [
@@ -378,6 +389,14 @@
    "support": "plain tagline + badges under headline",
    "bg": "full photo (taxi interior)",
    "footer": "yellow rounded pill with brown outline"
+  },
+  "nibtera-online-sofa": {
+   "headline": "top-centre: yellow rounded pill tagline (slightly tilted) + 2 stacked lines cream + yellow",
+   "subject": "top-down honey sofa with gold phone showing exact NIBtera Online home screen, lower-right",
+   "support": "plain CTA + App Store / Google Play badges bottom-left",
+   "bg": "solid chocolate brown with faint honeycomb",
+   "footer": "cream card with yellow outline, brown pieces",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
