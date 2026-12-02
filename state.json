@@ -282,14 +282,15 @@
   },
   "nibtera-pos": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ንብ ፖስ / ምቹ! አስተማማኝ! ፈጣን!",
-   "source": "source/nibtera-pos.html",
-   "image": "posts/nibtera-pos.png",
+   "source": "source/nibtera-pos2.html",
+   "image": "posts/nibtera-pos2.png",
    "inspo": "Maysarah payment-methods post (hands passing card to POS) supplied by Bamlak (Dec 2)",
    "service_source": "Bamlak supplied the service (NIBtera POS), taglines, inspo, POS, Platinum card and hand references (Miro/Pinterest steps replaced)",
    "feedback_log": [
-    "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre"
+    "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre",
+    "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval."
    ]
   }
  },
@@ -432,9 +433,9 @@
   },
   "nibtera-pos": {
    "headline": "bottom-centre single line, brown + yellow (brown shadow), 150px",
-   "subject": "ChatGPT full-bleed scene: two hands, POS left, card right, centred, honey ribbon",
+   "subject": "ChatGPT full-bleed scene: woman's hand holding POS left, Ethiopian man's hand in brown sleeve holding card right, honey ribbon",
    "support": "three glass tiles in an arc at top with icons (ምቹ! / አስተማማኝ! / ፈጣን!)",
-   "bg": "full photo, soft cream studio gradient",
+   "bg": "full photo, ChatGPT honeycomb (large pale cream/yellow hexes, white outlines) on cream gradient",
    "footer": "brown rounded pill with yellow outline, honey pieces",
    "logos": "NIB white pill left, NIBtera POS white pill right"
   }
