@@ -268,6 +268,17 @@
     "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA 'ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code",
     "v2 (Bamlak, Dec 2): headline spelling changed from የብልህዎች to የብልሆች"
    ]
+  },
+  "nibtera-askuala": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "የትምህርት ቤት ክፍያ በስልክ!",
+   "source": "source/nibtera-askuala.html",
+   "image": "posts/nibtera-askuala.png",
+   "service_source": "Miro 'This week contents' list (Month 10): NIBtera Askuala = pay school fees (confirmed by Bamlak)",
+   "feedback_log": [
+    "v1: Askuala post; Pinterest + ChatGPT steps skipped (Chrome not connected, Bamlak chose to build from NIB assets); real Mini Apps screen on gold phone with NIBASKUALA tile highlighted; no model photo"
+   ]
   }
  },
  "standing_rules": [
@@ -397,6 +408,14 @@
    "support": "plain CTA + App Store / Google Play badges bottom-left",
    "bg": "solid chocolate brown with faint honeycomb",
    "footer": "cream card with yellow outline, brown pieces",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-askuala": {
+   "headline": "right-aligned, 3 lines brown + outlined yellow, bottom-right of centre",
+   "subject": "large tilted gold phone left with real Mini Apps screen, NIBASKUALA tile ringed",
+   "support": "Askuala logo in white pill under headline, graduation cap, coins, book stack, CTA + badges right",
+   "bg": "cream honeycomb + big yellow circle",
+   "footer": "full-width yellow band with brown pieces",
    "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
