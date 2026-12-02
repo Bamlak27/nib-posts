@@ -22,16 +22,12 @@ out=scene*(1-a)+w[...,:3]*a
 # card
 card=np.array(Image.open('source/card_platinum_src.png').convert('RGBA'))
 Hc=np.load('work/pos/H_card.npy'); wc=warp(card,Hc); ac=wc[...,3]/255.0
-# thumb occlusion: dark brown skin pixels right of the card text, from the ORIGINAL scene
-tb=[int(v) for v in os.environ.get('THUMB','858,520,915,650').split(',')]
-r,g,b=[scene[...,i] for i in range(3)]
-sk=(r<float(os.environ.get('RMAX','190')))&(b<135)&((r-b)>25)
-box=np.zeros((H0,W0),bool); box[tb[1]:tb[3],tb[0]:tb[2]]=True
-sk&=box; sk=ndi.binary_closing(sk,np.ones((5,5))); sk=ndi.binary_fill_holes(sk)
-lab,n=ndi.label(sk); 
-if n: sizes=ndi.sum(sk,lab,range(1,n+1)); sk=lab==(1+int(np.argmax(sizes)))
-Image.fromarray((sk*255).astype(np.uint8)).save('work/pos/thumb_mask.png')
-f=ndi.gaussian_filter(sk.astype(float),0.9)
+# thumb occlusion: manual polygon (traced on 5x view), from the ORIGINAL scene
+poly=np.array(json.loads(os.environ.get('THUMBPOLY','[[880,556.4],[896,555.2],[914,556.4],[960,558],[960,632],[926,632],[900,624],[877,614],[862,604],[856.5,588],[856,578],[862,567],[871,560]]')),np.int32)
+mk=np.zeros((H0*4,W0*4),np.uint8); cv2.fillPoly(mk,[(poly*4)],255); mk=cv2.resize(mk,(W0,H0),interpolation=cv2.INTER_AREA)
+sk=mk>127
+Image.fromarray(mk).save('work/pos/thumb_mask.png')
+f=ndi.gaussian_filter(mk.astype(float)/255,0.7)
 ac=ac*(1-f)
 out=out*(1-ac[...,None])+wc[...,:3]*ac[...,None]
 Image.fromarray(np.clip(out,0,255).astype(np.uint8)).save('source/pos_comp.png')

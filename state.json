@@ -282,15 +282,16 @@
   },
   "nibtera-pos": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "headline": "ንብ ፖስ / ምቹ! አስተማማኝ! ፈጣን!",
-   "source": "source/nibtera-pos2.html",
-   "image": "posts/nibtera-pos2.png",
+   "source": "source/nibtera-pos3.html",
+   "image": "posts/nibtera-pos3.png",
    "inspo": "Maysarah payment-methods post (hands passing card to POS) supplied by Bamlak (Dec 2)",
    "service_source": "Bamlak supplied the service (NIBtera POS), taglines, inspo, POS, Platinum card and hand references (Miro/Pinterest steps replaced)",
    "feedback_log": [
     "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre",
-    "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval."
+    "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval.",
+    "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval."
    ]
   }
  },
