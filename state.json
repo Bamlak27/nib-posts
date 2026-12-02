@@ -259,13 +259,14 @@
   },
   "nibtera-online-sofa": {
    "status": "awaiting_review",
-   "version": 1,
-   "headline": "ንብተራ ኦንላይን / የብልህዎች ምርጫ!",
+   "version": 2,
+   "headline": "ንብተራ ኦንላይን / የብልሆች ምርጫ!",
    "source": "source/nibtera-online-sofa.html",
    "image": "posts/nibtera-online-sofa.png",
    "inspo": "Talabat sofa ad supplied by Bamlak (Dec 1)",
    "feedback_log": [
-    "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA 'ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code"
+    "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA 'ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code",
+    "v2 (Bamlak, Dec 2): headline spelling changed from የብልህዎች to የብልሆች"
    ]
   }
  },
