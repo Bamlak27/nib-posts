@@ -295,21 +295,23 @@
    ]
   },
   "nibtera-vcard-jumma": {
-   "version": 1,
+   "version": 2,
    "file": "posts/nibtera-vcard-jumma.png",
    "source": "source/nibtera-vcard-jumma.html",
    "status": "awaiting_review",
    "feedback_log": [
-    "v1: Jumma virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)"
+    "v1: Jumma virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
+    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday"
    ]
   },
   "nibtera-vcard-sunday": {
-   "version": 1,
+   "version": 2,
    "file": "posts/nibtera-vcard-sunday.png",
    "source": "source/nibtera-vcard-sunday.html",
    "status": "awaiting_review",
    "feedback_log": [
-    "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)"
+    "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
+    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday"
    ]
   }
  },

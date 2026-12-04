@@ -59,8 +59,8 @@ svg.bg{{position:absolute;left:0;top:0}}
 h1{{position:absolute;left:62px;top:{300 if k=="jumma" else 238}px;font-family:NokiaB;font-weight:400;font-size:{v["fs"]}px;line-height:1.0;white-space:nowrap}}
 h1 span{{display:block}}
 h1 .ha{{color:{v["c1"]};-webkit-text-stroke:6px {v["c1"]}}}
-h1 .hb{{color:{v["c2"]};-webkit-text-stroke:6px {v["c2"]};text-shadow:0 7px 0 {v["sh"]}}}{'h1 .hb{paint-order:stroke fill;-webkit-text-stroke:12px #8a4d1f;text-shadow:0 7px 0 rgba(138,77,31,.35)}' if k=='sunday' else ''}
-.pill{{position:absolute;left:62px;font-family:NokiaB;font-size:58px;color:{v["pilltx"]};background:{v["pillbg"]};border-radius:999px;padding:12px 38px 16px;transform:rotate(-5deg);transform-origin:0 50%;-webkit-text-stroke:1.2px {v["pilltx"]};box-shadow:0 10px 22px rgba(0,0,0,.18);white-space:nowrap}}
+h1 .hb{{color:{v["c2"]};-webkit-text-stroke:{"0" if k=="sunday" else "6px"} {v["c2"]};text-shadow:0 7px 0 {v["sh"]}}}
+.pill{{position:absolute;left:62px;font-family:NokiaB;font-size:58px;color:{v["pilltx"]};background:{v["pillbg"]};border-radius:999px;padding:12px 38px 16px;-webkit-text-stroke:1.2px {v["pilltx"]};box-shadow:0 10px 22px rgba(0,0,0,.18);white-space:nowrap}}
 .cta{{position:absolute;left:66px;width:620px}}
 .cta p{{font-family:NokiaB;font-size:30px;line-height:1.2;color:{v["ctac"]};-webkit-text-stroke:.7px {v["ctac"]};margin-bottom:14px}}
 .bd{{display:flex;gap:10px}}.b{{position:relative;width:151px;height:45px;border-radius:8px;background:#000;border:1.3px solid #8f8f8f;color:#fff}}.b svg{{position:absolute}}.b .t1{{white-space:nowrap;position:absolute;font-size:8.4px;letter-spacing:.02em;line-height:1}}.b .t2{{white-space:nowrap;position:absolute;font-size:18.5px;font-weight:600;letter-spacing:-.02em;line-height:1}}
