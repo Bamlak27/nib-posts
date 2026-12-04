@@ -293,6 +293,24 @@
     "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval.",
     "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval."
    ]
+  },
+  "nibtera-vcard-jumma": {
+   "version": 1,
+   "file": "posts/nibtera-vcard-jumma.png",
+   "source": "source/nibtera-vcard-jumma.html",
+   "status": "awaiting_review",
+   "feedback_log": [
+    "v1: Jumma virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)"
+   ]
+  },
+  "nibtera-vcard-sunday": {
+   "version": 1,
+   "file": "posts/nibtera-vcard-sunday.png",
+   "source": "source/nibtera-vcard-sunday.html",
+   "status": "awaiting_review",
+   "feedback_log": [
+    "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)"
+   ]
   }
  },
  "standing_rules": [
@@ -439,6 +457,22 @@
    "bg": "full photo, ChatGPT honeycomb (large pale cream/yellow hexes, white outlines) on cream gradient",
    "footer": "brown rounded pill with yellow outline, honey pieces",
    "logos": "NIB white pill left, NIBtera POS white pill right"
+  },
+  "nibtera-vcard-jumma": {
+   "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
+   "subject": "CSS phone mockup right, tilted -7deg, exact NIB Virtual Card screen, no people/hands",
+   "support": "plain CTA + store badges bottom-left",
+   "bg": "cream with faint green geometric star pattern + pale green circle",
+   "footer": "full-width green band, gold pieces",
+   "logos": "NIB plain left, Nib Halal plain right"
+  },
+  "nibtera-vcard-sunday": {
+   "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
+   "subject": "CSS phone mockup right, tilted -7deg, exact NIB Virtual Card screen, no people/hands",
+   "support": "plain CTA + store badges bottom-left",
+   "bg": "cream honeycomb + big yellow circle",
+   "footer": "full-width brown band, honey pieces",
+   "logos": "NIB plain left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
