@@ -305,7 +305,7 @@
    ]
   },
   "nibtera-vcard-sunday": {
-   "version": 3,
+   "version": 4,
    "file": "posts/nibtera-vcard-sunday.png",
    "source": "source/nibtera-vcard-sunday.html",
    "status": "awaiting_review",
@@ -506,6 +506,7 @@
   "Bamlak Nov 26: faces must look exactly like his reference (neat-beard man, ponytail woman); notes small (a bit bigger than coins), placed exactly like the inspo coins",
   "Nov 26: balcony phone concept rejected; new taxi POV design, no models",
   "Nov 26: taxi v1 liked; remove honeycomb seat pattern, headline -> \"በሰልክ ቁጥር ገንዘቦን የላኩ\" (typed exactly)",
-  "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head"
+  "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
+  "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower"
  ]
 }

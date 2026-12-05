@@ -59,8 +59,8 @@ h1 .hb{{color:#fdb913;text-shadow:0 5px 0 rgba(138,77,31,.32)}}
 {foot}
 <script>
 document.fonts.ready.then(()=>{{const h=document.getElementById('h'),p=document.getElementById('pill'),c=document.getElementById('cta');
-const top0=150,bot0=1150-26;const hh=h.offsetHeight,ph=p.offsetHeight,ch=c.offsetHeight,g1=28,g2=46;
-const tot=hh+g1+ph+g2+ch;let y=top0+(bot0-top0-tot)/2;h.style.top=y+'px';y+=hh+g1;p.style.top=y+'px';y+=ph+g2;c.style.top=y+'px';}});
+const top0=150,bot0=1150-26;const hh=h.offsetHeight,ph=p.offsetHeight,ch=c.offsetHeight,g1=28,g2=46,G1=70,G2=84;
+const tot=hh+g1+ph+g2+ch;let y=top0+(bot0-top0-tot)/2;h.style.top=y+'px';y+=hh+G1;p.style.top=y+'px';y+=ph+G2;c.style.top=y+'px';}});
 </script>'''
 open('source/nibtera-vcard-sunday.html','w',encoding='utf-8').write(html)
 print('ok')
