@@ -317,8 +317,8 @@
   },
   "nibtera-qr-boutique": {
    "status": "awaiting_review",
-   "version": 4,
-   "headline": "በንብ 'QR'ያገበያዩ! / የ5% ተመላሽ ያግኙ",
+   "version": 5,
+   "headline": "በንብ 'QR'ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-boutique.html",
    "image": "posts/nibtera-qr-boutique.png",
    "service_source": "Bamlak supplied the scene (woman holding NIB EthQR stand in a perfume boutique) and both taglines; Miro/Pinterest/ChatGPT steps replaced by his supplied image",
@@ -326,7 +326,8 @@
     "v1: full-bleed boutique photo unchanged, headline right-aligned top-right (white + honey 'QR') on soft brown scrim, honey pill 5% tagline under it, floating yellow pill footer with white outline and brown pieces, NIB white pill left, NIBtera QR white pill right",
     "v2 (Bamlak): base image swapped to new boutique photo (woman in honey polo + brown apron at counter with QR stand); headline 80px moved up to clear her hair, 5% pill narrowed (34px) and raised; everything else unchanged",
     "v3 (Bamlak): taglines larger and split either side of her: headline left (104px, 2 lines white + honey 'QR', brown scrim moved left), 5% pill right under the NIBtera QR logo (42px), level with headline line 1",
-    "v4 (Bamlak): both taglines placed lower: headline top 146->222 (98px), 5% pill 150->300 (39px) beside her face; scrim lowered to match"
+    "v4 (Bamlak): both taglines placed lower: headline top 146->222 (98px), 5% pill 150->300 (39px) beside her face; scrim lowered to match",
+    "v5 (Bamlak): base image changed to café scene (waitress shows QR stand, customer scans with phone); tagline ተመላሽ->ጉርሻ with ! added; second tagline now directly beneath the headline as a brown pill with honey outline and a large honey '5%'; headline one line top-centre-right; download line + store badges added under it (phone in scene)"
    ]
   }
  },
@@ -492,9 +493,9 @@
    "logos": "NIB plain left, NIBtera Online white pill right"
   },
   "nibtera-qr-boutique": {
-   "headline": "split: headline left 2 lines white + honey on scrim, honey pill tagline right of her head under the product logo",
-   "subject": "supplied full-bleed boutique photo, woman in honey polo + brown apron behind counter holding QR stand",
-   "support": "honey pill tagline only",
+   "headline": "top-centre-right single line white + honey 'QR', brown pill with big honey 5% beneath",
+   "subject": "supplied full-bleed café scene: waitress left with QR stand, customer right scanning with phone",
+   "support": "download line + store badges under the pill",
    "bg": "full photo with local brown scrim",
    "footer": "floating yellow rounded pill with white outline, brown pieces",
    "logos": "NIB white pill left, NIBtera QR white pill right"
