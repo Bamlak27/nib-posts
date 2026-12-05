@@ -305,13 +305,14 @@
    ]
   },
   "nibtera-vcard-sunday": {
-   "version": 2,
+   "version": 3,
    "file": "posts/nibtera-vcard-sunday.png",
    "source": "source/nibtera-vcard-sunday.html",
    "status": "awaiting_review",
    "feedback_log": [
     "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
-    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday"
+    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday",
+    "v3 (Bamlak: quality low, font too big): rebuilt with real gold phone photo (reflection plate removed, phone_gold_clean.png) holding the exact Virtual Card screenshot at native-ish scale, embossed shaded honeycomb + glowing yellow disc + soft vignette, headline 176->124px, pill 58->42px, CTA 30->28px, left column vertically centred; generator work/vc_sunday_v3.py"
    ]
   },
   "nibtera-qr-boutique": {
@@ -484,7 +485,7 @@
   },
   "nibtera-vcard-sunday": {
    "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
-   "subject": "CSS phone mockup right, tilted -7deg, exact NIB Virtual Card screen, no people/hands",
+   "subject": "real gold phone photo right, tilted -7deg, exact NIB Virtual Card screen, on glowing yellow disc",
    "support": "plain CTA + store badges bottom-left",
    "bg": "cream honeycomb + big yellow circle",
    "footer": "full-width brown band, honey pieces",
