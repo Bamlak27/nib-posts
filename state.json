@@ -305,7 +305,7 @@
    ]
   },
   "nibtera-vcard-sunday": {
-   "version": 4,
+   "version": 5,
    "file": "posts/nibtera-vcard-sunday.png",
    "source": "source/nibtera-vcard-sunday.html",
    "status": "awaiting_review",
@@ -507,6 +507,7 @@
   "Nov 26: balcony phone concept rejected; new taxi POV design, no models",
   "Nov 26: taxi v1 liked; remove honeycomb seat pattern, headline -> \"በሰልክ ቁጥር ገንዘቦን የላኩ\" (typed exactly)",
   "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
-  "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower"
+  "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
+  "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render"
  ]
 }
