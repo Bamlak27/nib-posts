@@ -1,0 +1,26 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#2a1a0e}
+.bg{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.scrim{position:absolute;left:0;top:0;width:1254px;height:1254px;background:radial-gradient(ellipse 470px 360px at 1060px 340px,rgba(52,26,8,.74) 0%,rgba(52,26,8,.52) 50%,rgba(52,26,8,0) 100%)}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.3);display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.3);display:flex;align-items:center}.pill img{height:68px;display:block}
+h1{position:absolute;right:62px;top:190px;text-align:right;font-family:NokiaB;font-weight:400;font-size:84px;line-height:1.08;color:#fff;-webkit-text-stroke:3px #fff;text-shadow:0 4px 16px rgba(40,18,4,.6);white-space:nowrap}
+h1 .y{color:#fdb913;-webkit-text-stroke:3px #fdb913}
+.rib{position:absolute;right:66px;top:418px;background:#fdb913;color:#6e3a14;font-family:NokiaB;font-size:38px;line-height:1;-webkit-text-stroke:1.3px #6e3a14;padding:12px 38px 14px;border-radius:999px;box-shadow:0 6px 18px rgba(40,18,4,.4)}
+.foot{position:absolute;left:44px;right:44px;bottom:26px;height:100px;background:#fdb913;border:3px solid #fff;border-radius:999px;box-shadow:0 10px 26px rgba(40,18,4,.4)}.foot img{position:absolute;display:block}
+</style>
+<img class="bg" src="photo_qr_boutique.png"><div class="scrim"></div>
+<div class="lg"><img src="logo3.png"></div>
+<div class="pill"><img src="nt_qr.png"></div>
+<h1>በንብ <span class="y">'QR'</span><br>ያገበያዩ!</h1>
+<div class="rib">የ5% ተመላሽ ያግኙ</div>
+<div class="foot" id="foot"><img id="f1" src="b_soc.png"><img id="f2" src="b_qr.png"><img id="f3" src="b_hot.png"><img id="f4" src="b_sig.png"></div>
+<script>
+const F=document.getElementById('foot'),W=F.clientWidth,H=F.clientHeight,M=46;
+const it=[['f1',1776,580,70],['f2',1972,609,62],['f3',1873,503,56],['f4',1352,761,110]];
+const ws=it.map(i=>i[1]/i[2]*i[3]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
+it.forEach((i,k)=>{const e=document.getElementById(i[0]);e.style.width=ws[k]+'px';e.style.height=i[3]+'px';e.style.left=x+'px';
+ e.style.top=(i[0]=='f4'?H-i[3]-16:(H-i[3])/2)+'px';x+=ws[k]+gap});
+</script>
