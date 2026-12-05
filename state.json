@@ -316,7 +316,7 @@
   },
   "nibtera-qr-boutique": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "headline": "በንብ 'QR'ያገበያዩ! / የ5% ተመላሽ ያግኙ",
    "source": "source/nibtera-qr-boutique.html",
    "image": "posts/nibtera-qr-boutique.png",
@@ -324,7 +324,8 @@
    "feedback_log": [
     "v1: full-bleed boutique photo unchanged, headline right-aligned top-right (white + honey 'QR') on soft brown scrim, honey pill 5% tagline under it, floating yellow pill footer with white outline and brown pieces, NIB white pill left, NIBtera QR white pill right",
     "v2 (Bamlak): base image swapped to new boutique photo (woman in honey polo + brown apron at counter with QR stand); headline 80px moved up to clear her hair, 5% pill narrowed (34px) and raised; everything else unchanged",
-    "v3 (Bamlak): taglines larger and split either side of her: headline left (104px, 2 lines white + honey 'QR', brown scrim moved left), 5% pill right under the NIBtera QR logo (42px), level with headline line 1"
+    "v3 (Bamlak): taglines larger and split either side of her: headline left (104px, 2 lines white + honey 'QR', brown scrim moved left), 5% pill right under the NIBtera QR logo (42px), level with headline line 1",
+    "v4 (Bamlak): both taglines placed lower: headline top 146->222 (98px), 5% pill 150->300 (39px) beside her face; scrim lowered to match"
    ]
   }
  },
