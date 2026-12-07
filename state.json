@@ -331,15 +331,17 @@
    ]
   },
   "nib-mastercard-paris": {
-   "version": 1,
+   "version": 2,
    "status": "awaiting_review",
-   "headline": "ዞር ብለው ይጎብኙ፣",
-   "ribbon": "እግረ መንገድዎን እሴት ያግኙ!",
+   "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣",
+   "ribbon": "ሽልማቶችን ያግኙ!",
    "source": "source/nib-mastercard-paris.html",
    "image": "posts/nib-mastercard-paris.png",
    "feedback_log": [
-    "v1 (Bamlak, Dec 7): redesign of the Paris/Eiffel Mastercard post; regenerated ChatGPT base image with NIB Female Model 2 in the original trench-coat outfit; white gradient kept; tagline + rewards strip like nib-mastercard-travel; footer = yellow band with brown left cap (like the approved Passbook post)."
-   ]
+    "v1 (Bamlak, Dec 7): redesign of the Paris/Eiffel Mastercard post; regenerated ChatGPT base image with NIB Female Model 2 in the original trench-coat outfit; white gradient kept; tagline + rewards strip like nib-mastercard-travel; footer = yellow band with brown left cap (like the approved Passbook post).",
+    "v2 (Bamlak): taglines copied from nib-mastercard-travel (headline, pill, English info box); rendered at 1654x1654 via source/render_hd.py (device scale 1654/1254)."
+   ],
+   "size": "1654x1654"
   }
  },
  "standing_rules": [
