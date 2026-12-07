@@ -342,6 +342,20 @@
     "v2 (Bamlak): taglines copied from nib-mastercard-travel (headline, pill, English info box); rendered at 1654x1654 via source/render_hd.py (device scale 1654/1254)."
    ],
    "size": "1654x1654"
+  },
+  "nib-mastercard-travel": {
+   "version": 3,
+   "status": "awaiting_review",
+   "size": "1654x1654",
+   "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣",
+   "ribbon": "ሽልማቶችን ያግኙ!",
+   "source": "source/nib-mastercard-travel.html",
+   "image": "posts/nib-mastercard-travel.png",
+   "feedback_log": [
+    "v1 (Bamlak, Dec 7): redesign of the Mastercard travel post with a regenerated ChatGPT airport image (same model, brown suit), tagline set by Bamlak, layout in style of his Mastercard rewards reference.",
+    "v2 (Bamlak): top-right \"Spend Worldwide. Get Rewarded!\" in brand yellow; sign-off in its own thin brown pill, yellow bee-line arc outside above it.",
+    "v3 (Bamlak): re-rendered at 1654x1654 (source/render_hd.py)."
+   ]
   }
  },
  "standing_rules": [
@@ -519,6 +533,14 @@
    "support": "tilted card + cream Amharic info box, rewards strip with brown tab, yellow tilted tagline top-right",
    "bg": "full-bleed photo with white gradient on left",
    "footer": "full-width yellow band, brown rounded left cap, brown pieces, bee arc above",
+   "logos": "Mastercard + NIB plain, no product logo"
+  },
+  "nib-mastercard-travel": {
+   "headline": "top-left 2 lines brown, yellow pill tagline beneath",
+   "subject": "ChatGPT airport photo, model right with phone, tote and suitcase",
+   "support": "tilted card + cream info box, rewards strip with brown tab, yellow tilted tagline top-right",
+   "bg": "full-bleed airport photo with light cream wash on left",
+   "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
    "logos": "Mastercard + NIB plain, no product logo"
   }
  },
