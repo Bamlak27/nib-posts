@@ -282,17 +282,19 @@
   },
   "nibtera-pos": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "headline": "ንብ ፖስ / ምቹ! አስተማማኝ! ፈጣን!",
-   "source": "source/nibtera-pos3.html",
-   "image": "posts/nibtera-pos3.png",
+   "source": "source/nibtera-pos4.html",
+   "image": "posts/nibtera-pos4.png",
    "inspo": "Maysarah payment-methods post (hands passing card to POS) supplied by Bamlak (Dec 2)",
    "service_source": "Bamlak supplied the service (NIBtera POS), taglines, inspo, POS, Platinum card and hand references (Miro/Pinterest steps replaced)",
    "feedback_log": [
     "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre",
     "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval.",
-    "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval."
-   ]
+    "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval.",
+    "v4 (Bamlak, Dec 7): redo at 1654 x 1645. Same design as v3; scene upscaled 1.319x and the exact POS screen + card re-composited at native scale (SC=1.318979 in work/pos/comp2.py), HTML stage scaled and cropped 4px top / 5px bottom, rendered with source/render_wh.py. v1-v3 files kept until approval."
+   ],
+   "size": "1654x1645"
   },
   "nibtera-vcard-jumma": {
    "version": 2,
