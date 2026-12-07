@@ -368,6 +368,17 @@
    "feedback_log": [
     "v1 (Bamlak, Dec 7): redesign of the airplane Mastercard post; regenerated ChatGPT cabin image with NIB Male Model 1 in the original outfit (rust linen shirt, white tee, beige trousers, white backpack); taglines, info box, rewards strip and footer same as nib-mastercard-travel; white gradient left; 1654x1654."
    ]
+  },
+  "nibtera-qr-market": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-market.html",
+   "image": "posts/nibtera-qr-market.png",
+   "service_source": "Bamlak: NIBtera QR, logos/taglines from the café post, supermarket checkout inspo he supplied",
+   "feedback_log": [
+    "v1: ChatGPT supermarket checkout (NIB Male Model 3 cashier with brown apron holding the real NIB EthQR stand, NIB Female Model 5 customer in olive hijab scanning with phone); exact stand insert overlaid in code with thumb in front; café post logos/headline/5% pill/download CTA moved to top-centre; floating yellow pill footer; 1654x1654"
+   ]
   }
  },
  "standing_rules": [
@@ -562,6 +573,14 @@
    "bg": "full-bleed cabin photo with white gradient on left",
    "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
    "logos": "Mastercard + NIB plain, no product logo"
+  },
+  "nibtera-qr-market": {
+   "headline": "top-centre single line white + honey 'QR', brown 5% pill + download CTA beneath",
+   "subject": "ChatGPT supermarket checkout: male cashier left holding QR stand, hijab customer right scanning",
+   "support": "download line + store badges",
+   "bg": "full photo with brown radial scrim behind text",
+   "footer": "floating yellow rounded pill with white outline, brown pieces",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
