@@ -384,13 +384,14 @@
    ]
   },
   "nibtera-jumma-chair": {
-   "version": 1,
-   "file": "posts/nibtera-jumma-chair.png",
-   "source": "source/nibtera-jumma-chair.html",
+   "version": 2,
+   "file": "posts/nibtera-jumma-chair2.png",
+   "source": "source/nibtera-jumma-chair2.html",
    "status": "awaiting_review",
    "size": 1654,
    "feedback_log": [
-    "v1: Jumu'ah Halal post from Bamlak-supplied chair-phone inspo; chair recoloured to Halal green, legs + phone to Halal gold, exact NIBtera Halal homepage warped onto the bent screen (status bar + plain gaps added, no UI element altered)"
+    "v1: Jumu'ah Halal post from Bamlak-supplied chair-phone inspo; chair recoloured to Halal green, legs + phone to Halal gold, exact NIBtera Halal homepage warped onto the bent screen (status bar + plain gaps added, no UI element altered)",
+    "v2 (Bamlak): phone moved left (faces into the post), taglines right-aligned on the right, crescent/star removed; chair recolour + interface regenerated in ChatGPT, wrong UI text (Send to NIB Bank, promo banner, carousel card) replaced with the exact screenshot via local homographies"
    ]
   },
   "nibtera-vcard-palm": {
@@ -607,10 +608,10 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nibtera-jumma-chair": {
-   "headline": "left, vertically centred, 2 huge stacked lines AZ ALKMAR (green + Halal gold), green pill with gold outline beneath",
-   "subject": "cut-out chair-phone right inside a pale-green mihrab arch with gold crescent+star",
-   "support": "download line + store badges lower-left",
-   "bg": "Halal-tinted honeycomb (pale green/gold hexes)",
+   "headline": "right, vertically centred, 2 huge stacked right-aligned lines AZ ALKMAR (green + Halal gold), green pill with gold outline beneath",
+   "subject": "ChatGPT chair-phone cut-out LEFT, facing right into the text, inside a pale-green mihrab arch (no crescent)",
+   "support": "download line + store badges lower-right",
+   "bg": "Halal-tinted honeycomb",
    "footer": "full-width Halal green band with gold top rule, gold pieces",
    "logos": "NIB plain left, Nib Halal plain right (restored full logo)"
   },
