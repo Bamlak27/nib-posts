@@ -408,7 +408,7 @@
     },
     "nibtera-vcard-rewards": {
       "status": "awaiting_review",
-      "version": 5,
+      "version": 6,
       "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣ / ሽልማቶችን ያግኙ!",
       "source": "source/nibtera-vcard-rewards.html",
       "image": "posts/nibtera-vcard-rewards.png",
@@ -418,7 +418,8 @@
         "v2 (Bamlak): all three cards (Virtual, World Elite, Nib Mastercard) now equal size, side by side over his palm (ChatGPT regenerated the hand empty; exact card art composited in code); top tagline lowered + enlarged (42/66px); added 'Unlock the World. Spend Globally. Get Rewarded' above the prizes box; prizes box restructured 2x2 in the freed right side",
         "v3: tagline as top-right logo; removed card shadows/effects; hi-res cards; removed yellow stroke on footer pill",
         "v4: top-right tagline smaller and angled (-5deg) like reference",
-        "v5 (director): ይዝናኑ->ይገበያዩ; 'Get Rewarded with Nib Mastercards!'; prizes much lower; virtual card shown as phone with NIB Virtual Card interface, in the middle"
+        "v5 (director): ይዝናኑ->ይገበያዩ; 'Get Rewarded with Nib Mastercards!'; prizes much lower; virtual card shown as phone with NIB Virtual Card interface, in the middle",
+        "v6 (user): phone body brand yellow"
       ]
     }
   },

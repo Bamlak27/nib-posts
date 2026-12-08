@@ -20,8 +20,9 @@ def phone(ph_w,angle=0):
     pw=int(ph_w*S); ph=int((sh+2*bz)*S)
     body=Image.new('RGBA',(pw,ph),(0,0,0,0)); d=ImageDraw.Draw(body)
     R=int(ph_w*.15*S)
-    d.rounded_rectangle((0,0,pw-1,ph-1),R,fill=(88,88,92,255))          # metal rim
-    d.rounded_rectangle((int(1.2*S),int(1.2*S),pw-1-int(1.2*S),ph-1-int(1.2*S)),R-int(1.2*S),fill=(12,12,14,255))
+    d.rounded_rectangle((0,0,pw-1,ph-1),R,fill=(190,128,8,255))          # darker honey edge
+    d.rounded_rectangle((int(1.2*S),int(1.2*S),pw-1-int(1.2*S),ph-1-int(1.2*S)),R-int(1.2*S),fill=(253,185,25,255))
+    d.rounded_rectangle((int(2.8*S),int(2.8*S),pw-1-int(2.8*S),ph-1-int(2.8*S)),R-int(2.8*S),fill=(12,12,14,255))
     scr=ui.resize((int(sw*S),int(sh*S)),Image.LANCZOS)
     scr=rounded(scr,int(ph_w*.11*S))
     body.alpha_composite(scr,(int(bz*S),int(bz*S)))
