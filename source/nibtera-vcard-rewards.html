@@ -1,0 +1,66 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+@font-face{font-family:Menbere;src:url(Menbere-VariableFont_wght.ttf);font-weight:100 900}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Poppins,Montserrat,Helvetica,Arial,sans-serif;background:#3d230e}
+.ph{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.scrim{position:absolute;right:0;top:0;width:620px;height:1254px;background:radial-gradient(ellipse 360px 600px at 70% 48%,rgba(35,17,4,.5),rgba(35,17,4,0) 78%)}
+/* logos: Mastercard + NIB in one white pill */
+.logos{position:absolute;left:62px;top:28px;height:80px;padding:0 30px 0 22px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(20,8,0,.35);display:flex;align-items:center;gap:20px}
+.mc{position:relative;width:92px;height:56px}
+.mc i{position:absolute;top:0;width:56px;height:56px;border-radius:50%}
+.mc .r{left:0;background:#eb001b}.mc .y{left:36px;background:#f79e1b}
+.mc .o{left:36px;width:20px;height:56px;border-radius:0;background:transparent;overflow:hidden}
+.mc .o::before{content:"";position:absolute;left:-36px;top:0;width:56px;height:56px;border-radius:50%;background:#ff5f00;clip-path:circle(28px at 64px 28px)}
+.div{width:3px;height:54px;background:#8a4d1f;opacity:.55;border-radius:2px}
+.logos img{height:54px;display:block}
+/* top-right tagline */
+.tr{position:absolute;right:52px;top:44px;transform:rotate(-3deg);text-align:right;color:#fdb913;font-family:Montserrat;font-weight:900;line-height:1.02;-webkit-text-stroke:1px #fdb913;text-shadow:0 2px 6px rgba(30,12,0,.7),0 0 14px rgba(30,12,0,.4)}
+.tr .a{font-size:31px;letter-spacing:.005em}.tr .b{font-size:47px}
+/* headline */
+.txt{position:absolute;right:62px;text-align:right}
+.hd{font-family:NokiaB;font-weight:400;line-height:1.08;white-space:nowrap;font-size:80px;-webkit-text-stroke:3.5px currentColor;text-shadow:0 5px 16px rgba(30,12,0,.55)}
+.hd.c{color:#fff6ed}.hd.y{color:#fdb913}
+.rib{display:inline-block;margin-top:24px;background:#fdb913;color:#7a4118;font-family:NokiaB;font-size:44px;line-height:1;-webkit-text-stroke:1.2px #7a4118;padding:13px 36px 15px;border-radius:999px;box-shadow:0 10px 24px rgba(20,8,0,.35);white-space:nowrap}
+/* cards */
+.cards{position:absolute;left:728px;top:492px;width:470px;height:190px}
+.cards img{position:absolute;width:226px;border-radius:14px;box-shadow:0 16px 30px rgba(15,6,0,.55)}
+.cards .e{left:0;top:18px;transform:rotate(-3deg)}
+.cards .m{left:244px;top:34px;transform:rotate(3deg)}
+.cap{position:absolute;font-family:Menbere;font-weight:800;font-size:17px;color:#fff6ed;text-shadow:0 2px 6px rgba(20,8,0,.7);white-space:nowrap}
+/* rewards */
+.rw{position:absolute;left:728px;top:792px;width:470px;height:168px;background:rgba(255,250,243,.93);border-radius:28px;box-shadow:0 10px 26px rgba(15,6,0,.35);display:flex;justify-content:space-around;align-items:flex-end;padding:0 8px 14px}
+.rw div{display:flex;flex-direction:column;align-items:center;color:#8a4d1f;font-weight:700;font-size:15.5px;line-height:1.2;text-align:center;white-space:nowrap;width:110px}
+.rw img{height:68px;margin-bottom:9px;mix-blend-mode:multiply}
+.tab{position:absolute;left:963px;transform:translateX(-50%);top:758px;z-index:5;background:#8a4d1f;color:#fdb913;font-family:NokiaB;font-size:30px;-webkit-text-stroke:.6px #fdb913;padding:9px 36px 11px;border-radius:999px 999px 26px 26px;line-height:1;box-shadow:0 6px 16px rgba(15,6,0,.35)}
+/* footer */
+.fb{position:absolute;left:60px;right:57px;bottom:34px;height:92px;border-radius:30px;background:#fffaf0;border:3px solid #fdb913;box-shadow:0 8px 22px rgba(20,8,0,.4)}
+.fb img{position:absolute;display:block}
+</style>
+<img class="ph" src="photo_vcard_palm.png">
+<div class="scrim"></div>
+<div class="logos"><div class="mc"><i class="r"></i><i class="y"></i><i class="o"></i></div><div class="div"></div><img src="logo3.png"></div>
+<div class="tr"><div class="a">Spend Worldwide.</div><div class="b">Get Rewarded!</div></div>
+<div class="txt" style="top:176px">
+ <div class="hd c">ድንበር ሳይገድብዎ</div>
+ <div class="hd y">ይዝናኑ፣</div>
+ <div class="rib">ሽልማቶችን ያግኙ!</div>
+</div>
+<div class="cards">
+ <img class="e" src="elite_card.png">
+ <img class="m" src="mc_card.png">
+</div>
+<div class="tab">ሽልማቶች</div>
+<div class="rw">
+ <div><img src="rw_tv.png">Samsung<br>Smart TV</div>
+ <div><img src="rw_phone.png">iPhone 17</div>
+ <div><img src="rw_watch.png">Apple Watch<br>Series</div>
+ <div><img src="rw_voucher.png">Trip Gift<br>Voucher</div>
+</div>
+<div class="fb">
+<img src="b_soc.png" style="left:54.9px;top:12px;height:62px">
+<img src="b_qr.png" style="left:299.6px;top:15px;height:56px">
+<img src="b_hot.png" style="left:535.8px;top:16px;height:54px">
+<div style="position:absolute;left:791.8px;top:-89px;width:285px;height:86px;overflow:hidden"><img src="c_sig.png" style="left:0;top:0;height:160px"></div>
+<div style="position:absolute;left:791.8px;top:-3px;width:285px;height:80px;overflow:hidden"><img src="b_sig.png" style="left:0;top:-86px;height:160px"></div>
+</div>

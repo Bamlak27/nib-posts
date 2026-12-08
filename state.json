@@ -405,6 +405,17 @@
     "v1: recreated Bamlak's inspo: NIB Male Model 1 (ChatGPT scene, face unchanged, brown tee, warm brown studio) with the exact NIB Virtual Card overlaid in code floating over his palm; headline ካርድዎ በእጅዎ!, pill ዓለም አቀፍ ግብይት በቀላሉ!, download CTA + badges; NIBtera Virtual Card logo top-right; 1654px",
     "v2 (Bamlak): top-right logo -> NIBtera Online; world-map pattern added to brown bg (ChatGPT); t-shirt changed to honey yellow; CTA line + store badges moved much lower with clear gap below the pill tagline"
    ]
+  },
+  "nibtera-vcard-rewards": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣ / ሽልማቶችን ያግኙ!",
+   "source": "source/nibtera-vcard-rewards.html",
+   "image": "posts/nibtera-vcard-rewards.png",
+   "service_source": "Bamlak (Dec 8): redesign of the NIB Virtual Card palm post + World Elite and Nib Mastercard cards, rewards concept from the Paris Mastercard post",
+   "feedback_log": [
+    "v1: same model/bg/pose as nibtera-vcard-palm v2; Mastercard + NIB logo (white pill) top-left, 'Spend Worldwide. Get Rewarded!' top-right, headline/pill from Paris post; World Elite (Bamlak-supplied flat card) + Nib Mastercard added on the right; prizes strip (TV, iPhone 17, Apple Watch, Trip Gift Voucher); CTA/badges dropped (no phone); 1654px"
+   ]
   }
  },
  "standing_rules": [
@@ -623,6 +634,14 @@
    "bg": "full photo, warm deep-brown studio gradient with faint world-map continents and honey rim glow",
    "footer": "floating cream card with yellow outline, brown pieces, honey bee arc above",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-vcard-rewards": {
+   "headline": "right column, 2 lines cream + yellow, yellow pill beneath",
+   "subject": "same ChatGPT studio shot, man left, exact virtual card floating over palm",
+   "support": "Elite + Nib Mastercard tilted cards, prizes strip with brown tab",
+   "bg": "full photo, brown studio with faint world map",
+   "footer": "cream card with yellow outline, brown pieces, honey bee arc above",
+   "logos": "Mastercard + NIB in one white pill left, tilted yellow tagline right, no product logo"
   }
  },
  "feedback_log": [
