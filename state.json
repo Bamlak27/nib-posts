@@ -408,13 +408,14 @@
   },
   "nibtera-vcard-rewards": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣ / ሽልማቶችን ያግኙ!",
    "source": "source/nibtera-vcard-rewards.html",
    "image": "posts/nibtera-vcard-rewards.png",
    "service_source": "Bamlak (Dec 8): redesign of the NIB Virtual Card palm post + World Elite and Nib Mastercard cards, rewards concept from the Paris Mastercard post",
    "feedback_log": [
-    "v1: same model/bg/pose as nibtera-vcard-palm v2; Mastercard + NIB logo (white pill) top-left, 'Spend Worldwide. Get Rewarded!' top-right, headline/pill from Paris post; World Elite (Bamlak-supplied flat card) + Nib Mastercard added on the right; prizes strip (TV, iPhone 17, Apple Watch, Trip Gift Voucher); CTA/badges dropped (no phone); 1654px"
+    "v1: same model/bg/pose as nibtera-vcard-palm v2; Mastercard + NIB logo (white pill) top-left, 'Spend Worldwide. Get Rewarded!' top-right, headline/pill from Paris post; World Elite (Bamlak-supplied flat card) + Nib Mastercard added on the right; prizes strip (TV, iPhone 17, Apple Watch, Trip Gift Voucher); CTA/badges dropped (no phone); 1654px",
+    "v2 (Bamlak): all three cards (Virtual, World Elite, Nib Mastercard) now equal size, side by side over his palm (ChatGPT regenerated the hand empty; exact card art composited in code); top tagline lowered + enlarged (42/66px); added 'Unlock the World. Spend Globally. Get Rewarded' above the prizes box; prizes box restructured 2x2 in the freed right side"
    ]
   }
  },
@@ -638,7 +639,7 @@
   "nibtera-vcard-rewards": {
    "headline": "right column, 2 lines cream + yellow, yellow pill beneath",
    "subject": "same ChatGPT studio shot, man left, exact virtual card floating over palm",
-   "support": "Elite + Nib Mastercard tilted cards, prizes strip with brown tab",
+   "support": "three equal cards (Virtual, World Elite, Nib Mastercard) over his palm; English tagline + 2x2 prizes box with brown tab on the right",
    "bg": "full photo, brown studio with faint world map",
    "footer": "cream card with yellow outline, brown pieces, honey bee arc above",
    "logos": "Mastercard + NIB in one white pill left, tilted yellow tagline right, no product logo"
