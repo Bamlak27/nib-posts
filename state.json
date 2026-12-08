@@ -382,6 +382,16 @@
     "v1: ChatGPT supermarket checkout (NIB Male Model 3 cashier with brown apron holding the real NIB EthQR stand, NIB Female Model 5 customer in olive hijab scanning with phone); exact stand insert overlaid in code with thumb in front; café post logos/headline/5% pill/download CTA moved to top-centre; floating yellow pill footer; 1654x1654",
     "v2 (Bamlak): his supplied base image (cashier in beige shirt + brown apron, woman with curly hair, yellow scarf, tan bag); QR stand insert replaced in code with the real NIB EthQR artwork, thumb kept in front; download line + badges moved off the tagline stack into a translucent brown card mid-scene between the two faces"
    ]
+  },
+  "nibtera-jumma-chair": {
+   "version": 1,
+   "file": "posts/nibtera-jumma-chair.png",
+   "source": "source/nibtera-jumma-chair.html",
+   "status": "awaiting_review",
+   "size": 1654,
+   "feedback_log": [
+    "v1: Jumu'ah Halal post from Bamlak-supplied chair-phone inspo; chair recoloured to Halal green, legs + phone to Halal gold, exact NIBtera Halal homepage warped onto the bent screen (status bar + plain gaps added, no UI element altered)"
+   ]
   }
  },
  "standing_rules": [
@@ -584,6 +594,14 @@
    "bg": "full photo with brown radial scrim behind text",
    "footer": "floating yellow rounded pill with white outline, brown pieces",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-jumma-chair": {
+   "headline": "left, vertically centred, 2 huge stacked lines AZ ALKMAR (green + Halal gold), green pill with gold outline beneath",
+   "subject": "cut-out chair-phone right inside a pale-green mihrab arch with gold crescent+star",
+   "support": "download line + store badges lower-left",
+   "bg": "Halal-tinted honeycomb (pale green/gold hexes)",
+   "footer": "full-width Halal green band with gold top rule, gold pieces",
+   "logos": "NIB plain left, Nib Halal plain right (restored full logo)"
   }
  },
  "feedback_log": [
