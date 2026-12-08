@@ -396,13 +396,14 @@
   },
   "nibtera-vcard-palm": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ካርድዎ በእጅዎ!",
    "source": "source/nibtera-vcard-palm.html",
    "image": "posts/nibtera-vcard-palm.png",
    "service_source": "Requested by Bamlak (Dec 8): NIB Virtual Card, inspo supplied (floating glass Instagram panel over palm)",
    "feedback_log": [
-    "v1: recreated Bamlak's inspo: NIB Male Model 1 (ChatGPT scene, face unchanged, brown tee, warm brown studio) with the exact NIB Virtual Card overlaid in code floating over his palm; headline ካርድዎ በእጅዎ!, pill ዓለም አቀፍ ግብይት በቀላሉ!, download CTA + badges; NIBtera Virtual Card logo top-right; 1654px"
+    "v1: recreated Bamlak's inspo: NIB Male Model 1 (ChatGPT scene, face unchanged, brown tee, warm brown studio) with the exact NIB Virtual Card overlaid in code floating over his palm; headline ካርድዎ በእጅዎ!, pill ዓለም አቀፍ ግብይት በቀላሉ!, download CTA + badges; NIBtera Virtual Card logo top-right; 1654px",
+    "v2 (Bamlak): top-right logo -> NIBtera Online; world-map pattern added to brown bg (ChatGPT); t-shirt changed to honey yellow; CTA line + store badges moved much lower with clear gap below the pill tagline"
    ]
   }
  },
@@ -619,9 +620,9 @@
    "headline": "right-aligned mid-right, 2 stacked lines yellow + cream on dark photo, yellow pill tagline beneath",
    "subject": "ChatGPT full-bleed studio shot, man left-centre, exact virtual card floating over open palm (inspo recreation)",
    "support": "download line + store badges right-aligned under the pill",
-   "bg": "full photo, warm deep-brown studio gradient with honey rim glow",
+   "bg": "full photo, warm deep-brown studio gradient with faint world-map continents and honey rim glow",
    "footer": "floating cream card with yellow outline, brown pieces, honey bee arc above",
-   "logos": "NIB white pill left, NIBtera Virtual Card white pill right"
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
