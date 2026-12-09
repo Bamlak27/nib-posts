@@ -494,9 +494,9 @@
   },
   "nib-mastercard-bags": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
-   "source": "source/nib-mastercard-bags.html",
+   "source": "source/nib-mastercard-bags3.html",
    "image": "posts/nib-mastercard-bags.png",
    "size": 1654,
    "service_source": "Bamlak (Dec 9): Nib Mastercard, taglines/logos/prizes/positions from nibtera-vcard-rewards v6, inspo = hand with shopping bags",
@@ -507,7 +507,7 @@
     "page_id": "PBQ4sDPdyFnphcBG",
     "page_number": 56
    },
-   "file": "posts/nib-mastercard-bags2.png"
+   "file": "posts/nib-mastercard-bags3.png"
   }
  },
  "standing_rules": [
@@ -769,11 +769,11 @@
   },
   "nib-mastercard-bags": {
    "headline": "top-left, 2 stacked lines cream + honey with brown offset shadow, honey swallow-tail ribbon beneath",
-   "subject": "new ChatGPT hand gripping bag handles (no thumbs up), cut-out, bottom-left, arm from left edge",
-   "support": "phone + two cards side by side in right column, no overlaps; English tagline in cream card with honey bar; prizes box lower-right",
+   "subject": "ChatGPT hand in side profile gripping bag handles naturally (fist, knuckles, no spread fingers), arm from left edge",
+   "support": "phone + two cards in right column; English tagline in slim single honey pill; prizes box lower-right",
    "bg": "brown world-map backdrop with honey glows",
    "footer": "cream rounded card, brown pieces, honey bee arc",
-   "logos": "Mastercard + NIB white pill left, brown pill with honey outline right"
+   "logos": "Mastercard + NIB white pill left, brown pill with honey outline right, same top/height, mirrored margins"
   }
  },
  "feedback_log": [
