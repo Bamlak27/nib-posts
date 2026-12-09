@@ -512,9 +512,9 @@
   },
   "nib-mastercard-world": {
    "status": "awaiting_review",
-   "version": 1,
-   "source": "source/nib-mastercard-world.html",
-   "file": "posts/nib-mastercard-world.png",
+   "version": 2,
+   "source": "nib-mastercard-world.html",
+   "file": "posts/nib-mastercard-world2.png",
    "size": 1654,
    "service_source": "Bamlak (Dec 9): second Nib Mastercard post, same taglines/logos/prize slot, new image, background and footer",
    "inspo": "https://www.pinterest.com/pin/740912576246985448/",
@@ -794,9 +794,9 @@
   },
   "nib-mastercard-world": {
    "headline": "right-aligned top-right, 2 lines brown + white with brown offset shadow, brown rounded-rect ribbon beneath",
-   "subject": "cut-out full-body traveller with honey suitcase on a big cream disc, left half",
+   "subject": "cut-out traveller, natural mid-stride, brown trousers, on honey disc",
    "support": "phone + 2 cards in right column; slim brown English pill; prizes box lower-right; dotted flight path with plane",
-   "bg": "honey gradient with white hexagon outlines",
+   "bg": "white/pale-yellow honeycomb (hex_cream_bg.svg)",
    "footer": "full-width cream band, thick brown top stripe, brown pieces with thin brown dividers",
    "logos": "Mastercard + NIB white pill left, brown pill with cream outline right"
   }
