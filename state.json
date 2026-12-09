@@ -494,20 +494,21 @@
   },
   "nib-mastercard-bags": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
-   "source": "source/nib-mastercard-bags3.html",
+   "source": "source/nib-mastercard-bags4.html",
    "image": "posts/nib-mastercard-bags.png",
    "size": 1654,
    "service_source": "Bamlak (Dec 9): Nib Mastercard, taglines/logos/prizes/positions from nibtera-vcard-rewards v6, inspo = hand with shopping bags",
    "feedback_log": [
-    "v1: ChatGPT approved 'Pretty woman hand' giving a thumbs up with 6 blank brand-coloured shopping bags on the wrist, cut out onto a ChatGPT brown world-map backdrop (graded to NIB brown); World Elite card, yellow phone with Nib Virtual Card UI and Nib Mastercard fanned beside the fist; honey glow; taglines, prizes box, logos and cream footer card as in the rewards post"
+    "v1: ChatGPT approved 'Pretty woman hand' giving a thumbs up with 6 blank brand-coloured shopping bags on the wrist, cut out onto a ChatGPT brown world-map backdrop (graded to NIB brown); World Elite card, yellow phone with Nib Virtual Card UI and Nib Mastercard fanned beside the fist; honey glow; taglines, prizes box, logos and cream footer card as in the rewards post",
+    "v4: background of the side-grip hand removed with ChatGPT's own Remove BG (transparency recovered by white/black capture matting) instead of my script, to clear white marks between the strings"
    ],
    "canva_page": {
     "page_id": "PBQ4sDPdyFnphcBG",
     "page_number": 56
    },
-   "file": "posts/nib-mastercard-bags3.png"
+   "file": "posts/nib-mastercard-bags4.png"
   }
  },
  "standing_rules": [
