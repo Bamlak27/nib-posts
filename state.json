@@ -476,8 +476,8 @@
   },
   "nibtera-qr-stall": {
    "status": "awaiting_review",
-   "version": 1,
-   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "version": 2,
+   "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!”",
    "source": "source/nibtera-qr-stall.html",
    "image": "posts/nibtera-qr-stall.png",
    "size": 1654,
@@ -488,7 +488,8 @@
    },
    "note": "Canva 1654 export done; sandbox could not download it (proxy 403), so Telegram got the Canva export URL and posts/ holds the identical 1654 render",
    "feedback_log": [
-    "v1: ChatGPT recreation of the market-stall inspo with NIB Male Model 2 (straw hat, cream shirt, brown apron, arms open), real NIB EthQR insert overlaid on the stand in code; headline top-left white + honey 'QR', honey 5% pill, CTA + badges in translucent brown card bottom-right; floating brown pill footer with honey outline"
+    "v1: ChatGPT recreation of the market-stall inspo with NIB Male Model 2 (straw hat, cream shirt, brown apron, arms open), real NIB EthQR insert overlaid on the stand in code; headline top-left white + honey 'QR', honey 5% pill, CTA + badges in translucent brown card bottom-right; floating brown pill footer with honey outline",
+    "v2 (Bamlak): sharper QR stand (insert composited at full 1654 res), golden whoosh removed (ChatGPT clean regeneration), CTA text+badges centred in the pill, new third tagline “ነጋዴ ነኝ!” in the honey pill style at right of hat, headline now “በንብ 'QR' እያገበያየሁ ነው!” in quotation marks, second tagline ከ5% ጉርሻ ጋር!"
    ]
   }
  },
@@ -742,7 +743,7 @@
    "logos": "NIB white pill left, NIBtera Online white pill right"
   },
   "nibtera-qr-stall": {
-   "headline": "top-left, 2 stacked lines white + honey 'QR', honey pill with brown text beneath",
+   "headline": "top-left, 3 stacked lines in quotation marks white + honey 'QR', honey pill beneath; second honey pill right of the hat",
    "subject": "ChatGPT full-bleed market stall, vendor right of centre, left arm presenting the headline, NIB EthQR stand on counter",
    "support": "download line + badges in translucent brown card bottom-right over the lemons",
    "bg": "full photo, warm canopy bokeh with brown radial scrim behind the text",
