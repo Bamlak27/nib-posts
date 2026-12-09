@@ -509,6 +509,18 @@
     "page_number": 56
    },
    "file": "posts/nib-mastercard-bags4.png"
+  },
+  "nib-mastercard-world": {
+   "status": "awaiting_review",
+   "version": 1,
+   "source": "source/nib-mastercard-world.html",
+   "file": "posts/nib-mastercard-world.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 9): second Nib Mastercard post, same taglines/logos/prize slot, new image, background and footer",
+   "inspo": "https://www.pinterest.com/pin/740912576246985448/",
+   "feedback_log": [
+    "v1: NIB Female Model 2 as a traveller with a honey suitcase (ChatGPT, cut out with ChatGPT Remove BG) on a cream disc, honey hex-outline background, dotted flight path; right column headline, brown ribbon, phone + 2 cards separate, slim brown English pill, prizes box; cream footer band with brown top stripe and dividers"
+   ]
   }
  },
  "standing_rules": [
@@ -775,6 +787,14 @@
    "bg": "brown world-map backdrop with honey glows",
    "footer": "cream rounded card, brown pieces, honey bee arc",
    "logos": "Mastercard + NIB white pill left, brown pill with honey outline right, same top/height, mirrored margins"
+  },
+  "nib-mastercard-world": {
+   "headline": "right-aligned top-right, 2 lines brown + white with brown offset shadow, brown rounded-rect ribbon beneath",
+   "subject": "cut-out full-body traveller with honey suitcase on a big cream disc, left half",
+   "support": "phone + 2 cards in right column; slim brown English pill; prizes box lower-right; dotted flight path with plane",
+   "bg": "honey gradient with white hexagon outlines",
+   "footer": "full-width cream band, thick brown top stripe, brown pieces with thin brown dividers",
+   "logos": "Mastercard + NIB white pill left, brown pill with cream outline right"
   }
  },
  "feedback_log": [
