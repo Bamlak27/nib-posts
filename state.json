@@ -494,7 +494,7 @@
   },
   "nib-mastercard-bags": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
    "source": "source/nib-mastercard-bags.html",
    "image": "posts/nib-mastercard-bags.png",
@@ -506,7 +506,8 @@
    "canva_page": {
     "page_id": "PBQ4sDPdyFnphcBG",
     "page_number": 56
-   }
+   },
+   "file": "posts/nib-mastercard-bags2.png"
   }
  },
  "standing_rules": [
@@ -767,12 +768,12 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nib-mastercard-bags": {
-   "headline": "right-aligned mid-right, 2 lines cream + honey, honey pill beneath (same as rewards post)",
-   "subject": "cut-out hand thumbs-up with shopping bags from bottom-left, cards + phone fanned beside the fist",
-   "support": "English tagline right, 2x2 prizes box with brown tab lower-right",
-   "bg": "brown world-map backdrop with honey glow",
+   "headline": "top-left, 2 stacked lines cream + honey with brown offset shadow, honey swallow-tail ribbon beneath",
+   "subject": "new ChatGPT hand gripping bag handles (no thumbs up), cut-out, bottom-left, arm from left edge",
+   "support": "phone + two cards side by side in right column, no overlaps; English tagline in cream card with honey bar; prizes box lower-right",
+   "bg": "brown world-map backdrop with honey glows",
    "footer": "cream rounded card, brown pieces, honey bee arc",
-   "logos": "Mastercard + NIB in one white pill left, tilted honey tagline right"
+   "logos": "Mastercard + NIB white pill left, brown pill with honey outline right"
   }
  },
  "feedback_log": [
