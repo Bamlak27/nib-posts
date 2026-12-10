@@ -528,8 +528,8 @@
   },
   "nibtera-qr-bakery": {
    "status": "awaiting_review",
-   "version": 2,
-   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "version": 3,
+   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ! / “ነጋዴ ነኝ!”",
    "source": "source/nibtera-qr-bakery.html",
    "image": "posts/nibtera-qr-bakery.png",
    "size": 1654,
@@ -538,11 +538,12 @@
     "page_id": "PBqfzBZnxLh6QPHR",
     "page_number": 60
    },
-   "telegram_message_id": 182,
+   "telegram_message_id": 183,
    "note": "Canva export must use export_quality pro (regular export is visibly blurred). Telegram file 0060-9080907554731582824.png, 2107107 bytes, sharpness matches render. Stray 530px Canva page 59 still to delete by hand.",
    "feedback_log": [
     "v1: chef in bakery holding NIB EthQR stand, top-centre headline, right pills, yellow band footer",
-    "v2 (Bamlak): campaign taglines like the other NIBtera QR posts (removed the extra top tagline), CTA + store badges moved down beside the footer (standing rule: always), thin honeycomb sketch on the top half; exported Canva at pro quality (regular quality was blurry)"
+    "v2 (Bamlak): campaign taglines like the other NIBtera QR posts (removed the extra top tagline), CTA + store badges moved down beside the footer (standing rule: always), thin honeycomb sketch on the top half; exported Canva at pro quality (regular quality was blurry)",
+    "v3 (Bamlak): added the “ነጋዴ ነኝ!” honey pill (as on the stall post); replaced the WHOLE QR stand paper with the real stand image (v1/v2 only covered the top, leaving two different whites) and levelled the paper white to one tone"
    ]
   }
  },
@@ -822,7 +823,7 @@
   "nibtera-qr-bakery": {
    "headline": "top-centre single line brown + honey QR (campaign tagline) with brown pill beneath",
    "subject": "ChatGPT full-bleed bakery, NIB Female Model 1 as chef centred, OK sign left, real NIB EthQR insert overlaid on the stand at right",
-   "support": "CTA + badges in translucent brown pill bottom-left just above footer",
+   "support": "CTA + badges in translucent brown pill bottom-left just above footer ; honey “ነጋዴ ነኝ!” pill right of the hat",
    "bg": "full photo, cream top wash + thin honeycomb outline sketch fading by mid-height",
    "footer": "full-width yellow band, brown pieces, brown bee arc above",
    "logos": "NIB white pill left, NIBtera QR white pill right"
