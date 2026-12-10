@@ -525,6 +525,24 @@
     "page_id": "PBcTDDfTPLJfpxGp",
     "page_number": 58
    }
+  },
+  "nibtera-qr-bakery": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ትኩስ ዳቦ፣ / ፈጣን ክፍያ! / በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-bakery.html",
+   "image": "posts/nibtera-qr-bakery.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 10): NIBtera QR, his bakery-chef inspo, NIB Female Model 1",
+   "canva_page": {
+    "page_id": "PBqfzBZnxLh6QPHR",
+    "page_number": 60
+   },
+   "telegram_message_id": 179,
+   "note": "Canva 1654 export sent to Telegram by URL (file_size 1733028, verified 1654x1654 in Composio workbench); sandbox cannot download Canva exports (proxy 403), so posts/ holds the identical 1654 render. Stray 530px page 59 (PBq9kRxCSfnLdZxz) created by mistake; no delete op available.",
+   "feedback_log": [
+    "v1: chef in bakery holding NIB EthQR stand, top-centre headline, right pills, yellow band footer"
+   ]
   }
  },
  "standing_rules": [
@@ -799,6 +817,14 @@
    "bg": "white/pale-yellow honeycomb (hex_cream_bg.svg)",
    "footer": "full-width cream band, thick brown top stripe, brown pieces with thin brown dividers",
    "logos": "Mastercard + NIB white pill left, brown pill with cream outline right"
+  },
+  "nibtera-qr-bakery": {
+   "headline": "top-centre, 2 stacked lines brown + honey with brown offset shadow, on cream top wash",
+   "subject": "ChatGPT full-bleed bakery, NIB Female Model 1 as chef centred, OK sign left, real NIB EthQR insert overlaid on the stand at right",
+   "support": "stacked right pills (honey \"በንብ QR ያገበያዩ!\" + brown \"የ5% ጉርሻ ያግኙ!\"); plain brown CTA + badges mid-left",
+   "bg": "full photo, top extended with mirrored blur, cream gradient wash",
+   "footer": "full-width yellow band, brown pieces, brown bee arc above",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
