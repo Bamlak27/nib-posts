@@ -528,7 +528,7 @@
     },
     "nibtera-qr-bakery": {
       "status": "awaiting_review",
-      "version": 7,
+      "version": 8,
       "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ! / “ነጋዴ ነኝ!”",
       "source": "source/nibtera-qr-bakery.html",
       "image": "posts/nibtera-qr-bakery.png",
@@ -538,7 +538,7 @@
         "page_id": "PBqfzBZnxLh6QPHR",
         "page_number": 60
       },
-      "telegram_message_id": 187,
+      "telegram_message_id": 188,
       "note": "Canva export must use export_quality pro (regular export is visibly blurred). Telegram file 0060-9080907554731582824.png, 2107107 bytes, sharpness matches render. Stray 530px Canva page 59 still to delete by hand.",
       "feedback_log": [
         "v1: chef in bakery holding NIB EthQR stand, top-centre headline, right pills, yellow band footer",
@@ -547,7 +547,8 @@
         "v4: headline -> በንብ 'QR' እያገበያየሁ ነው! (quotes intentional)",
         "v5: whole headline wrapped in double quotes “…” (inner 'QR' single quotes kept)",
         "v6: second tagline -> ከ5% ጉርሻ ጋር!",
-        "v7: download CTA removed; “ነጋዴ ነኝ!” moved to its spot (bottom-left); top-right pill -> እርስዎም ያገበያዩ!"
+        "v7: download CTA removed; “ነጋዴ ነኝ!” moved to its spot (bottom-left); top-right pill -> እርስዎም ያገበያዩ!",
+        "v8: “ነጋዴ ነኝ!” pill brown fill with yellow text"
       ]
     }
   },
