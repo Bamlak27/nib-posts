@@ -554,13 +554,14 @@
   },
   "nibtera-qr-stall-monday": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "source": "source/nibtera-qr-stall-monday.html",
    "image": "posts/nibtera-qr-stall-monday.png",
    "size": 1654,
    "service_source": "Bamlak (Dec 12): NIBtera QR stall post with the three taglines replaced by the Monday greeting መልካም የሥራ ሳምንት! in Nokia",
    "feedback_log": [
-    "v1: removed the quoted headline, the 5% pill and the ነጋዴ ነኝ pill; greeting honey መልካም 176px + white የሥራ ሳምንት! 80px with brown offset shadow, top-left; scrim lightened; rest unchanged"
+    "v1: removed the quoted headline, the 5% pill and the ነጋዴ ነኝ pill; greeting honey መልካም 176px + white የሥራ ሳምንት! 80px with brown offset shadow, top-left; scrim lightened; rest unchanged",
+    "v2: greeting lowered (top 170px, size 164px); download CTA with badges removed"
    ],
    "canva_page": {
     "page_id": "PB06gdrYdmm9bX88",
