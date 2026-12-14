@@ -613,7 +613,7 @@
   },
   "nibtera-qr-coffee": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-coffee.html",
    "image": "posts/nibtera-qr-coffee.png",
@@ -624,11 +624,12 @@
     "page_id": "PBhmcbVHGSvxtBY7",
     "page_number": 68
    },
-   "telegram_message_id": 199,
-   "note": "Canva pro export sent to Telegram by URL (file 0068-3842095725696978953.png, 3079166 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
+   "telegram_message_id": 200,
+   "note": "v2: CTA badges removed; merchant looks at customer; phone back faces stand",
    "feedback_log": [
     "v1: ChatGPT coffee & spice shop, NIB Male Model 2 merchant (honey polo, brown apron) left, real NIB EthQR insert aligned by SIFT homography centre, customer hand from right scanning with phone back toward the stand; headline left-aligned upper-right with inline brown 5% pill, honey single-line pill under it, brown ነጋዴ ነኝ pill by his shoulder; CTA + badges bottom-left; cream card footer"
-   ]
+   ],
+   "canva_file": "0068-5454384393940269557.png"
   },
   "nib-mastercard-traveller": {
    "status": "awaiting_review",
