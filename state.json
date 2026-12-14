@@ -610,6 +610,44 @@
     "Bamlak (Dec 14) on v1: add honeycomb pattern on bg + change pose (leaning too far for a formal brand). v2: ChatGPT scene, upright pose (hand on hip, other hand resting on card), honeycomb wall in golden tones, scene zoomed out so head clears headline; exact card art re-composited, fingers in front; same Canva page 65 updated (asset MAHdsHWrjy8)",
     "Bamlak (Dec 14) on v2: wall not exact #fdb913; face off; card+interface quality low; move ribbon lower. v3: wall recoloured in code to ~#fbb612 (HSV remap on wall/floor only); face regenerated in ChatGPT from a face crop of the model; phone+World Elite rebuilt from vcard_ui.jpg/elite_card.png at 3x and enlarged (phone 172, elite 222); ribbon top +40px; headline up 12; same Canva page 65 (asset MAHdsJ--3oU)"
    ]
+  },
+  "nibtera-qr-coffee": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-coffee.html",
+   "image": "posts/nibtera-qr-coffee.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 2, same taglines/concept as nibtera-qr-elec",
+   "inspo": "https://www.pinterest.com/pin/597501075611923582/",
+   "canva_page": {
+    "page_id": "PBhmcbVHGSvxtBY7",
+    "page_number": 68
+   },
+   "telegram_message_id": 199,
+   "note": "Canva pro export sent to Telegram by URL (file 0068-3842095725696978953.png, 3079166 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
+   "feedback_log": [
+    "v1: ChatGPT coffee & spice shop, NIB Male Model 2 merchant (honey polo, brown apron) left, real NIB EthQR insert aligned by SIFT homography centre, customer hand from right scanning with phone back toward the stand; headline left-aligned upper-right with inline brown 5% pill, honey single-line pill under it, brown ነጋዴ ነኝ pill by his shoulder; CTA + badges bottom-left; cream card footer"
+   ]
+  },
+  "nib-mastercard-traveller": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
+   "source": "source/nib-mastercard-traveller.html",
+   "image": "posts/nib-mastercard-traveller.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 4, same taglines/concept as nib-mastercard-giant",
+   "inspo": "https://www.pinterest.com/pin/4599582722998412672/",
+   "canva_page": {
+    "page_id": "PB5nsblSF9DX61ML",
+    "page_number": 69
+   },
+   "telegram_message_id": 198,
+   "note": "Canva pro export sent to Telegram by URL (file 0069-2649767722820760303.png, 1988506 bytes); posts/ holds the 1654 render",
+   "feedback_log": [
+    "v1: ChatGPT traveller (honey blouse, brown backpack, cream trousers, passport + boarding pass), cut out with ChatGPT Remove BG (alpha captured separately); exact Nib Mastercard art composited on her held card, thumb in front; approved honeycomb bg + honey circle; left column headline/ribbon, phone + World Elite, brown English pill, prizes box; full-width brown band footer, bee-line arc tucked behind her hand"
+   ]
   }
  },
  "standing_rules": [
@@ -915,6 +953,22 @@
    "bg": "honeycomb wall (golden tonal hexes) + floor",
    "footer": "floating brown rounded pill, honey pieces, brown bee arc above",
    "logos": "Mastercard + NIB white pill left, brown pill right"
+  },
+  "nibtera-qr-coffee": {
+   "headline": "upper-right column, left-aligned 3 lines in quotes brown + honey QR, 5% pill inline after line 3",
+   "subject": "ChatGPT full-bleed coffee/spice shop, merchant left, stand centre, customer hand + phone from right",
+   "support": "honey single-line pill under headline, brown ነጋዴ ነኝ pill by shoulder, CTA + badges translucent brown bottom-left",
+   "bg": "full photo with soft cream radial wash upper-right",
+   "footer": "cream rounded card, brown pieces, honey bee arc",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nib-mastercard-traveller": {
+   "headline": "top-left 2 lines brown + honey (brown shadow) with brown ribbon inline",
+   "subject": "cut-out traveller right half holding real Nib Mastercard, faces left toward taglines",
+   "support": "left column: phone + World Elite, brown English pill, prizes box with honey tab",
+   "bg": "approved honeycomb (honey_bg.svg) + honey circle",
+   "footer": "full-width brown band, honey top rule, honey pieces",
+   "logos": "Mastercard + NIB white pill left, brown tagline pill right"
   }
  },
  "feedback_log": [
