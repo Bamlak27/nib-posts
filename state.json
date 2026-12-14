@@ -571,7 +571,7 @@
    "note": "Canva pro export sent to Telegram by URL (file 0063-5072704090147142490.png, 3099695 bytes); sandbox cannot download from Canva"
   },
   "nibtera-qr-elec": {
-   "status": "awaiting_review",
+   "status": "approved",
    "version": 1,
    "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-elec.html",
@@ -586,12 +586,13 @@
    "telegram_message_id": 192,
    "note": "Canva pro export sent to Telegram by URL (file 0064-887734349183194116.png, 2492051 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
    "feedback_log": [
-    "v1: ChatGPT electronics/phone-accessories shop, NIB Male Model 1 in honey polo + brown trousers holding the stand toward camera; exact NIB EthQR insert aligned by SIFT homography, fingers kept in front; headline stacked mid-left on cream wash, brown 5% pill, honey two-line pill, brown ነጋዴ ነኝ pill beside his head; full-width brown band footer with honey top rule"
+    "v1: ChatGPT electronics/phone-accessories shop, NIB Male Model 1 in honey polo + brown trousers holding the stand toward camera; exact NIB EthQR insert aligned by SIFT homography, fingers kept in front; headline stacked mid-left on cream wash, brown 5% pill, honey two-line pill, brown ነጋዴ ነኝ pill beside his head; full-width brown band footer with honey top rule",
+    "Bamlak (Dec 14): perfect, approved"
    ]
   },
   "nib-mastercard-giant": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
    "source": "source/nib-mastercard-giant.html",
    "image": "posts/nib-mastercard-giant.png",
@@ -602,10 +603,11 @@
     "page_id": "PB7whjlHNsTrLNKb",
     "page_number": 65
    },
-   "telegram_message_id": 193,
-   "note": "Canva pro export sent to Telegram by URL (file 0065-1774943471968025987.png, 2072511 bytes); posts/ holds the 1654 render",
+   "telegram_message_id": 196,
+   "note": "v2 Canva pro export sent to Telegram by URL (file 0065-1774943478314562616.png, 1974756 bytes); posts/ holds the 1654 render (Canva download blocked from sandbox)",
    "feedback_log": [
-    "v1: ChatGPT honey studio, NIB Female Model 1 (cream blouse, brown wide-leg trousers) leaning on a giant card; exact Nib Mastercard art (mc_card_tight) warped over it at true ratio, fingers kept in front, floor shadow; headline top-left brown + cream, brown ribbon inline; phone + World Elite card, cream English pill, prizes box right; floating brown pill footer with brown bee arc"
+    "v1: ChatGPT honey studio, NIB Female Model 1 (cream blouse, brown wide-leg trousers) leaning on a giant card; exact Nib Mastercard art (mc_card_tight) warped over it at true ratio, fingers kept in front, floor shadow; headline top-left brown + cream, brown ribbon inline; phone + World Elite card, cream English pill, prizes box right; floating brown pill footer with brown bee arc",
+    "Bamlak (Dec 14) on v1: add honeycomb pattern on bg + change pose (leaning too far for a formal brand). v2: ChatGPT scene, upright pose (hand on hip, other hand resting on card), honeycomb wall in golden tones, scene zoomed out so head clears headline; exact card art re-composited, fingers in front; same Canva page 65 updated (asset MAHdsHWrjy8)"
    ]
   }
  },
@@ -909,7 +911,7 @@
    "headline": "top-left 2 lines brown + cream (brown shadow) with brown ribbon inline on line 2",
    "subject": "ChatGPT studio: model leaning on giant exact Nib Mastercard, left 60%",
    "support": "phone + World Elite (tilted) right column, cream English pill, prizes box lower-right",
-   "bg": "solid honey studio backdrop",
+   "bg": "honeycomb wall (golden tonal hexes) + floor",
    "footer": "floating brown rounded pill, honey pieces, brown bee arc above",
    "logos": "Mastercard + NIB white pill left, brown pill right"
   }
