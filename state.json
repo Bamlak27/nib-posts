@@ -569,6 +569,44 @@
    },
    "telegram_message_id": 190,
    "note": "Canva pro export sent to Telegram by URL (file 0063-5072704090147142490.png, 3099695 bytes); sandbox cannot download from Canva"
+  },
+  "nibtera-qr-elec": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-elec.html",
+   "image": "posts/nibtera-qr-elec.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 1, same taglines/concept as the bakery post",
+   "inspo": "https://www.pinterest.com/pin/1036742776733174696/",
+   "canva_page": {
+    "page_id": "PBgTVsXdkmfzykZf",
+    "page_number": 64
+   },
+   "telegram_message_id": 192,
+   "note": "Canva pro export sent to Telegram by URL (file 0064-887734349183194116.png, 2492051 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
+   "feedback_log": [
+    "v1: ChatGPT electronics/phone-accessories shop, NIB Male Model 1 in honey polo + brown trousers holding the stand toward camera; exact NIB EthQR insert aligned by SIFT homography, fingers kept in front; headline stacked mid-left on cream wash, brown 5% pill, honey two-line pill, brown ነጋዴ ነኝ pill beside his head; full-width brown band footer with honey top rule"
+   ]
+  },
+  "nib-mastercard-giant": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
+   "source": "source/nib-mastercard-giant.html",
+   "image": "posts/nib-mastercard-giant.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 1, same taglines/concept as recent Mastercard posts",
+   "inspo": "Pinterest: woman resting hand on giant tilted card (white studio)",
+   "canva_page": {
+    "page_id": "PB7whjlHNsTrLNKb",
+    "page_number": 65
+   },
+   "telegram_message_id": 193,
+   "note": "Canva pro export sent to Telegram by URL (file 0065-1774943471968025987.png, 2072511 bytes); posts/ holds the 1654 render",
+   "feedback_log": [
+    "v1: ChatGPT honey studio, NIB Female Model 1 (cream blouse, brown wide-leg trousers) leaning on a giant card; exact Nib Mastercard art (mc_card_tight) warped over it at true ratio, fingers kept in front, floor shadow; headline top-left brown + cream, brown ribbon inline; phone + World Elite card, cream English pill, prizes box right; floating brown pill footer with brown bee arc"
+   ]
   }
  },
  "standing_rules": [
@@ -858,6 +896,22 @@
    "support": "download CTA + badges bottom-right",
    "bg": "full photo",
    "footer": "floating brown pill with honey outline"
+  },
+  "nibtera-qr-elec": {
+   "headline": "mid-left stacked 3 lines in quotes, brown + honey QR, on cream left wash",
+   "subject": "ChatGPT full-bleed electronics shop, model right of centre holding stand toward camera",
+   "support": "brown 5% pill + honey two-line pill under headline, brown ነጋዴ ነኝ pill left of his head",
+   "bg": "full photo with cream left-side wash",
+   "footer": "full-width brown band, honey top rule, honey pieces",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nib-mastercard-giant": {
+   "headline": "top-left 2 lines brown + cream (brown shadow) with brown ribbon inline on line 2",
+   "subject": "ChatGPT studio: model leaning on giant exact Nib Mastercard, left 60%",
+   "support": "phone + World Elite (tilted) right column, cream English pill, prizes box lower-right",
+   "bg": "solid honey studio backdrop",
+   "footer": "floating brown rounded pill, honey pieces, brown bee arc above",
+   "logos": "Mastercard + NIB white pill left, brown pill right"
   }
  },
  "feedback_log": [
