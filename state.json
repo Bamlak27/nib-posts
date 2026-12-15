@@ -633,7 +633,7 @@
   },
   "nib-mastercard-traveller": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
    "source": "source/nib-mastercard-traveller.html",
    "image": "posts/nib-mastercard-traveller.png",
@@ -644,11 +644,12 @@
     "page_id": "PB5nsblSF9DX61ML",
     "page_number": 69
    },
-   "telegram_message_id": 198,
-   "note": "Canva pro export sent to Telegram by URL (file 0069-2649767722820760303.png, 1988506 bytes); posts/ holds the 1654 render",
+   "telegram_message_id": 203,
+   "note": "v2: bag and passport removed, thumbs up, smaller card (card art anchored at thumb)",
    "feedback_log": [
     "v1: ChatGPT traveller (honey blouse, brown backpack, cream trousers, passport + boarding pass), cut out with ChatGPT Remove BG (alpha captured separately); exact Nib Mastercard art composited on her held card, thumb in front; approved honeycomb bg + honey circle; left column headline/ribbon, phone + World Elite, brown English pill, prizes box; full-width brown band footer, bee-line arc tucked behind her hand"
-   ]
+   ],
+   "canva_file": "0069-2753350594482382367.png"
   }
  },
  "standing_rules": [
