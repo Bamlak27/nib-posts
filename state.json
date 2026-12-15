@@ -665,28 +665,28 @@
    "model": "NIB Female Model 3"
   },
   "nibtera-qr-proud": {
-   "version": 1,
+   "version": 2,
    "file": "posts/nibtera-qr-proud.png",
    "status": "awaiting_review",
-   "telegram_message_id": 204,
+   "telegram_message_id": 207,
    "canva_page": {
     "page_id": "PB3s5kjP1ZpF64dN",
     "page_number": 71
    },
-   "canva_file": "0071-1207490027309967388.png",
+   "canva_file": "0071-2085691959013932212.png",
    "inspo": "https://www.pinterest.com/pin/1100637596461449188/",
    "model": "NIB Female Model 6"
   },
   "nib-mastercard-shopper": {
-   "version": 1,
+   "version": 2,
    "file": "posts/nib-mastercard-shopper.png",
    "status": "awaiting_review",
-   "telegram_message_id": 205,
+   "telegram_message_id": 208,
    "canva_page": {
     "page_id": "PBpBDHq4jzfMqVdX",
     "page_number": 72
    },
-   "canva_file": "0072-5278744092884551934.png",
+   "canva_file": "0072-3726128123695437214.png",
    "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
    "model": "NIB Male Model 1"
   }
@@ -1033,7 +1033,8 @@
    "support": "right column: honey Spend Worldwide pill, phone + Elite card, brown English pill, prizes box with honey tab",
    "bg": "full photo with cream right-side wash",
    "footer": "cream rounded card with honey border, brown pieces",
-   "logos": "Mastercard + NIB white pill top-right"
+   "logos": "Mastercard + NIB white pill top-right",
+   "note": "v2: logo pill top-left, Spend Worldwide pill top-right, photo extended down"
   }
  },
  "feedback_log": [
