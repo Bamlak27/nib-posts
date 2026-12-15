@@ -650,6 +650,45 @@
     "v1: ChatGPT traveller (honey blouse, brown backpack, cream trousers, passport + boarding pass), cut out with ChatGPT Remove BG (alpha captured separately); exact Nib Mastercard art composited on her held card, thumb in front; approved honeycomb bg + honey circle; left column headline/ribbon, phone + World Elite, brown English pill, prizes box; full-width brown band footer, bee-line arc tucked behind her hand"
    ],
    "canva_file": "0069-2753350594482382367.png"
+  },
+  "nibtera-qr-fashion": {
+   "version": 1,
+   "file": "posts/nibtera-qr-fashion.png",
+   "status": "awaiting_review",
+   "telegram_message_id": 206,
+   "canva_page": {
+    "page_id": "PBvCfpgsR63sKJJk",
+    "page_number": 70
+   },
+   "canva_file": "0070-5774140051527219321.png",
+   "inspo": "https://www.pinterest.com/pin/1100637596463317196/",
+   "model": "NIB Female Model 3"
+  },
+  "nibtera-qr-proud": {
+   "version": 1,
+   "file": "posts/nibtera-qr-proud.png",
+   "status": "awaiting_review",
+   "telegram_message_id": 204,
+   "canva_page": {
+    "page_id": "PB3s5kjP1ZpF64dN",
+    "page_number": 71
+   },
+   "canva_file": "0071-1207490027309967388.png",
+   "inspo": "https://www.pinterest.com/pin/1100637596461449188/",
+   "model": "NIB Female Model 6"
+  },
+  "nib-mastercard-shopper": {
+   "version": 1,
+   "file": "posts/nib-mastercard-shopper.png",
+   "status": "awaiting_review",
+   "telegram_message_id": 205,
+   "canva_page": {
+    "page_id": "PBpBDHq4jzfMqVdX",
+    "page_number": 72
+   },
+   "canva_file": "0072-5278744092884551934.png",
+   "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
+   "model": "NIB Male Model 1"
   }
  },
  "standing_rules": [
@@ -971,6 +1010,30 @@
    "bg": "approved honeycomb (honey_bg.svg) + honey circle",
    "footer": "full-width brown band, honey top rule, honey pieces",
    "logos": "Mastercard + NIB white pill left, brown tagline pill right"
+  },
+  "nibtera-qr-fashion": {
+   "headline": "bottom-left stacked 3 lines in quotes, cream + honey QR, honey 5% pill under, plain sub line",
+   "subject": "ChatGPT full-bleed boutique, model right holding exact stand + pointing",
+   "support": "brown ነጋዴ ነኝ pill top-centre rotated",
+   "bg": "full photo with brown left-side shade",
+   "footer": "full-width honey band, brown pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-qr-proud": {
+   "headline": "top-centre single line brown + honey QR, brown 5% ribbon centred under",
+   "subject": "ChatGPT Remove-BG cut-out centred, holding exact stand at chest",
+   "support": "brown ነጋዴ ነኝ pill left (rotated), honey two-line pill right",
+   "bg": "cream honeycomb (hex_cream_bg) + honey half-sun behind torso with dashed ring",
+   "footer": "floating brown rounded pill, honey pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nib-mastercard-shopper": {
+   "headline": "right column left-aligned 2 lines brown + honey, brown ribbon on its own line",
+   "subject": "ChatGPT full-bleed shopping street, model left walking with bags, exact Nib Mastercard in hand",
+   "support": "right column: honey Spend Worldwide pill, phone + Elite card, brown English pill, prizes box with honey tab",
+   "bg": "full photo with cream right-side wash",
+   "footer": "cream rounded card with honey border, brown pieces",
+   "logos": "Mastercard + NIB white pill top-right"
   }
  },
  "feedback_log": [
