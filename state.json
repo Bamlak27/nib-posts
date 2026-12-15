@@ -678,15 +678,15 @@
    "model": "NIB Female Model 6"
   },
   "nib-mastercard-shopper": {
-   "version": 2,
+   "version": 3,
    "file": "posts/nib-mastercard-shopper.png",
    "status": "awaiting_review",
-   "telegram_message_id": 208,
+   "telegram_message_id": 211,
    "canva_page": {
     "page_id": "PBpBDHq4jzfMqVdX",
     "page_number": 72
    },
-   "canva_file": "0072-3726128123695437214.png",
+   "canva_file": "0072-6876396070874509767.png",
    "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
    "model": "NIB Male Model 1"
   }
