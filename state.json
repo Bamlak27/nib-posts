@@ -762,7 +762,7 @@
   },
   "nib-funfact-bee": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "source": "source/nib-funfact-bee.html",
    "image": "posts/nib-funfact-bee.png",
    "canva_page": {
@@ -771,7 +771,8 @@
    },
    "telegram_message_id": 220,
    "feedback_log": [
-    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+    "v1 sent as Canva export URL (download blocked; posts/ holds the render)",
+    "v2: requester asked to remove the upside-down answer; same Canva page 79, resent as reply"
    ]
   }
  },
@@ -1162,7 +1163,7 @@
   "nib-funfact-bee": {
    "headline": "top-centre white + honey question",
    "subject": "halftone bee and honey spoon",
-   "support": "A/B/C quiz pills, upside-down answer",
+   "support": "A/B/C quiz pills, comment CTA, no answer shown",
    "bg": "brown with hex and dots",
    "footer": "honey band rounded top, brown pieces"
   }
