@@ -731,6 +731,48 @@
    "canva_file_size": 2400370,
    "model": "NIB Male Model 1",
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
+  },
+  "nib-funfact-birr": {
+   "status": "awaiting_review",
+   "version": 1,
+   "source": "source/nib-funfact-birr.html",
+   "image": "posts/nib-funfact-birr.png",
+   "canva_page": {
+    "page_id": "PBnK4knRS75VyKVF",
+    "page_number": 77
+   },
+   "telegram_message_id": 218,
+   "feedback_log": [
+    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+   ]
+  },
+  "nib-funfact-bank": {
+   "status": "awaiting_review",
+   "version": 1,
+   "source": "source/nib-funfact-bank.html",
+   "image": "posts/nib-funfact-bank.png",
+   "canva_page": {
+    "page_id": "PB0KghVr5HSYZ9JJ",
+    "page_number": 78
+   },
+   "telegram_message_id": 219,
+   "feedback_log": [
+    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+   ]
+  },
+  "nib-funfact-bee": {
+   "status": "awaiting_review",
+   "version": 1,
+   "source": "source/nib-funfact-bee.html",
+   "image": "posts/nib-funfact-bee.png",
+   "canva_page": {
+    "page_id": "PBb95400RStyYXQ8",
+    "page_number": 79
+   },
+   "telegram_message_id": 220,
+   "feedback_log": [
+    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+   ]
   }
  },
  "standing_rules": [
@@ -1101,6 +1143,27 @@
    "bg": "full real photo, soft cream left wash",
    "footer": "floating brown rounded pill",
    "logos": "Mastercard + NIB pill left, brown tagline pill right"
+  },
+  "nib-funfact-birr": {
+   "headline": "top-centre huge brown + white 2 lines",
+   "subject": "halftone cut-outs: hand with real 1 birr coin, magnifier",
+   "support": "torn cream answer card, brown tag top-right",
+   "bg": "honey with dot screens",
+   "footer": "cream rounded card, brown pieces"
+  },
+  "nib-funfact-bank": {
+   "headline": "top-left brown + honey on brown slab",
+   "subject": "halftone bench with coins, mouth, ear",
+   "support": "torn white card right",
+   "bg": "cream grid paper + honey circle",
+   "footer": "full-width brown band, honey pieces"
+  },
+  "nib-funfact-bee": {
+   "headline": "top-centre white + honey question",
+   "subject": "halftone bee and honey spoon",
+   "support": "A/B/C quiz pills, upside-down answer",
+   "bg": "brown with hex and dots",
+   "footer": "honey band rounded top, brown pieces"
   }
  },
  "feedback_log": [
