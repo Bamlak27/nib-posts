@@ -689,6 +689,16 @@
    "canva_file": "0072-4158473695923345527.png",
    "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
    "model": "NIB Male Model 1"
+  },
+  "nibtera-phone-hand": {
+   "version": 1,
+   "file": "source/renders/nibtera-phone-hand.png",
+   "status": "awaiting_requester_ok",
+   "service": "NIB By Phone Number",
+   "canva_page": {
+    "page_id": "PBWxcHzn1sqHW8nN",
+    "page_number": 73
+   }
   }
  },
  "standing_rules": [
@@ -1035,6 +1045,14 @@
    "footer": "cream rounded card with honey border, brown pieces",
    "logos": "Mastercard + NIB white pill top-right",
    "note": "v2: logo pill top-left, Spend Worldwide pill top-right, photo extended down"
+  },
+  "nibtera-phone-hand": {
+   "headline": "top-left 2 lines brown + honey, lowered",
+   "subject": "woman right, black phone floating over open palm",
+   "support": "download line + badges bottom-right, follow-us bottom-left",
+   "bg": "blurred branch interior",
+   "footer": "no band (per requester test design)",
+   "logos": "NIB pill left, NIBtera Online pill right"
   }
  },
  "feedback_log": [
