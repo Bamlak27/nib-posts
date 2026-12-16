@@ -707,8 +707,8 @@
    "telegram_message_id": 214
   },
   "nibtera-qr-florist": {
-   "version": 1,
-   "file": "posts/nibtera-qr-florist.png",
+   "version": 2,
+   "file": "posts/nibtera-qr-florist2.png",
    "status": "awaiting_review",
    "telegram_message_id": 216,
    "canva_page": {
@@ -720,8 +720,8 @@
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nib-mastercard-hotel": {
-   "version": 1,
-   "file": "posts/nib-mastercard-hotel.png",
+   "version": 2,
+   "file": "posts/nib-mastercard-hotel2.png",
    "status": "awaiting_review",
    "telegram_message_id": 217,
    "canva_page": {
@@ -792,7 +792,8 @@
   "Whenever a phone appears, add App Store + Google Play badges with the line ንብ ተራ ኦንላይንን አውርደው ይጠቀሙ! (Bamlak, Nov 26)",
   "Use the updated NIB ATM (yellow body, brown top/side panel with white zigzag, black base, bee icon) from the director's reference image in all ATM scenes (Bamlak, Nov 26)",
   "Sign-off must look like the supplied yellow/honey bee-line artwork (use c_sig on brown); download tagline is ንብተራ ኦንላይንን አውርደው ይጠቀሙ! written plain, no card needed; the NIB ATM must be slim/tall like the reference (Bamlak, Nov 26)",
-  "ALWAYS generate the image scene with ChatGPT (never hand-cut models); correct it with detailed prompts + face close-up references until faces match; follow the inspo placement/pose exactly; people waist-up with realistic scale to the building; empty background = honeycomb (Bamlak, Nov 26)"
+  "ALWAYS generate the image scene with ChatGPT (never hand-cut models); correct it with detailed prompts + face close-up references until faces match; follow the inspo placement/pose exactly; people waist-up with realistic scale to the building; empty background = honeycomb (Bamlak, Nov 26)",
+  "Held objects (QR stand, cards) must be true-to-life size relative to the hands, never oversized. Ask for the smaller size inside the ChatGPT image, then overlay the exact art again at that size; never just shrink it in the design (blur) (Bamlak, Dec 16 2026)"
  ],
  "layouts": {
   "nibtera-apps": {
