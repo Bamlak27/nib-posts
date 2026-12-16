@@ -691,7 +691,7 @@
    "model": "NIB Male Model 1"
   },
   "nibtera-phone-hand": {
-   "version": 1,
+   "version": 2,
    "file": "source/renders/nibtera-phone-hand.png",
    "status": "awaiting_review",
    "service": "NIB By Phone Number",
@@ -699,7 +699,7 @@
     "page_id": "PBWxcHzn1sqHW8nN",
     "page_number": 73
    },
-   "telegram_message_id": 213
+   "telegram_message_id": 214
   }
  },
  "standing_rules": [
