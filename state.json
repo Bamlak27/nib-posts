@@ -705,6 +705,32 @@
     "page_number": 73
    },
    "telegram_message_id": 214
+  },
+  "nibtera-qr-florist": {
+   "version": 1,
+   "file": "posts/nibtera-qr-florist.png",
+   "status": "awaiting_review",
+   "telegram_message_id": 216,
+   "canva_page": {
+    "page_id": "PBKdmwmCB0PCTHJd",
+    "page_number": 75
+   },
+   "canva_file_size": 2337026,
+   "model": "NIB Female Model 5",
+   "note": "Canva export sent by URL; posts/ holds the 1654 render"
+  },
+  "nib-mastercard-hotel": {
+   "version": 1,
+   "file": "posts/nib-mastercard-hotel.png",
+   "status": "awaiting_review",
+   "telegram_message_id": 217,
+   "canva_page": {
+    "page_id": "PBds559d46xdkrdX",
+    "page_number": 76
+   },
+   "canva_file_size": 2400370,
+   "model": "NIB Male Model 1",
+   "note": "Canva export sent by URL; posts/ holds the 1654 render"
   }
  },
  "standing_rules": [
@@ -1059,6 +1085,22 @@
    "bg": "blurred branch interior",
    "footer": "no band (per requester test design)",
    "logos": "NIB pill left, NIBtera Online pill right"
+  },
+  "nibtera-qr-florist": {
+   "headline": "right column 3 lines in quotes brown + honey QR, brown 5% pill, honey two-line pill",
+   "subject": "real flower-shop photo, woman left holding exact stand",
+   "support": "brown ነጋዴ ነኝ pill top-centre",
+   "bg": "full real photo",
+   "footer": "full-width brown band, honey rule",
+   "logos": "NIB pill left, NIBtera QR pill right"
+  },
+  "nib-mastercard-hotel": {
+   "headline": "top-left 2 lines brown + honey with brown ribbon",
+   "subject": "real hotel-reception photo, man right holding exact card",
+   "support": "left column phone + Elite card, English pill, prizes box, download line + badges",
+   "bg": "full real photo, soft cream left wash",
+   "footer": "floating brown rounded pill",
+   "logos": "Mastercard + NIB pill left, brown tagline pill right"
   }
  },
  "feedback_log": [
