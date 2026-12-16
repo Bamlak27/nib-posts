@@ -32,6 +32,7 @@ n,l,st,_=cv2.connectedComponentsWithStats(core);
 for i in range(1,n):
     if st[i,4]<150: core[l==i]=0
 a=(a*core)[...,None]
+a[split:,yx:]=0  # old yellow word is re-set below
 # keep original text colour
 col=np.where(a>0.5,np.clip((O-(1-a)*B)/np.maximum(a,.5),0,255),F)
 dy=int(72*k)
@@ -54,4 +55,15 @@ isl=np.zeros((S,S),np.uint8); a_,b_=int(744.5*k),int(797*k); cy=int(561*k); rr=i
 cv2.line(isl,(a_+rr,cy),(b_-rr,cy),255,rr*2,cv2.LINE_AA)
 Wm=(Wm*(1-isl/255.))[...,None]
 out=out*(1-Wm)+W*Wm
-cv2.imwrite('source/renders/nibtera-phone-hand.png',np.clip(out,0,255).astype(np.uint8))
+base=Image.fromarray(np.clip(out,0,255).astype(np.uint8)[...,::-1].copy())
+from PIL import ImageDraw,ImageFont
+f=ImageFont.truetype('source/NokiaBold.ttf',128)
+d=ImageDraw.Draw(base)
+def word(t,left,top):
+    bb=d.textbbox((0,0),t,font=f,stroke_width=3); x,y=left-bb[0],top-bb[1]
+    d.text((x,y+3),t,font=f,fill=(198,132,30),stroke_width=3,stroke_fill=(198,132,30))
+    d.text((x,y),t,font=f,fill=(250,184,25),stroke_width=3,stroke_fill=(250,184,25))
+    print(t,d.textbbox((x,y),t,font=f,stroke_width=3))
+word('ይላኩ፣',301,433)
+word('ይቀበሉ!',84,575)
+base.save('source/renders/nibtera-phone-hand.png')
