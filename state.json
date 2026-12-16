@@ -693,12 +693,13 @@
   "nibtera-phone-hand": {
    "version": 1,
    "file": "source/renders/nibtera-phone-hand.png",
-   "status": "awaiting_requester_ok",
+   "status": "awaiting_review",
    "service": "NIB By Phone Number",
    "canva_page": {
     "page_id": "PBWxcHzn1sqHW8nN",
     "page_number": 73
-   }
+   },
+   "telegram_message_id": 213
   }
  },
  "standing_rules": [
