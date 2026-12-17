@@ -720,18 +720,18 @@
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nib-mastercard-hotel": {
-   "version": 3,
-   "file": "posts/nib-mastercard-hotel3.png",
+   "version": 4,
+   "file": "posts/nib-mastercard-hotel4.png",
    "status": "awaiting_review",
-   "telegram_message_id": 225,
+   "telegram_message_id": 226,
    "canva_page": {
     "page_id": "PBds559d46xdkrdX",
     "page_number": 76
    },
-   "canva_file_size": 2500920,
+   "canva_file_size": 2487461,
    "model": "NIB Male Model 1",
-   "note": "v3 (Bamlak, Dec 17): man holds gift box with all prizes (ChatGPT), navy polo, suitcase clear, phone + 2 cards + English pill above footer, prize list and store badges removed. Canva export sent by URL; posts/ holds the 1654 render",
-   "source": "source/nib-mastercard-hotel-box.html"
+   "note": "v4 (Bamlak, Dec 17): headline line 1 yellow / line 2 brown, ribbon on its own line below, English pill lower, yellow bee line running over it. Canva export sent by URL; posts/ holds the 1654 render",
+   "source": "source/nib-mastercard-hotel-box4.html"
   },
   "nib-funfact-birr": {
    "status": "awaiting_review",
