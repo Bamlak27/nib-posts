@@ -720,18 +720,18 @@
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nib-mastercard-hotel": {
-   "version": 8,
-   "file": "posts/nib-mastercard-hotel8.png",
+   "version": 9,
+   "file": "posts/nib-mastercard-hotel9.png",
    "status": "awaiting_review",
-   "telegram_message_id": 230,
+   "telegram_message_id": 231,
    "canva_page": {
     "page_id": "PBds559d46xdkrdX",
     "page_number": 76
    },
-   "canva_file_size": 2415947,
+   "canva_file_size": 2407775,
    "model": "NIB Male Model 1",
    "note": "v4 (Bamlak, Dec 17): headline line 1 yellow / line 2 brown, ribbon on its own line below, English pill lower, yellow bee line running over it. Canva export sent by URL; posts/ holds the 1654 render",
-   "source": "source/nib-mastercard-hotel-box7.html"
+   "source": "source/nib-mastercard-hotel-box9.html"
   },
   "nib-funfact-birr": {
    "status": "awaiting_review",
