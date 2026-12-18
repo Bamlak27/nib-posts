@@ -790,14 +790,19 @@
    "note": "Telegram got the Canva export at default size (likely 530px); full-size export refused and download host blocked. No export saved in posts/."
   },
   "nibtera-qr-pharmacy": {
-   "status": "in_progress",
+   "status": "awaiting_review",
    "version": 1,
    "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-pharmacy.html",
    "image": "posts/nibtera-qr-pharmacy.png",
    "feedback_log": [
-    "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed"
-   ]
+    "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed",
+    "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host"
+   ],
+   "canva_page": {
+    "page_id": "PBzfbQRK8p1LnMH3",
+    "page_number": 81
+   }
   }
  },
  "standing_rules": [
