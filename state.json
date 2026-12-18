@@ -1,1253 +1,1254 @@
 {
- "reviewer": {
-  "name": "Injera Digital Marketing",
-  "username": "InjeraDm",
-  "chat_id": 6864763984,
-  "previous": "Melat @Mel_Melat 391473037"
- },
- "bot": "@IDMNIBbot",
- "last_update_id": 21051553,
- "posts": {
-  "nibtera-online": {
-   "status": "approved",
-   "version": 10,
-   "source": "source/nibtera-online.html",
-   "image": "posts/nibtera-online.png",
-   "feedback_log": [
-    "v7: change headline to \u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295!",
-    "v8: change headline back to the first revision (\u1263\u1295\u12ad\u12ce \u1260\u12a5\u1305\u12ce!)",
-    "v9: asked to change headline to \u12a3\u1230\u12f0\u1348\u1308 \u12a3\u1230\u12f0\u1348\u1308 \u12a3\u1230\u12f0\u1348! (not recognisable Amharic) - asked reviewer to confirm, design unchanged",
-    "v9: reviewer confirmed headline \u12a3\u1230\u12f0\u1348\u1308 \u12a3\u1230\u12f0\u1348\u1308 \u12a3\u1230\u12f0\u1348! is intentional; applied on 3 lines at 86px (v10)",
-    "v10: reviewer replied 'Approved' - final"
-   ]
+  "reviewer": {
+    "name": "Injera Digital Marketing",
+    "username": "InjeraDm",
+    "chat_id": 6864763984,
+    "previous": "Melat @Mel_Melat 391473037"
   },
-  "nibtera-bus-ticket": {
-   "status": "approved",
-   "version": 1,
-   "headline": "\u1275\u12ac\u1275 \u1260\u1235\u120d\u12ad\u1363 \u1309\u12de \u1260\u1240\u120b\u1209!",
-   "source": "source/nibtera-bus-ticket.html",
-   "image": "posts/nibtera-bus-ticket.png",
-   "feedback_log": [
-    "v1 test run: new post (NIBtera Bus Ticket), headline '\u1275\u12ac\u1275 \u1260\u1235\u120d\u12ad\u1363 \u1309\u12de \u1260\u1240\u120b\u1209!' chosen by Claude; asked Melat to confirm wording",
-    "Melat replied 'Approved' (Nov 18, update 21051526) -> approved at v1"
-   ]
-  },
-  "nibtera-loan": {
-   "status": "dropped",
-   "version": 1,
-   "headline": "\u1265\u12f5\u122d \u1263\u1209\u1260\u1275 \u1206\u1290\u12cd\u1363 \u1260\u1295\u1265\u1270\u122b!",
-   "source": "source/nibtera-loan.html",
-   "image": "posts/nibtera-loan.png",
-   "feedback_log": [
-    "v1: NIBtera Loan post (male model, real NIBtera Loan app screen showing Salary Advance); headline chosen by Claude, asked Melat to check wording; caption draft sent as separate message",
-    "Dropped by Bamlak (Nov 18): not in the weekly services plan; kept only as a spare. Melat told to ignore it."
-   ]
-  },
-  "nibtera-cardless": {
-   "status": "awaiting_review",
-   "version": 4,
-   "headline": "\u12ab\u122d\u12f5 \u1233\u12ed\u12d9\u1363 \u1308\u1295\u12d8\u1265\u12ce\u1295 \u1260\u1235\u120d\u12ad \u12eb\u12cd\u1321!",
-   "source": "source/nibtera-cardless.html",
-   "image": "posts/nibtera-cardless.png",
-   "service_source": "Miro 'This week contents' sticky (Phase 4, Month 9, week 4): NIBtera Cardless",
-   "feedback_log": [
-    "v1: NIBtera Cardless post (female model, real Cardless screen, NIBtera Online logo); headline chosen by Claude",
-    "v2 (Bamlak's edits before Melat replied): headline moved down away from NIB logo; product logo no longer overlaps model's head (photo shifted down, logo smaller); background ATM removed (not NIB's). Standing rules: keep headline well clear of the NIB logo; product logo must never cover the model; no non-NIB ATMs/brands in backgrounds.",
-    "Melat replied 'Approved' right after v2 was sent (treated as approval of Cardless v2; posting day/time not yet given).",
-    "v3: rebuilt from a freshly generated photo (headroom, no ATM/signage, natural hands) per Bamlak's quality feedback on v1/v2; real Cardless screen warped to the tilted phone; headline moved to free sky area left; product logo over foliage. Sent to Melat without waiting for Bamlak. Melat had said 'Approved' to v2.",
-    "Nov 18 (update 21051528): Melat sent NIB headquarters photo (Image 103.png): use it whenever a building appears in a background. Design unchanged; asked Melat whether to add HQ behind model on Cardless or keep as is. Standing rule: only NIB HQ for background buildings.",
-    "Nov 18 (update 21051529): Melat clarified the issue is the far-back blurred skyline in the Cardless background; asked for a fix. Tried removing it by editing: left a visible smudge, so NOT applied. Asked Melat (msg 32) to confirm regenerating the background (NIB HQ vs plain trees/sky). Design unchanged (v3). Needs a regenerated photo (Bamlak).",
-    "Nov 18 (update 21051530): Melat confirmed: regenerate background with NIB HQ behind her. No image-generation tool in this loop, so v4 NOT produced; told Melat it's with Bamlak. TODO (Bamlak): regenerate photo_cardless.png with NIB HQ (project file 'NIB HQ.png') as background, keep same model/phone screen rules, then re-render and send v4.",
-    "Nov 18: creative director changed to @InjeraDm (chat 6864763984). Scheduled checks switched off to save usage; feedback is now checked only when Bamlak asks.",
-    "v4: photo regenerated with NIB HQ in the background (replacing the skyline), same model and pose; real Cardless screen re-warped to the new phone; headline moved to the free road area bottom-left (HQ now fills the top-left). Sent to @InjeraDm."
-   ]
-  },
-  "nibtera-tap": {
-   "status": "awaiting_review",
-   "version": 7,
-   "headline": "\u1235\u12ab\u1295 \u12eb\u12f5\u122d\u1309\u1363 \u1265\u122d \u12ed\u120b\u12a9!",
-   "source": "source/nibtera-tap.html",
-   "image": "posts/nibtera-tap.png",
-   "service_source": "Miro 'This week contents' sticky (Phase 4, Month 9, week 4): 14. NIB Tap",
-   "feedback_log": [
-    "v1: NIB Tap post. Pinterest board NIB INSPOS (floating-items-on-ribbon POS pin, hand-with-phone-in-scene pin) inspired a golden ribbon carrying everyday things (coffee, bag, ticket, bread) out of the phone; man in brown blazer showing real NIBTap QR screen; headline top-left in free space; product logo kept clear of head. Headline wording '\u1235\u120d\u12ad\u12ce\u1295 \u12eb\u1233\u12e9\u1363 \u12ed\u12ad\u1348\u1209!' flagged to Bamlak as day-to-day wording to confirm. Sent to @InjeraDm; no scheduled checks (feedback processed on request).",
-    "v2 (Bamlak): rebuilt from ONE Pinterest pin only (Bureau de Change POS pin: receipt-style ribbon in an S-curve carrying everyday items out of the device), no model. Cream ribbon rises from the real NIBTap QR phone carrying coffee, bag, ticket, bread; headline top-left in free space. Replaces v1; sent to @InjeraDm.",
-    "v3: redone after Bamlak's correction (NIB Tap = send money to a person by scanning their NIBTap QR). ONE pin recreated (Prime Basket POV: hand + phone bottom, second hand from top right); real NIBTap QR screen warped onto phone; headline '\u1235\u12ab\u1295 \u12eb\u12f5\u122d\u1309\u1363 \u1265\u122d \u12ed\u120b\u12a9!' chosen by Claude, wording to be confirmed by Bamlak.",
-    "Reviewer on v3: (1) other phone must be shown scanning the one with the interface; (2) NIBtera Online logo must never move from top-right; (3) NIB International Bank logo gets a white oval background of its own when not legible (branding priority).",
-    "v4: scanner hand now enters from the right edge, phone camera aimed at the QR (overlapping the screen's top-right corner) + white scan brackets and scan line over the QR; NIBtera Online pill back top-right; NIB logo on white oval; headline unchanged.",
-    "Bamlak on v4: scanning looked unrealistic; scanner phone's camera must face the QR phone BUT both screens must be visible, with realistic proportion/perspective.",
-    "v5: high-angle (about 60 deg) photo, two upright phones side by side; left = real NIBTap QR screen, right = scanner viewfinder (my mock: dimmed camera feed of the QR with white brackets and scan line; no real NIB scanner screen exists in Project). Headline switched to yellow for contrast. Composite script: source/comp_two_phones.py.",
-    "Bamlak on v5: scanner phone's back camera was not facing the QR phone (looked side by side); needs the scanner person's point of view; the two hands must not look alike, use the woman's hand from the Project files for the QR phone's owner.",
-    "v6: true first-person scanner POV (man's hand with watch holds scanner phone in foreground, tilted toward the woman's phone further away; woman's hand built from Project refs 'Pretty woman hand' + 'Inside' with clover bracelet). Real NIBTap QR on her phone; scanner viewfinder (my mock) on his. Script source/comp_pov_scan.py.",
-    {
-     "v": 7,
-     "note": "Bamlak (Nov 19): re-do perspective like Paytm inspo - 3/4 side view, two phones angled toward each other, close together, tops nearly touching, both screens visible; all other details kept. v7 built with tilted-screen compositor."
+  "bot": "@IDMNIBbot",
+  "last_update_id": 21051553,
+  "posts": {
+    "nibtera-online": {
+      "status": "approved",
+      "version": 10,
+      "source": "source/nibtera-online.html",
+      "image": "posts/nibtera-online.png",
+      "feedback_log": [
+        "v7: change headline to ንብተራ ኦንላይን!",
+        "v8: change headline back to the first revision (ባንክዎ በእጅዎ!)",
+        "v9: asked to change headline to ኣሰደፈገ ኣሰደፈገ ኣሰደፈ! (not recognisable Amharic) - asked reviewer to confirm, design unchanged",
+        "v9: reviewer confirmed headline ኣሰደፈገ ኣሰደፈገ ኣሰደፈ! is intentional; applied on 3 lines at 86px (v10)",
+        "v10: reviewer replied 'Approved' - final"
+      ]
+    },
+    "nibtera-bus-ticket": {
+      "status": "approved",
+      "version": 1,
+      "headline": "ትኬት በስልክ፣ ጉዞ በቀላሉ!",
+      "source": "source/nibtera-bus-ticket.html",
+      "image": "posts/nibtera-bus-ticket.png",
+      "feedback_log": [
+        "v1 test run: new post (NIBtera Bus Ticket), headline 'ትኬት በስልክ፣ ጉዞ በቀላሉ!' chosen by Claude; asked Melat to confirm wording",
+        "Melat replied 'Approved' (Nov 18, update 21051526) -> approved at v1"
+      ]
+    },
+    "nibtera-loan": {
+      "status": "dropped",
+      "version": 1,
+      "headline": "ብድር ባሉበት ሆነው፣ በንብተራ!",
+      "source": "source/nibtera-loan.html",
+      "image": "posts/nibtera-loan.png",
+      "feedback_log": [
+        "v1: NIBtera Loan post (male model, real NIBtera Loan app screen showing Salary Advance); headline chosen by Claude, asked Melat to check wording; caption draft sent as separate message",
+        "Dropped by Bamlak (Nov 18): not in the weekly services plan; kept only as a spare. Melat told to ignore it."
+      ]
+    },
+    "nibtera-cardless": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "ካርድ ሳይዙ፣ ገንዘብዎን በስልክ ያውጡ!",
+      "source": "source/nibtera-cardless.html",
+      "image": "posts/nibtera-cardless.png",
+      "service_source": "Miro 'This week contents' sticky (Phase 4, Month 9, week 4): NIBtera Cardless",
+      "feedback_log": [
+        "v1: NIBtera Cardless post (female model, real Cardless screen, NIBtera Online logo); headline chosen by Claude",
+        "v2 (Bamlak's edits before Melat replied): headline moved down away from NIB logo; product logo no longer overlaps model's head (photo shifted down, logo smaller); background ATM removed (not NIB's). Standing rules: keep headline well clear of the NIB logo; product logo must never cover the model; no non-NIB ATMs/brands in backgrounds.",
+        "Melat replied 'Approved' right after v2 was sent (treated as approval of Cardless v2; posting day/time not yet given).",
+        "v3: rebuilt from a freshly generated photo (headroom, no ATM/signage, natural hands) per Bamlak's quality feedback on v1/v2; real Cardless screen warped to the tilted phone; headline moved to free sky area left; product logo over foliage. Sent to Melat without waiting for Bamlak. Melat had said 'Approved' to v2.",
+        "Nov 18 (update 21051528): Melat sent NIB headquarters photo (Image 103.png): use it whenever a building appears in a background. Design unchanged; asked Melat whether to add HQ behind model on Cardless or keep as is. Standing rule: only NIB HQ for background buildings.",
+        "Nov 18 (update 21051529): Melat clarified the issue is the far-back blurred skyline in the Cardless background; asked for a fix. Tried removing it by editing: left a visible smudge, so NOT applied. Asked Melat (msg 32) to confirm regenerating the background (NIB HQ vs plain trees/sky). Design unchanged (v3). Needs a regenerated photo (Bamlak).",
+        "Nov 18 (update 21051530): Melat confirmed: regenerate background with NIB HQ behind her. No image-generation tool in this loop, so v4 NOT produced; told Melat it's with Bamlak. TODO (Bamlak): regenerate photo_cardless.png with NIB HQ (project file 'NIB HQ.png') as background, keep same model/phone screen rules, then re-render and send v4.",
+        "Nov 18: creative director changed to @InjeraDm (chat 6864763984). Scheduled checks switched off to save usage; feedback is now checked only when Bamlak asks.",
+        "v4: photo regenerated with NIB HQ in the background (replacing the skyline), same model and pose; real Cardless screen re-warped to the new phone; headline moved to the free road area bottom-left (HQ now fills the top-left). Sent to @InjeraDm."
+      ]
+    },
+    "nibtera-tap": {
+      "status": "awaiting_review",
+      "version": 7,
+      "headline": "ስካን ያድርጉ፣ ብር ይላኩ!",
+      "source": "source/nibtera-tap.html",
+      "image": "posts/nibtera-tap.png",
+      "service_source": "Miro 'This week contents' sticky (Phase 4, Month 9, week 4): 14. NIB Tap",
+      "feedback_log": [
+        "v1: NIB Tap post. Pinterest board NIB INSPOS (floating-items-on-ribbon POS pin, hand-with-phone-in-scene pin) inspired a golden ribbon carrying everyday things (coffee, bag, ticket, bread) out of the phone; man in brown blazer showing real NIBTap QR screen; headline top-left in free space; product logo kept clear of head. Headline wording 'ስልክዎን ያሳዩ፣ ይክፈሉ!' flagged to Bamlak as day-to-day wording to confirm. Sent to @InjeraDm; no scheduled checks (feedback processed on request).",
+        "v2 (Bamlak): rebuilt from ONE Pinterest pin only (Bureau de Change POS pin: receipt-style ribbon in an S-curve carrying everyday items out of the device), no model. Cream ribbon rises from the real NIBTap QR phone carrying coffee, bag, ticket, bread; headline top-left in free space. Replaces v1; sent to @InjeraDm.",
+        "v3: redone after Bamlak's correction (NIB Tap = send money to a person by scanning their NIBTap QR). ONE pin recreated (Prime Basket POV: hand + phone bottom, second hand from top right); real NIBTap QR screen warped onto phone; headline 'ስካን ያድርጉ፣ ብር ይላኩ!' chosen by Claude, wording to be confirmed by Bamlak.",
+        "Reviewer on v3: (1) other phone must be shown scanning the one with the interface; (2) NIBtera Online logo must never move from top-right; (3) NIB International Bank logo gets a white oval background of its own when not legible (branding priority).",
+        "v4: scanner hand now enters from the right edge, phone camera aimed at the QR (overlapping the screen's top-right corner) + white scan brackets and scan line over the QR; NIBtera Online pill back top-right; NIB logo on white oval; headline unchanged.",
+        "Bamlak on v4: scanning looked unrealistic; scanner phone's camera must face the QR phone BUT both screens must be visible, with realistic proportion/perspective.",
+        "v5: high-angle (about 60 deg) photo, two upright phones side by side; left = real NIBTap QR screen, right = scanner viewfinder (my mock: dimmed camera feed of the QR with white brackets and scan line; no real NIB scanner screen exists in Project). Headline switched to yellow for contrast. Composite script: source/comp_two_phones.py.",
+        "Bamlak on v5: scanner phone's back camera was not facing the QR phone (looked side by side); needs the scanner person's point of view; the two hands must not look alike, use the woman's hand from the Project files for the QR phone's owner.",
+        "v6: true first-person scanner POV (man's hand with watch holds scanner phone in foreground, tilted toward the woman's phone further away; woman's hand built from Project refs 'Pretty woman hand' + 'Inside' with clover bracelet). Real NIBTap QR on her phone; scanner viewfinder (my mock) on his. Script source/comp_pov_scan.py.",
+        {
+          "v": 7,
+          "note": "Bamlak (Nov 19): re-do perspective like Paytm inspo - 3/4 side view, two phones angled toward each other, close together, tops nearly touching, both screens visible; all other details kept. v7 built with tilted-screen compositor."
+        }
+      ]
+    },
+    "nib-mastercard": {
+      "version": 6,
+      "status": "awaiting_review",
+      "headline": "ንብ ማስተር ካርድ",
+      "ribbon": "የጉዞዎ ሁነኛ አጋር!",
+      "photo": "photo_card.png",
+      "feedback_log": [
+        {
+          "v": 2,
+          "note": "Bamlak (Nov 20): always add NIBtera Online logo (top-right pill); headline in one line."
+        },
+        {
+          "v": 3,
+          "note": "Bamlak (Nov 20): copy headline font style/boldness/size from his QR reference post; ribbon must be fully rounded (oval on all corners), not squared."
+        },
+        {
+          "v": 4,
+          "note": "Reviewer (@InjeraDm, Nov 20): first tagline wording is \"የመዝናኛዬ ሁነኛዬ አጋር!\" and keep the quotation marks - intentional."
+        },
+        {
+          "v": 5,
+          "note": "Reviewer replied to the Master Card v4 file (Nov 20): make ንብ ማስተር ካርድ the top tagline; second tagline (pill) becomes የጉዞ ሁነኛ አጋር!"
+        },
+        {
+          "v": 6,
+          "note": "Reviewer (Nov 20, sent right after v5): second tagline is \"የጉዞዎ ሁነኛ አጋር!\" (ዎ)."
+        }
+      ]
+    },
+    "nib-mastercard-2": {
+      "version": 3,
+      "status": "awaiting_review",
+      "headline": "ንብ ማስተር ካርድ",
+      "ribbon": "የጉዞዎ ሁነኛ አጋር!",
+      "photo": "photo_card2.png",
+      "feedback_log": [
+        {
+          "v": 2,
+          "note": "Bamlak (Nov 20): shadow behind taglines too dark - lightened scrim (.72/.5 -> .42/.27)."
+        },
+        {
+          "v": 2,
+          "note": "First v2 send was a stale cached copy (v1); resent correct v2 via commit-pinned URL, size verified."
+        },
+        {
+          "v": 3,
+          "note": "Reviewer replied to traveller v2 file (Nov 20): top tagline ንብ ማስተር ካርድ; second tagline የጉዞዎ ሁነኛ አጋር!"
+        }
+      ]
+    },
+    "nibtera-building": {
+      "version": 4,
+      "status": "awaiting_review",
+      "headline": "የህንጻዎን አስተዳደር ካሉበት ሆነው በ[NIBtera Building logo]",
+      "photo": "photo_bld.png",
+      "footer_style": "pill band (yellow Follow-us section + brown band, white text), from approved Remit sample",
+      "feedback_log": [
+        {
+          "v": 2,
+          "note": "Bamlak (Nov 20): approved-post honeycomb bg for white-bg images; yellow+brown mixed tagline; tagline moved lower; added smaller CTA \"ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!\" with App Store/Google Play badges."
+        },
+        {
+          "v": 3,
+          "note": "Reviewer (@InjeraDm, Nov 20): move download icons + text lower for more space below the tagline."
+        },
+        {
+          "v": 4,
+          "note": "Reviewer (@InjeraDm, Nov 20): tagline changed to \"የህንጻዎን አስተዳደር ካሉበት ሆነው በ[logo]\"."
+        }
+      ]
+    },
+    "nibtera-apps": {
+      "version": 3,
+      "status": "awaiting",
+      "file": "posts/nibtera-apps.png",
+      "source": "source/nibtera-apps.html"
+    },
+    "nibtera-apps-concepts": {
+      "status": "awaiting choice",
+      "files": [
+        "posts/nibtera-apps-c1.png",
+        "posts/nibtera-apps-c2.png",
+        "posts/nibtera-apps-c3.png"
+      ],
+      "note": "Umbrella / Hive / Woven Roof rough drafts for creative director to choose"
+    },
+    "nibtera-bee-hunt": {
+      "version": 4,
+      "file": "source/renders/nibtera-bee-hunt4.png",
+      "source": "source/nibtera-bee-hunt4.html",
+      "status": "awaiting_review",
+      "canva_page": {
+        "page_id": "PBVv6s7cWMmFSM8y",
+        "page_number": 74
+      },
+      "telegram_message_id": 215,
+      "note": "Sunday Interactive: 7 hidden bees; the 7th is the lower dot of the comma after ከልብ in the sign-off. Sent as Canva export via export URL."
+    },
+    "nibtera-smart": {
+      "version": 2,
+      "file": "posts/nibtera-smart2.png"
+    },
+    "nibtera-fayda": {
+      "version": 3,
+      "file": "posts/nibtera-fayda3.png"
+    },
+    "nibtera-remit": {
+      "status": "awaiting_review",
+      "version": 1,
+      "headline": "ከውጭ ወደ ሀገር ቤት፣ በቀላሉ!",
+      "source": "source/nibtera-remit.html",
+      "image": "posts/nibtera-remit.png",
+      "service_source": "Bamlak requested NIBtera Remit launch post (Nov 25); Pinterest inspo: LemFi 'Every Transfer Brings You Closer' family-with-phone pin",
+      "feedback_log": [
+        "v1: NIBtera Remit launch post; ChatGPT family scene (NIB male/female/kid models, phone back to camera, no invented Remit UI) cut out onto yellow; no Remit screen/logo in project files so NIBtera Online logo used top-right"
+      ]
+    },
+    "nibtera-qr": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "በአንድ ስካን፣ ክፍያ ተፈጸመ!",
+      "source": "source/nibtera-qr2.html",
+      "image": "posts/nibtera-qr2.png",
+      "service_source": "Miro Phase 4, Month 10, Week 1 (Nov 23-29): Thursday slot carries the NIBtera QR caption",
+      "feedback_log": [
+        "v1: NIBtera QR post. ONE Pinterest pin (Epic Pay 'Every scan has a story': hand scanning a QR stand, low angle) recreated in ChatGPT with the real NIB QR stand (ETHQR); scene top extended 140px for headline room; headline top-right; sent to @InjeraDm. Wording flagged to Bamlak for confirmation.",
+        "v2 (Bamlak, before review): reverse the direction of the stand and hand/phone because a previously approved QR post has the same direction. ChatGPT regenerated the scene: stand on the right, hand and phone from the left (stand text not mirrored); top extended 70px; layout otherwise unchanged. v1 file kept until approval."
+      ]
+    },
+    "nibtera-telebirr": {
+      "version": 4,
+      "file": "posts/nibtera-telebirr4.png",
+      "source": "source/nibtera-telebirr4.html",
+      "status": "awaiting_review",
+      "feedback_log": [
+        "v2 (requester): honeycomb bg when empty, 'ከቴሌብር' in telebirr blue, realistic flame rising from phone without covering screen",
+        "v2 (requester): honeycomb bg when empty, first headline line in telebirr blue #0070b8, realistic wispy smoke rising from phone top without covering screen",
+        "v3 (requester): use updated NIB ATM (attached reference), more visible honeycomb, App Store/Google Play badges with ንብ ተራ ኦንላይንን አውርደው ይጠቀሙ! tagline",
+        "v4 (requester): sign-off in honey on brown like the supplied artwork; tagline ንብተራ ኦንላይንን አውርደው ይጠቀሙ! written without a card; ATM redrawn slim like the reference"
+      ]
+    },
+    "nibtera-vcard": {
+      "version": 4,
+      "file": "posts/nibtera-vcard4.png",
+      "source": "source/nibtera-vcard4.html",
+      "status": "awaiting_review",
+      "feedback_log": [
+        "v2 (requester): removed coins and phone UI; NIBtera Online logo top-right; NIB yellow-cream theme (no orange); tagline ያሻዎትን በስልክዎ ይገበያዩ !; app-store badges + ንብ ተራ ኦንላይንን አውርደው ይጠቀሙ! CTA",
+        "v3 (requester): tagline ያሻዎትን በስልክዎ ይገበያዩ!, CTA ንብተራ ኦንላይንን አውርደው ይጠቀሙ! with store badges, bag + watch tiles moved up so CTA no longer covers bag",
+        "v4 (requester): sign-off in honey on brown like the supplied artwork; tagline ንብተራ ኦንላይንን አውርደው ይጠቀሙ! written without a card"
+      ]
+    },
+    "nibtera-phone": {
+      "version": 4,
+      "file": "posts/nibtera-phone4.png",
+      "status": "awaiting_review",
+      "service": "NIB By Phone Number"
+    },
+    "nib-world-elite-debit": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "ንብ ወርልድ ኢሊት ዴቢት ካርድ / ቀዳሚ ምርጫዎ!",
+      "source": "source/nib-world-elite-debit.html",
+      "image": "posts/nib-world-elite-debit.png",
+      "service_source": "Bamlak supplied the card photo (man holding NIB World Elite Debit card) and the golden-sunset background plus both taglines; Miro/Pinterest/ChatGPT steps replaced by his supplied images",
+      "feedback_log": [
+        "v1: sunset bg, supplied transparent man+card cut-out unchanged, headline bottom-left 3 lines white+honey with dark scrim, honey pill tagline, brown full band footer with honey pieces, NIB white pill left, NIBtera Online white pill right",
+        "v2 (Bamlak): background didn't fit the man's high camera angle/legs -> generated a new golden-sunset plate in ChatGPT shot from a high angle (ground plane seen from above, sun glare upper-left), re-placed contact + cast shadows under his shoes; everything else unchanged",
+        "v3 (creative director, Miro sticky on v2): 'The shadow of the feet needs fixing!!!' -> replaced blob ellipses with a shadow cast from the man's own leg/shoe silhouette, starting at the sole contact lines (left toe->heel, right heel->toe), sheared away from the sun (upper-left), foreshortened, sharp at contact and softer/fading with distance, plus a thin contact occlusion; script work/shadow_wed.py",
+        "v4 (Bamlak): taglines moved to the top-left: headline 61px below the NIB logo, tagline pill exactly double that gap (122px) below the headline; headline 84px, pill text 32px so it clears the hand; scrim moved behind the headline for contrast. Everything else unchanged"
+      ]
+    },
+    "nibtera-taxi": {
+      "version": 2,
+      "file": "posts/nibtera-taxi.png",
+      "status": "awaiting_review"
+    },
+    "nibtera-online-sofa": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "ንብተራ ኦንላይን / የብልሆች ምርጫ!",
+      "source": "source/nibtera-online-sofa.html",
+      "image": "posts/nibtera-online-sofa.png",
+      "inspo": "Talabat sofa ad supplied by Bamlak (Dec 1)",
+      "feedback_log": [
+        "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA 'ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code",
+        "v2 (Bamlak, Dec 2): headline spelling changed from የብልህዎች to የብልሆች"
+      ]
+    },
+    "nibtera-askuala": {
+      "status": "awaiting_review",
+      "version": 1,
+      "headline": "የትምህርት ቤት ክፍያ በስልክ!",
+      "source": "source/nibtera-askuala.html",
+      "image": "posts/nibtera-askuala.png",
+      "service_source": "Miro 'This week contents' list (Month 10): NIBtera Askuala = pay school fees (confirmed by Bamlak)",
+      "feedback_log": [
+        "v1: Askuala post; Pinterest + ChatGPT steps skipped (Chrome not connected, Bamlak chose to build from NIB assets); real Mini Apps screen on gold phone with NIBASKUALA tile highlighted; no model photo"
+      ]
+    },
+    "nibtera-pos": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "ንብ ፖስ / ምቹ! አስተማማኝ! ፈጣን!",
+      "source": "source/nibtera-pos4.html",
+      "image": "posts/nibtera-pos4.png",
+      "inspo": "Maysarah payment-methods post (hands passing card to POS) supplied by Bamlak (Dec 2)",
+      "service_source": "Bamlak supplied the service (NIBtera POS), taglines, inspo, POS, Platinum card and hand references (Miro/Pinterest steps replaced)",
+      "feedback_log": [
+        "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre",
+        "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval.",
+        "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval.",
+        "v4 (Bamlak, Dec 7): redo at 1654 x 1645. Same design as v3; scene upscaled 1.319x and the exact POS screen + card re-composited at native scale (SC=1.318979 in work/pos/comp2.py), HTML stage scaled and cropped 4px top / 5px bottom, rendered with source/render_wh.py. v1-v3 files kept until approval."
+      ],
+      "size": "1654x1645"
+    },
+    "nibtera-vcard-jumma": {
+      "version": 2,
+      "file": "posts/nibtera-vcard-jumma.png",
+      "source": "source/nibtera-vcard-jumma.html",
+      "status": "awaiting_review",
+      "feedback_log": [
+        "v1: Jumma virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
+        "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday"
+      ]
+    },
+    "nibtera-vcard-sunday": {
+      "version": 5,
+      "file": "posts/nibtera-vcard-sunday.png",
+      "source": "source/nibtera-vcard-sunday.html",
+      "status": "awaiting_review",
+      "feedback_log": [
+        "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
+        "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday",
+        "v3 (Bamlak: quality low, font too big): rebuilt with real gold phone photo (reflection plate removed, phone_gold_clean.png) holding the exact Virtual Card screenshot at native-ish scale, embossed shaded honeycomb + glowing yellow disc + soft vignette, headline 176->124px, pill 58->42px, CTA 30->28px, left column vertically centred; generator work/vc_sunday_v3.py"
+      ]
+    },
+    "nibtera-qr-boutique": {
+      "status": "awaiting_review",
+      "version": 6,
+      "headline": "በንብ 'QR'ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-boutique.html",
+      "image": "posts/nibtera-qr-boutique.png",
+      "service_source": "Bamlak supplied the scene (woman holding NIB EthQR stand in a perfume boutique) and both taglines; Miro/Pinterest/ChatGPT steps replaced by his supplied image",
+      "feedback_log": [
+        "v1: full-bleed boutique photo unchanged, headline right-aligned top-right (white + honey 'QR') on soft brown scrim, honey pill 5% tagline under it, floating yellow pill footer with white outline and brown pieces, NIB white pill left, NIBtera QR white pill right",
+        "v2 (Bamlak): base image swapped to new boutique photo (woman in honey polo + brown apron at counter with QR stand); headline 80px moved up to clear her hair, 5% pill narrowed (34px) and raised; everything else unchanged",
+        "v3 (Bamlak): taglines larger and split either side of her: headline left (104px, 2 lines white + honey 'QR', brown scrim moved left), 5% pill right under the NIBtera QR logo (42px), level with headline line 1",
+        "v4 (Bamlak): both taglines placed lower: headline top 146->222 (98px), 5% pill 150->300 (39px) beside her face; scrim lowered to match",
+        "v5 (Bamlak): base image changed to café scene (waitress shows QR stand, customer scans with phone); tagline ተመላሽ->ጉርሻ with ! added; second tagline now directly beneath the headline as a brown pill with honey outline and a large honey '5%'; headline one line top-centre-right; download line + store badges added under it (phone in scene)"
+      ]
+    },
+    "nib-mastercard-paris": {
+      "version": 2,
+      "status": "awaiting_review",
+      "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣",
+      "ribbon": "ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-paris.html",
+      "image": "posts/nib-mastercard-paris.png",
+      "feedback_log": [
+        "v1 (Bamlak, Dec 7): redesign of the Paris/Eiffel Mastercard post; regenerated ChatGPT base image with NIB Female Model 2 in the original trench-coat outfit; white gradient kept; tagline + rewards strip like nib-mastercard-travel; footer = yellow band with brown left cap (like the approved Passbook post).",
+        "v2 (Bamlak): taglines copied from nib-mastercard-travel (headline, pill, English info box); rendered at 1654x1654 via source/render_hd.py (device scale 1654/1254)."
+      ],
+      "size": "1654x1654"
+    },
+    "nib-mastercard-travel": {
+      "version": 3,
+      "status": "awaiting_review",
+      "size": "1654x1654",
+      "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣",
+      "ribbon": "ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-travel.html",
+      "image": "posts/nib-mastercard-travel.png",
+      "feedback_log": [
+        "v1 (Bamlak, Dec 7): redesign of the Mastercard travel post with a regenerated ChatGPT airport image (same model, brown suit), tagline set by Bamlak, layout in style of his Mastercard rewards reference.",
+        "v2 (Bamlak): top-right \"Spend Worldwide. Get Rewarded!\" in brand yellow; sign-off in its own thin brown pill, yellow bee-line arc outside above it.",
+        "v3 (Bamlak): re-rendered at 1654x1654 (source/render_hd.py)."
+      ]
+    },
+    "nib-mastercard-plane": {
+      "version": 1,
+      "status": "awaiting_review",
+      "size": "1654x1654",
+      "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣",
+      "ribbon": "ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-plane.html",
+      "image": "posts/nib-mastercard-plane.png",
+      "feedback_log": [
+        "v1 (Bamlak, Dec 7): redesign of the airplane Mastercard post; regenerated ChatGPT cabin image with NIB Male Model 1 in the original outfit (rust linen shirt, white tee, beige trousers, white backpack); taglines, info box, rewards strip and footer same as nib-mastercard-travel; white gradient left; 1654x1654."
+      ]
+    },
+    "nibtera-qr-market": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-market2.html",
+      "image": "posts/nibtera-qr-market2.png",
+      "service_source": "Bamlak: NIBtera QR, logos/taglines from the café post, supermarket checkout inspo he supplied",
+      "feedback_log": [
+        "v1: ChatGPT supermarket checkout (NIB Male Model 3 cashier with brown apron holding the real NIB EthQR stand, NIB Female Model 5 customer in olive hijab scanning with phone); exact stand insert overlaid in code with thumb in front; café post logos/headline/5% pill/download CTA moved to top-centre; floating yellow pill footer; 1654x1654",
+        "v2 (Bamlak): his supplied base image (cashier in beige shirt + brown apron, woman with curly hair, yellow scarf, tan bag); QR stand insert replaced in code with the real NIB EthQR artwork, thumb kept in front; download line + badges moved off the tagline stack into a translucent brown card mid-scene between the two faces"
+      ]
+    },
+    "nibtera-jumma-chair": {
+      "version": 2,
+      "file": "posts/nibtera-jumma-chair2.png",
+      "source": "source/nibtera-jumma-chair2.html",
+      "status": "awaiting_review",
+      "size": 1654,
+      "feedback_log": [
+        "v1: Jumu'ah Halal post from Bamlak-supplied chair-phone inspo; chair recoloured to Halal green, legs + phone to Halal gold, exact NIBtera Halal homepage warped onto the bent screen (status bar + plain gaps added, no UI element altered)",
+        "v2 (Bamlak): phone moved left (faces into the post), taglines right-aligned on the right, crescent/star removed; chair recolour + interface regenerated in ChatGPT, wrong UI text (Send to NIB Bank, promo banner, carousel card) replaced with the exact screenshot via local homographies"
+      ]
+    },
+    "nibtera-vcard-palm": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "ካርድዎ በእጅዎ!",
+      "source": "source/nibtera-vcard-palm.html",
+      "image": "posts/nibtera-vcard-palm.png",
+      "service_source": "Requested by Bamlak (Dec 8): NIB Virtual Card, inspo supplied (floating glass Instagram panel over palm)",
+      "feedback_log": [
+        "v1: recreated Bamlak's inspo: NIB Male Model 1 (ChatGPT scene, face unchanged, brown tee, warm brown studio) with the exact NIB Virtual Card overlaid in code floating over his palm; headline ካርድዎ በእጅዎ!, pill ዓለም አቀፍ ግብይት በቀላሉ!, download CTA + badges; NIBtera Virtual Card logo top-right; 1654px",
+        "v2 (Bamlak): top-right logo -> NIBtera Online; world-map pattern added to brown bg (ChatGPT); t-shirt changed to honey yellow; CTA line + store badges moved much lower with clear gap below the pill tagline"
+      ]
+    },
+    "nibtera-vcard-rewards": {
+      "status": "awaiting_review",
+      "version": 6,
+      "headline": "ድንበር ሳይገድብዎ ይዝናኑ፣ / ሽልማቶችን ያግኙ!",
+      "source": "source/nibtera-vcard-rewards.html",
+      "image": "posts/nibtera-vcard-rewards.png",
+      "service_source": "Bamlak (Dec 8): redesign of the NIB Virtual Card palm post + World Elite and Nib Mastercard cards, rewards concept from the Paris Mastercard post",
+      "feedback_log": [
+        "v1: same model/bg/pose as nibtera-vcard-palm v2; Mastercard + NIB logo (white pill) top-left, 'Spend Worldwide. Get Rewarded!' top-right, headline/pill from Paris post; World Elite (Bamlak-supplied flat card) + Nib Mastercard added on the right; prizes strip (TV, iPhone 17, Apple Watch, Trip Gift Voucher); CTA/badges dropped (no phone); 1654px",
+        "v2 (Bamlak): all three cards (Virtual, World Elite, Nib Mastercard) now equal size, side by side over his palm (ChatGPT regenerated the hand empty; exact card art composited in code); top tagline lowered + enlarged (42/66px); added 'Unlock the World. Spend Globally. Get Rewarded' above the prizes box; prizes box restructured 2x2 in the freed right side",
+        "v3: tagline as top-right logo; removed card shadows/effects; hi-res cards; removed yellow stroke on footer pill",
+        "v4: top-right tagline smaller and angled (-5deg) like reference",
+        "v5 (director): ይዝናኑ->ይገበያዩ; 'Get Rewarded with Nib Mastercards!'; prizes much lower; virtual card shown as phone with NIB Virtual Card interface, in the middle",
+        "v6 (user): phone body brand yellow"
+      ]
+    },
+    "nibtera-sunday-chair": {
+      "version": 2,
+      "file": "posts/nibtera-sunday-chair2.png",
+      "source": "source/nibtera-sunday-chair.html",
+      "status": "awaiting_review",
+      "size": 1654,
+      "canva_page": {
+        "page_id": "PB2NTHPVxwfYZMqL",
+        "page_number": 43
+      },
+      "note": "Canva sized export (1654) refused with access error; default export is 530px, so the 1654 render was sent",
+      "feedback_log": [
+        "v1: Sunday greeting (መልካም ዕለተ ሰንበት!) version of the chair-phone post; chair mirrored to lean left, NIB brown/honey, exact NIBtera homepage overlaid on ChatGPT render",
+        "v2 (Bamlak): CTA+badges lower, exclamation mark brown, pill stroke removed, new ChatGPT screen flowing over the bend (no gap) with exact promo text patched in"
+      ]
+    },
+    "nibtera-remit-collage": {
+      "status": "awaiting_review",
+      "version": 1,
+      "headline": "ቤተሰብዎን / ከሩቅ ይደግፉ!",
+      "source": "source/nibtera-remit-collage.html",
+      "image": "posts/nibtera-remit-collage.png",
+      "service_source": "Bamlak (Dec 8): creative exploration, Claude picked NIBtera Remit; inspo @abyssiniadesign jebena collage",
+      "canva_page": {
+        "page_id": "PBXvJvQdXxFNvJzK",
+        "page_number": 46,
+        "size": "1654x1654 units, exports 1654px by default",
+        "old_530_page": 44
+      },
+      "feedback_log": [
+        "v1: ChatGPT collage (greyscale man's hand tilts phone like a jebena, honey pours into sini cup held by woman's hand; brown + cream woven discs on honey paper); exact NIBtera homepage overlaid on the phone; pill ንብተራ ሬሚት; CTA + badges; brown band footer. Canva custom-size export refused, sent the 1654 render.",
+        "Canva size fixed: new 1654-unit page 46 exports 1654x1654 (the 530-unit page 44 only exports 530px)."
+      ]
+    },
+    "nibtera-all-in-one": {
+      "status": "awaiting_review",
+      "version": 1,
+      "headline": "ሁሉም / በአንድ!",
+      "source": "source/nibtera-all-in-one.html",
+      "image": "posts/nibtera-all-in-one.png",
+      "service_source": "Bamlak (Dec 8): creative exploration, Claude picked NIBtera Online (all services); inspo @dschwen Connect-Four grid",
+      "canva_page": {
+        "page_id": "PB2v1j3h7S37g2sC",
+        "page_number": 47,
+        "size": "1654x1654 units, exports 1654px by default",
+        "old_530_page": 45
+      },
+      "feedback_log": [
+        "v1: code-drawn brown board 5x3, honey/cream tokens with service icons (school fees, bus, QR, transfer, fuel, card, top-up, bills, building, cash), NIB bee token dropping into col 5; pill ሁሉም አገልግሎቶች በአንድ መተግበሪያ!; CTA + badges; yellow band footer. Canva custom-size export refused, sent the 1654 render.",
+        "Canva size fixed: new 1654-unit page 47 exports 1654x1654 (the 530-unit page 45 only exports 530px)."
+      ]
+    },
+    "nibtera-qr-stall": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!”",
+      "source": "source/nibtera-qr-stall.html",
+      "image": "posts/nibtera-qr-stall.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 9): NIBtera QR, his inspo 's' (laughing vendor at market stall), NIB Male Model 2, taglines from the approved NIBtera QR supermarket post",
+      "canva_page": {
+        "page_id": "PBZHMbm683wB5M11",
+        "page_number": 53
+      },
+      "note": "Canva 1654 export done; sandbox could not download it (proxy 403), so Telegram got the Canva export URL and posts/ holds the identical 1654 render",
+      "feedback_log": [
+        "v1: ChatGPT recreation of the market-stall inspo with NIB Male Model 2 (straw hat, cream shirt, brown apron, arms open), real NIB EthQR insert overlaid on the stand in code; headline top-left white + honey 'QR', honey 5% pill, CTA + badges in translucent brown card bottom-right; floating brown pill footer with honey outline",
+        "v2 (Bamlak): sharper QR stand (insert composited at full 1654 res), golden whoosh removed (ChatGPT clean regeneration), CTA text+badges centred in the pill, new third tagline “ነጋዴ ነኝ!” in the honey pill style at right of hat, headline now “በንብ 'QR' እያገበያየሁ ነው!” in quotation marks, second tagline ከ5% ጉርሻ ጋር!"
+      ]
+    },
+    "nib-mastercard-bags": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-bags4.html",
+      "image": "posts/nib-mastercard-bags.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 9): Nib Mastercard, taglines/logos/prizes/positions from nibtera-vcard-rewards v6, inspo = hand with shopping bags",
+      "feedback_log": [
+        "v1: ChatGPT approved 'Pretty woman hand' giving a thumbs up with 6 blank brand-coloured shopping bags on the wrist, cut out onto a ChatGPT brown world-map backdrop (graded to NIB brown); World Elite card, yellow phone with Nib Virtual Card UI and Nib Mastercard fanned beside the fist; honey glow; taglines, prizes box, logos and cream footer card as in the rewards post",
+        "v4: background of the side-grip hand removed with ChatGPT's own Remove BG (transparency recovered by white/black capture matting) instead of my script, to clear white marks between the strings"
+      ],
+      "canva_page": {
+        "page_id": "PBQ4sDPdyFnphcBG",
+        "page_number": 56
+      },
+      "file": "posts/nib-mastercard-bags4.png"
+    },
+    "nib-mastercard-world": {
+      "status": "awaiting_review",
+      "version": 3,
+      "source": "nib-mastercard-world.html",
+      "file": "posts/nib-mastercard-world3.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 9): second Nib Mastercard post, same taglines/logos/prize slot, new image, background and footer",
+      "inspo": "https://www.pinterest.com/pin/740912576246985448/",
+      "feedback_log": [
+        "v1: NIB Female Model 2 as a traveller with a honey suitcase (ChatGPT, cut out with ChatGPT Remove BG) on a cream disc, honey hex-outline background, dotted flight path; right column headline, brown ribbon, phone + 2 cards separate, slim brown English pill, prizes box; cream footer band with brown top stripe and dividers"
+      ],
+      "canva_page": {
+        "page_id": "PBcTDDfTPLJfpxGp",
+        "page_number": 58
+      }
+    },
+    "nibtera-qr-bakery": {
+      "status": "awaiting_review",
+      "version": 9,
+      "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ! / “ነጋዴ ነኝ!”",
+      "source": "source/nibtera-qr-bakery.html",
+      "image": "posts/nibtera-qr-bakery.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 10): NIBtera QR, his bakery-chef inspo, NIB Female Model 1",
+      "canva_page": {
+        "page_id": "PBqfzBZnxLh6QPHR",
+        "page_number": 60
+      },
+      "telegram_message_id": 189,
+      "note": "Canva export must use export_quality pro (regular export is visibly blurred). Telegram file 0060-9080907554731582824.png, 2107107 bytes, sharpness matches render. Stray 530px Canva page 59 still to delete by hand.",
+      "feedback_log": [
+        "v1: chef in bakery holding NIB EthQR stand, top-centre headline, right pills, yellow band footer",
+        "v2 (Bamlak): campaign taglines like the other NIBtera QR posts (removed the extra top tagline), CTA + store badges moved down beside the footer (standing rule: always), thin honeycomb sketch on the top half; exported Canva at pro quality (regular quality was blurry)",
+        "v3 (Bamlak): added the “ነጋዴ ነኝ!” honey pill (as on the stall post); replaced the WHOLE QR stand paper with the real stand image (v1/v2 only covered the top, leaving two different whites) and levelled the paper white to one tone",
+        "v4: headline -> በንብ 'QR' እያገበያየሁ ነው! (quotes intentional)",
+        "v5: whole headline wrapped in double quotes “…” (inner 'QR' single quotes kept)",
+        "v6: second tagline -> ከ5% ጉርሻ ጋር!",
+        "v7: download CTA removed; “ነጋዴ ነኝ!” moved to its spot (bottom-left); top-right pill -> እርስዎም ያገበያዩ!",
+        "v8: “ነጋዴ ነኝ!” pill brown fill with yellow text",
+        "v9: top-right pill -> እርስዎም እያገበያዩ ጉርሻ ያግኙ! (two lines)"
+      ]
+    },
+    "nibtera-qr-stall-monday": {
+      "status": "awaiting_review",
+      "version": 2,
+      "source": "source/nibtera-qr-stall-monday.html",
+      "image": "posts/nibtera-qr-stall-monday.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 12): NIBtera QR stall post with the three taglines replaced by the Monday greeting መልካም የሥራ ሳምንት! in Nokia",
+      "feedback_log": [
+        "v1: removed the quoted headline, the 5% pill and the ነጋዴ ነኝ pill; greeting honey መልካም 176px + white የሥራ ሳምንት! 80px with brown offset shadow, top-left; scrim lightened; rest unchanged",
+        "v2: greeting lowered (top 170px, size 164px); download CTA with badges removed"
+      ],
+      "canva_page": {
+        "page_id": "PB06gdrYdmm9bX88",
+        "page_number": 63
+      },
+      "telegram_message_id": 190,
+      "note": "Canva pro export sent to Telegram by URL (file 0063-5072704090147142490.png, 3099695 bytes); sandbox cannot download from Canva"
+    },
+    "nibtera-qr-elec": {
+      "status": "approved",
+      "version": 1,
+      "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-elec.html",
+      "image": "posts/nibtera-qr-elec.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 1, same taglines/concept as the bakery post",
+      "inspo": "https://www.pinterest.com/pin/1036742776733174696/",
+      "canva_page": {
+        "page_id": "PBgTVsXdkmfzykZf",
+        "page_number": 64
+      },
+      "telegram_message_id": 192,
+      "note": "Canva pro export sent to Telegram by URL (file 0064-887734349183194116.png, 2492051 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
+      "feedback_log": [
+        "v1: ChatGPT electronics/phone-accessories shop, NIB Male Model 1 in honey polo + brown trousers holding the stand toward camera; exact NIB EthQR insert aligned by SIFT homography, fingers kept in front; headline stacked mid-left on cream wash, brown 5% pill, honey two-line pill, brown ነጋዴ ነኝ pill beside his head; full-width brown band footer with honey top rule",
+        "Bamlak (Dec 14): perfect, approved"
+      ]
+    },
+    "nib-mastercard-giant": {
+      "status": "awaiting_review",
+      "version": 3,
+      "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-giant.html",
+      "image": "posts/nib-mastercard-giant.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 1, same taglines/concept as recent Mastercard posts",
+      "inspo": "Pinterest: woman resting hand on giant tilted card (white studio)",
+      "canva_page": {
+        "page_id": "PB7whjlHNsTrLNKb",
+        "page_number": 65
+      },
+      "telegram_message_id": 197,
+      "note": "v3 Canva pro export sent to Telegram by URL (file 0065-7688169787458561362.png, 1954766 bytes); posts/ holds the 1654 render (Canva download blocked from sandbox)",
+      "feedback_log": [
+        "v1: ChatGPT honey studio, NIB Female Model 1 (cream blouse, brown wide-leg trousers) leaning on a giant card; exact Nib Mastercard art (mc_card_tight) warped over it at true ratio, fingers kept in front, floor shadow; headline top-left brown + cream, brown ribbon inline; phone + World Elite card, cream English pill, prizes box right; floating brown pill footer with brown bee arc",
+        "Bamlak (Dec 14) on v1: add honeycomb pattern on bg + change pose (leaning too far for a formal brand). v2: ChatGPT scene, upright pose (hand on hip, other hand resting on card), honeycomb wall in golden tones, scene zoomed out so head clears headline; exact card art re-composited, fingers in front; same Canva page 65 updated (asset MAHdsHWrjy8)",
+        "Bamlak (Dec 14) on v2: wall not exact #fdb913; face off; card+interface quality low; move ribbon lower. v3: wall recoloured in code to ~#fbb612 (HSV remap on wall/floor only); face regenerated in ChatGPT from a face crop of the model; phone+World Elite rebuilt from vcard_ui.jpg/elite_card.png at 3x and enlarged (phone 172, elite 222); ribbon top +40px; headline up 12; same Canva page 65 (asset MAHdsJ--3oU)"
+      ]
+    },
+    "nibtera-qr-coffee": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "“በንብ 'QR' እያገበያየሁ ነው!” / ከ5% ጉርሻ ጋር! / “ነጋዴ ነኝ!” / እርስዎም እያገበያዩ ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-coffee.html",
+      "image": "posts/nibtera-qr-coffee.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 2, same taglines/concept as nibtera-qr-elec",
+      "inspo": "https://www.pinterest.com/pin/597501075611923582/",
+      "canva_page": {
+        "page_id": "PBhmcbVHGSvxtBY7",
+        "page_number": 68
+      },
+      "telegram_message_id": 202,
+      "note": "v4: white wash moved off the face",
+      "feedback_log": [
+        "v1: ChatGPT coffee & spice shop, NIB Male Model 2 merchant (honey polo, brown apron) left, real NIB EthQR insert aligned by SIFT homography centre, customer hand from right scanning with phone back toward the stand; headline left-aligned upper-right with inline brown 5% pill, honey single-line pill under it, brown ነጋዴ ነኝ pill by his shoulder; CTA + badges bottom-left; cream card footer"
+      ],
+      "canva_file": "0068-4428689657934187192.png"
+    },
+    "nib-mastercard-traveller": {
+      "status": "awaiting_review",
+      "version": 2,
+      "headline": "ድንበር ሳይገድብዎ ይገበያዩ፣ / ሽልማቶችን ያግኙ!",
+      "source": "source/nib-mastercard-traveller.html",
+      "image": "posts/nib-mastercard-traveller.png",
+      "size": 1654,
+      "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 4, same taglines/concept as nib-mastercard-giant",
+      "inspo": "https://www.pinterest.com/pin/4599582722998412672/",
+      "canva_page": {
+        "page_id": "PB5nsblSF9DX61ML",
+        "page_number": 69
+      },
+      "telegram_message_id": 203,
+      "note": "v2: bag and passport removed, thumbs up, smaller card (card art anchored at thumb)",
+      "feedback_log": [
+        "v1: ChatGPT traveller (honey blouse, brown backpack, cream trousers, passport + boarding pass), cut out with ChatGPT Remove BG (alpha captured separately); exact Nib Mastercard art composited on her held card, thumb in front; approved honeycomb bg + honey circle; left column headline/ribbon, phone + World Elite, brown English pill, prizes box; full-width brown band footer, bee-line arc tucked behind her hand"
+      ],
+      "canva_file": "0069-2753350594482382367.png"
+    },
+    "nibtera-qr-fashion": {
+      "version": 1,
+      "file": "posts/nibtera-qr-fashion.png",
+      "status": "awaiting_review",
+      "telegram_message_id": 206,
+      "canva_page": {
+        "page_id": "PBvCfpgsR63sKJJk",
+        "page_number": 70
+      },
+      "canva_file": "0070-5774140051527219321.png",
+      "inspo": "https://www.pinterest.com/pin/1100637596463317196/",
+      "model": "NIB Female Model 3"
+    },
+    "nibtera-qr-proud": {
+      "version": 4,
+      "file": "posts/nibtera-qr-proud.png",
+      "status": "awaiting_review",
+      "telegram_message_id": 210,
+      "canva_page": {
+        "page_id": "PB3s5kjP1ZpF64dN",
+        "page_number": 71
+      },
+      "canva_file": "0071-7807515293627843326.png",
+      "inspo": "https://www.pinterest.com/pin/1100637596461449188/",
+      "model": "NIB Female Model 6"
+    },
+    "nib-mastercard-shopper": {
+      "version": 4,
+      "file": "posts/nib-mastercard-shopper.png",
+      "status": "awaiting_review",
+      "telegram_message_id": 212,
+      "canva_page": {
+        "page_id": "PBpBDHq4jzfMqVdX",
+        "page_number": 72
+      },
+      "canva_file": "0072-4158473695923345527.png",
+      "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
+      "model": "NIB Male Model 1"
+    },
+    "nibtera-phone-hand": {
+      "version": 2,
+      "file": "source/renders/nibtera-phone-hand.png",
+      "status": "awaiting_review",
+      "service": "NIB By Phone Number",
+      "canva_page": {
+        "page_id": "PBWxcHzn1sqHW8nN",
+        "page_number": 73
+      },
+      "telegram_message_id": 214
+    },
+    "nibtera-qr-florist": {
+      "version": 2,
+      "file": "posts/nibtera-qr-florist2.png",
+      "status": "awaiting_review",
+      "telegram_message_id": 221,
+      "canva_page": {
+        "page_id": "PBKdmwmCB0PCTHJd",
+        "page_number": 75
+      },
+      "canva_file_size": 2306921,
+      "model": "NIB Female Model 5",
+      "note": "Canva export sent by URL; posts/ holds the 1654 render"
+    },
+    "nib-mastercard-hotel": {
+      "version": 9,
+      "file": "posts/nib-mastercard-hotel9.png",
+      "status": "awaiting_review",
+      "telegram_message_id": 231,
+      "canva_page": {
+        "page_id": "PBds559d46xdkrdX",
+        "page_number": 76
+      },
+      "canva_file_size": 2407775,
+      "model": "NIB Male Model 1",
+      "note": "v4 (Bamlak, Dec 17): headline line 1 yellow / line 2 brown, ribbon on its own line below, English pill lower, yellow bee line running over it. Canva export sent by URL; posts/ holds the 1654 render",
+      "source": "source/nib-mastercard-hotel-box9.html"
+    },
+    "nib-funfact-birr": {
+      "status": "awaiting_review",
+      "version": 1,
+      "source": "source/nib-funfact-birr.html",
+      "image": "posts/nib-funfact-birr.png",
+      "canva_page": {
+        "page_id": "PBnK4knRS75VyKVF",
+        "page_number": 77
+      },
+      "telegram_message_id": 218,
+      "feedback_log": [
+        "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+      ]
+    },
+    "nib-funfact-bank": {
+      "status": "awaiting_review",
+      "version": 1,
+      "source": "source/nib-funfact-bank.html",
+      "image": "posts/nib-funfact-bank.png",
+      "canva_page": {
+        "page_id": "PB0KghVr5HSYZ9JJ",
+        "page_number": 78
+      },
+      "telegram_message_id": 219,
+      "feedback_log": [
+        "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
+      ]
+    },
+    "nib-funfact-bee": {
+      "status": "awaiting_review",
+      "version": 2,
+      "source": "source/nib-funfact-bee.html",
+      "image": "posts/nib-funfact-bee.png",
+      "canva_page": {
+        "page_id": "PBb95400RStyYXQ8",
+        "page_number": 79
+      },
+      "telegram_message_id": 220,
+      "feedback_log": [
+        "v1 sent as Canva export URL (download blocked; posts/ holds the render)",
+        "v2: requester asked to remove the upside-down answer; same Canva page 79, resent as reply"
+      ]
+    },
+    "nib-mastercard-cutout": {
+      "status": "awaiting_review",
+      "version": 1,
+      "file": "source/renders/nib-mastercard-cutout.png",
+      "source": "source/nib-mastercard-cutout.html",
+      "canva_page": {
+        "page_id": "PBCjyZQVQd4Fzph4",
+        "page_number": 80
+      },
+      "telegram_message_id": 224,
+      "model": "NIB Male Model 2",
+      "note": "Telegram got the Canva export at default size (likely 530px); full-size export refused and download host blocked. No export saved in posts/."
+    },
+    "nibtera-qr-pharmacy": {
+      "status": "awaiting_review",
+      "version": 4,
+      "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-pharmacy.html",
+      "image": "posts/nibtera-qr-pharmacy.png",
+      "feedback_log": [
+        "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed",
+        "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host"
+      ],
+      "canva_page": {
+        "page_id": "PBLj80jLr4Qf9ztT",
+        "page_number": 81,
+        "size": "1654x1654 units"
+      }
+    },
+    "nibtera-qr-book": {
+      "status": "awaiting_review",
+      "version": 3,
+      "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
+      "source": "source/nibtera-qr-book.html",
+      "image": "posts/nibtera-qr-book-render.png",
+      "model": "NIB Female Model 5",
+      "feedback_log": [
+        "v1: edit of nibtera-qr-florist per Bamlak (Dec 18): new bookshop bg, Halal-green hijab+apron, single new headline, other taglines and the ነጋዴ ነኝ tag removed",
+        "v1 sent to CD on Telegram (msg 234) as Canva export",
+        "v2 (Bamlak Dec 18): hijab and apron both set to brand Halal green #06542a (from Nib Halal logo); v2 sent to CD (msg 237) as Canva export"
+      ],
+      "canva_page": {
+        "page_id": "PBjTxr6vtbMVL8XF",
+        "page_number": 82
+      },
+      "telegram_message_id": 238,
+      "canva_file_size": 2831269,
+      "note": "Canva export sent by URL (file 0082-490292090583818892.png); shell cannot reach export host, posts/ holds the 1654 render"
     }
-   ]
   },
-  "nib-mastercard": {
-   "version": 6,
-   "status": "awaiting_review",
-   "headline": "\u1295\u1265 \u121b\u1235\u1270\u122d \u12ab\u122d\u12f5",
-   "ribbon": "\u12e8\u1309\u12de\u12ce \u1201\u1290\u129b \u12a0\u130b\u122d!",
-   "photo": "photo_card.png",
-   "feedback_log": [
-    {
-     "v": 2,
-     "note": "Bamlak (Nov 20): always add NIBtera Online logo (top-right pill); headline in one line."
+  "standing_rules": [
+    "NIBtera Online pill ALWAYS top-right (right:75 top:28). Never move it; keep photo subjects (hands, heads) out of that corner instead.",
+    "NIB International Bank logo gets its own white oval background (left:62 top:28) whenever it is not clearly legible on the photo (branding priority). Used on Tap v4.",
+    "Scanning/action scenes must clearly show the action (e.g. scanner phone camera aimed at the QR).",
+    "When both phones must show screens, use a high-angle photo (green chroma screen on the scanner phone, white on the QR phone) and composite real UI on both.",
+    "Phone owners are different people: give them visibly different hands (use Project files 'Pretty woman hand(s).png' as reference for the woman's hand). For scan scenes use the scanner's first-person POV, scanner phone in foreground aimed at the other phone.",
+    "NIBtera Online logo (white pill) on every post, top-right (Bamlak, Nov 20).",
+    "Headline font: Nokia Bold (source/NokiaBold.ttf, from Project Amharic font pack) at ~92-96px with 4px same-colour text-stroke for extra boldness, yellow #fdb913; sub-tagline ribbons are fully rounded pills (border-radius 999px), never squared (Bamlak, Nov 20).",
+    "Telegram sends: ALWAYS use a commit-pinned URL https://raw.githubusercontent.com/Bamlak27/nib-posts/<full commit sha>/posts/<file>.png (never /main/?v=N - GitHub CDN serves stale cached copies). After sending, check Telegram file_size equals the local file size; if not, resend.",
+    "Footer: content always the same (Follow us+socials+web, QR scan me, 24/7 9698, sign-off) but STYLE must be varied between graphics. Styles so far: (1) full-width brown band; (2) floating pill band with yellow Follow-us section and white text on brown (source/nib-building.html .fb). Product logo top-right changes per service (NIBtera Building for building posts). Logo may also be placed inline in the tagline.",
+    "White/plain-background photos: cut out the subject and use source/honey_bg.svg (approved-post honeycomb: large pale cream/yellow hexes + yellow circle behind subject).",
+    "Taglines mix brand yellow #fdb913 and brown (not one colour) and need not sit at the top - place them in free space, lower down when there is room.",
+    "Reviewer feedback may be a reply to an older file: use reply_to_message in getUpdates (its caption/file_name) to identify which post/version it targets before editing.",
+    "Never change the NIB colour theme: yellow #fdb913, brown #8a4d1f, cream; no orange backgrounds (Bamlak, Nov 26)",
+    "Whenever a phone appears, add App Store + Google Play badges with the line ንብ ተራ ኦንላይንን አውርደው ይጠቀሙ! (Bamlak, Nov 26)",
+    "Use the updated NIB ATM (yellow body, brown top/side panel with white zigzag, black base, bee icon) from the director's reference image in all ATM scenes (Bamlak, Nov 26)",
+    "Sign-off must look like the supplied yellow/honey bee-line artwork (use c_sig on brown); download tagline is ንብተራ ኦንላይንን አውርደው ይጠቀሙ! written plain, no card needed; the NIB ATM must be slim/tall like the reference (Bamlak, Nov 26)",
+    "ALWAYS generate the image scene with ChatGPT (never hand-cut models); correct it with detailed prompts + face close-up references until faces match; follow the inspo placement/pose exactly; people waist-up with realistic scale to the building; empty background = honeycomb (Bamlak, Nov 26)",
+    "Held objects (QR stand, cards) must be true-to-life size relative to the hands, never oversized. Ask for the smaller size inside the ChatGPT image, then overlay the exact art again at that size; never just shrink it in the design (blur) (Bamlak, Dec 16 2026)"
+  ],
+  "layouts": {
+    "nibtera-apps": {
+      "headline": "top-left, 2 words, brown+yellow, pill tagline beneath",
+      "subject": "woman cut-out right on honeycomb+circle",
+      "support": "CTA badges bottom-left",
+      "bg": "honeycomb cream + yellow circle",
+      "footer": "cream card"
     },
-    {
-     "v": 3,
-     "note": "Bamlak (Nov 20): copy headline font style/boldness/size from his QR reference post; ribbon must be fully rounded (oval on all corners), not squared."
+    "nibtera-bee-hunt": {
+      "headline": "top-left, Az Alkmar large + small 2nd line",
+      "subject": "none (honeycomb scene)",
+      "support": "-",
+      "bg": "honeycomb scene",
+      "footer": "cream card"
     },
-    {
-     "v": 4,
-     "note": "Reviewer (@InjeraDm, Nov 20): first tagline wording is \"\u12e8\u1218\u12dd\u1293\u129b\u12ec \u1201\u1290\u129b\u12ec \u12a0\u130b\u122d!\" and keep the quotation marks - intentional."
+    "nibtera-smart": {
+      "headline": "top-left, brown+yellow, pill tagline beneath",
+      "subject": "woman cut-out right on honeycomb+circle",
+      "support": "CTA badges bottom-left",
+      "bg": "honeycomb cream + yellow circle",
+      "footer": "brown band"
     },
-    {
-     "v": 5,
-     "note": "Reviewer replied to the Master Card v4 file (Nov 20): make \u1295\u1265 \u121b\u1235\u1270\u122d \u12ab\u122d\u12f5 the top tagline; second tagline (pill) becomes \u12e8\u1309\u12de \u1201\u1290\u129b \u12a0\u130b\u122d!"
+    "nibtera-fayda": {
+      "headline": "giant 2-line brown top-left",
+      "subject": "head&shoulders bottom-right large",
+      "support": "tilted ID card + tilted phone overlapping",
+      "background": "yellow rings + faint hex",
+      "banner": "cream rounded",
+      "footer": "brown full band",
+      "logos": "NIB pill left, NIBtera Saving pill right"
     },
-    {
-     "v": 6,
-     "note": "Reviewer (Nov 20, sent right after v5): second tagline is \"\u12e8\u1309\u12de\u12ce \u1201\u1290\u129b \u12a0\u130b\u122d!\" (\u12ce)."
+    "nibtera-fayda2": {
+      "headline": "top-centre single line, all brown",
+      "subject": "full-bleed ChatGPT scene (man seated, eye level), subject right-centre",
+      "support": "exact UI on phone left + exact ID card right, both held; yellow rounded banner bottom-left",
+      "bg": "full-bleed photo with light yellow wash",
+      "footer": "yellow rounded pill with brown outline",
+      "logos": "NIB white pill left, NIBtera Saving plain right"
+    },
+    "nibtera-fayda3": {
+      "headline": "top-centre single line, all brown",
+      "subject": "full-bleed ChatGPT scene (man seated, eye level), subject right-centre",
+      "support": "exact UI on phone left + exact ID card right, both held; yellow rounded banner bottom-left",
+      "bg": "full-bleed photo with light yellow wash",
+      "footer": "yellow rounded pill with brown outline",
+      "logos": "NIB white pill left, NIBtera Saving plain right"
+    },
+    "nibtera-remit": {
+      "headline": "bottom-left, 3 lines brown+white, brown pill tagline beneath",
+      "subject": "family cut-out right, large, bleeding off right/bottom",
+      "support": "USD coin + real 100 birr note with dashed arc, top-left",
+      "bg": "solid yellow + cream glow + white hex outline",
+      "footer": "brown full band",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-qr": {
+      "headline": "top-right aligned, 2 words brown+yellow, brown pill tagline beneath",
+      "subject": "full-bleed low-angle POV: stand on the RIGHT, hand with phone from the LEFT, scanning the real NIB QR stand",
+      "support": "none (scan brackets on phone screen)",
+      "bg": "full photo (warm cafe bokeh) with cream wash at top",
+      "footer": "cream card with yellow outline",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nibtera-telebirr": {
+      "headline": "bottom-right aligned, 2 lines brown+yellow, brown pill tagline beneath",
+      "subject": "full-bleed: realistic flame rising from phone (exact telebirr screen visible) carrying the NIB ATM",
+      "support": "brown pill tagline + plain download tagline and store badges",
+      "bg": "honeycomb cream (generated honeycomb with light wash)",
+      "footer": "full-width brown band, honey pieces",
+      "logos": "NIB white pill left, telebirr white pill right"
+    },
+    "nibtera-vcard": {
+      "headline": "top-left stacked 2 lines, brown + yellow",
+      "subject": "woman seated on sofa shopping on phone, bottom-right, exact virtual card floating centre + exact app screen on floating phone, glass product tiles",
+      "support": "plain download tagline and store badges bottom-left",
+      "bg": "honey honeycomb scene (full render)",
+      "footer": "brown rounded pill with yellow outline, honey pieces",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-phone": {
+      "headline": "top-centre 2 lines, brown + cream (brown shadow)",
+      "subject": "ChatGPT scene like the Pinterest inspo: woman left / man right on facing balconies, waist-up, coins arc between phones",
+      "support": "3 small real birr notes in coin-arc positions (top-centre + one each side); plain download tagline + badges centred",
+      "bg": "honey wall facade with honeycomb (generated)",
+      "footer": "full-width brown band, honey pieces",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nib-world-elite-debit": {
+      "headline": "top-left under the NIB logo, 3 lines white + honey on soft dark scrim, honey pill tagline beneath at double the logo-to-headline gap",
+      "subject": "supplied man+card cut-out, large, right, high-angle, standing on the golden ground with contact and cast shadows",
+      "support": "honey pill tagline",
+      "bg": "full-bleed ChatGPT-generated golden sunset plate, high camera angle (ground from above), same theme as supplied sunset",
+      "footer": "brown full band, honey pieces",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-taxi": {
+      "headline": "bottom-left over honeycomb seat",
+      "subject": "first-person passenger hand + phone, driver from behind",
+      "support": "plain tagline + badges under headline",
+      "bg": "full photo (taxi interior)",
+      "footer": "yellow rounded pill with brown outline"
+    },
+    "nibtera-online-sofa": {
+      "headline": "top-centre: yellow rounded pill tagline (slightly tilted) + 2 stacked lines cream + yellow",
+      "subject": "top-down honey sofa with gold phone showing exact NIBtera Online home screen, lower-right",
+      "support": "plain CTA + App Store / Google Play badges bottom-left",
+      "bg": "solid chocolate brown with faint honeycomb",
+      "footer": "cream card with yellow outline, brown pieces",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-askuala": {
+      "headline": "right-aligned, 3 lines brown + outlined yellow, bottom-right of centre",
+      "subject": "large tilted gold phone left with real Mini Apps screen, NIBASKUALA tile ringed",
+      "support": "Askuala logo in white pill under headline, graduation cap, coins, book stack, CTA + badges right",
+      "bg": "cream honeycomb + big yellow circle",
+      "footer": "full-width yellow band with brown pieces",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-pos": {
+      "headline": "bottom-centre single line, brown + yellow (brown shadow), 150px",
+      "subject": "ChatGPT full-bleed scene: woman's hand holding POS left, Ethiopian man's hand in brown sleeve holding card right, honey ribbon",
+      "support": "three glass tiles in an arc at top with icons (ምቹ! / አስተማማኝ! / ፈጣን!)",
+      "bg": "full photo, ChatGPT honeycomb (large pale cream/yellow hexes, white outlines) on cream gradient",
+      "footer": "brown rounded pill with yellow outline, honey pieces",
+      "logos": "NIB white pill left, NIBtera POS white pill right"
+    },
+    "nibtera-vcard-jumma": {
+      "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
+      "subject": "CSS phone mockup right, tilted -7deg, exact NIB Virtual Card screen, no people/hands",
+      "support": "plain CTA + store badges bottom-left",
+      "bg": "cream with faint green geometric star pattern + pale green circle",
+      "footer": "full-width green band, gold pieces",
+      "logos": "NIB plain left, Nib Halal plain right"
+    },
+    "nibtera-vcard-sunday": {
+      "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
+      "subject": "real gold phone photo right, tilted -7deg, exact NIB Virtual Card screen, on glowing yellow disc",
+      "support": "plain CTA + store badges bottom-left",
+      "bg": "cream honeycomb + big yellow circle",
+      "footer": "full-width brown band, honey pieces",
+      "logos": "NIB plain left, NIBtera Online white pill right"
+    },
+    "nibtera-qr-boutique": {
+      "headline": "top-centre-right single line white + honey 'QR', brown pill with big honey 5% beneath",
+      "subject": "supplied full-bleed café scene: waitress left with QR stand, customer right scanning with phone",
+      "support": "download line + store badges under the pill",
+      "bg": "full photo with local brown scrim",
+      "footer": "floating yellow rounded pill with white outline, brown pieces",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nib-mastercard-paris": {
+      "headline": "top-left 2 lines brown, yellow pill tagline beneath",
+      "subject": "ChatGPT Trocadero sunset photo, model right walking, Eiffel Tower far right",
+      "support": "tilted card + cream Amharic info box, rewards strip with brown tab, yellow tilted tagline top-right",
+      "bg": "full-bleed photo with white gradient on left",
+      "footer": "full-width yellow band, brown rounded left cap, brown pieces, bee arc above",
+      "logos": "Mastercard + NIB plain, no product logo"
+    },
+    "nib-mastercard-travel": {
+      "headline": "top-left 2 lines brown, yellow pill tagline beneath",
+      "subject": "ChatGPT airport photo, model right with phone, tote and suitcase",
+      "support": "tilted card + cream info box, rewards strip with brown tab, yellow tilted tagline top-right",
+      "bg": "full-bleed airport photo with light cream wash on left",
+      "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
+      "logos": "Mastercard + NIB plain, no product logo"
+    },
+    "nib-mastercard-plane": {
+      "headline": "top-left 2 lines brown, yellow pill tagline beneath",
+      "subject": "ChatGPT airplane cabin photo, man right with phone and white backpack",
+      "support": "tilted card + cream info box, rewards strip with brown tab, yellow tilted tagline top-right",
+      "bg": "full-bleed cabin photo with white gradient on left",
+      "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
+      "logos": "Mastercard + NIB plain, no product logo"
+    },
+    "nibtera-qr-market": {
+      "headline": "top-centre single line white + honey 'QR', brown 5% pill + download CTA beneath",
+      "subject": "Bamlak-supplied supermarket checkout: cashier left holding QR stand, curly-haired customer right scanning",
+      "support": "download line + store badges in translucent brown card mid-scene",
+      "bg": "full photo with brown radial scrim behind text",
+      "footer": "floating yellow rounded pill with white outline, brown pieces",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nibtera-jumma-chair": {
+      "headline": "right, vertically centred, 2 huge stacked right-aligned lines AZ ALKMAR (green + Halal gold), green pill with gold outline beneath",
+      "subject": "ChatGPT chair-phone cut-out LEFT, facing right into the text, inside a pale-green mihrab arch (no crescent)",
+      "support": "download line + store badges lower-right",
+      "bg": "Halal-tinted honeycomb",
+      "footer": "full-width Halal green band with gold top rule, gold pieces",
+      "logos": "NIB plain left, Nib Halal plain right (restored full logo)"
+    },
+    "nibtera-vcard-palm": {
+      "headline": "right-aligned mid-right, 2 stacked lines yellow + cream on dark photo, yellow pill tagline beneath",
+      "subject": "ChatGPT full-bleed studio shot, man left-centre, exact virtual card floating over open palm (inspo recreation)",
+      "support": "download line + store badges right-aligned under the pill",
+      "bg": "full photo, warm deep-brown studio gradient with faint world-map continents and honey rim glow",
+      "footer": "floating cream card with yellow outline, brown pieces, honey bee arc above",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-vcard-rewards": {
+      "headline": "right column, 2 lines cream + yellow, yellow pill beneath",
+      "subject": "same ChatGPT studio shot, man left, exact virtual card floating over palm",
+      "support": "three equal cards (Virtual, World Elite, Nib Mastercard) over his palm; English tagline + 2x2 prizes box with brown tab on the right",
+      "bg": "full photo, brown studio with faint world map",
+      "footer": "cream card with yellow outline, brown pieces, honey bee arc above",
+      "logos": "Mastercard + NIB in one white pill left, tilted yellow tagline right, no product logo"
+    },
+    "nibtera-sunday-chair": {
+      "headline": "left, vertically centred, 2 stacked AZ ALKMAR lines (brown 250px + honey 196px), brown pill with honey outline beneath",
+      "subject": "mirrored chair-phone cut-out RIGHT leaning left toward text, on honeycomb + big yellow circle",
+      "support": "download line + store badges lower-left",
+      "bg": "cream honeycomb + yellow circle",
+      "footer": "full-width brown band with honey top rule, honey pieces",
+      "logos": "NIB plain left, NIBtera Online plain right"
+    },
+    "nibtera-remit-collage": {
+      "headline": "bottom-left, 2 stacked lines brown + cream with brown offset shadow, brown pill beneath",
+      "subject": "ChatGPT greyscale-hands collage across upper half (phone pouring honey into sini cup)",
+      "support": "download line + badges right-aligned bottom-right",
+      "bg": "flat honey textured paper with brown + cream woven discs (collage)",
+      "footer": "full-width brown band, honey pieces, brown bee arc above",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-all-in-one": {
+      "headline": "top-left, 2 stacked lines yellow + cream with brown drop shadow, yellow pill beneath",
+      "subject": "code-drawn Connect-Four board (5x3) filling lower half, bee token falling top-right",
+      "support": "download line + badges in one row under the board",
+      "bg": "solid brown board with faint dot grain",
+      "footer": "full-width yellow band, brown pieces, honey bee arc above",
+      "logos": "NIB white pill left, NIBtera Online white pill right"
+    },
+    "nibtera-qr-stall": {
+      "headline": "top-left, 3 stacked lines in quotation marks white + honey 'QR', honey pill beneath; second honey pill right of the hat",
+      "subject": "ChatGPT full-bleed market stall, vendor right of centre, left arm presenting the headline, NIB EthQR stand on counter",
+      "support": "download line + badges in translucent brown card bottom-right over the lemons",
+      "bg": "full photo, warm canopy bokeh with brown radial scrim behind the text",
+      "footer": "floating brown rounded pill with honey outline, honey pieces",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nib-mastercard-bags": {
+      "headline": "top-left, 2 stacked lines cream + honey with brown offset shadow, honey swallow-tail ribbon beneath",
+      "subject": "ChatGPT hand in side profile gripping bag handles naturally (fist, knuckles, no spread fingers), arm from left edge",
+      "support": "phone + two cards in right column; English tagline in slim single honey pill; prizes box lower-right",
+      "bg": "brown world-map backdrop with honey glows",
+      "footer": "cream rounded card, brown pieces, honey bee arc",
+      "logos": "Mastercard + NIB white pill left, brown pill with honey outline right, same top/height, mirrored margins"
+    },
+    "nib-mastercard-world": {
+      "headline": "right-aligned top-right, 2 lines brown + white with brown offset shadow, brown rounded-rect ribbon beneath",
+      "subject": "cut-out traveller, natural mid-stride, brown trousers, on honey disc",
+      "support": "phone + 2 cards in right column; slim brown English pill; prizes box lower-right; dotted flight path with plane",
+      "bg": "white/pale-yellow honeycomb (hex_cream_bg.svg)",
+      "footer": "full-width cream band, thick brown top stripe, brown pieces with thin brown dividers",
+      "logos": "Mastercard + NIB white pill left, brown pill with cream outline right"
+    },
+    "nibtera-qr-bakery": {
+      "headline": "top-centre single line brown + honey QR (campaign tagline) with brown pill beneath",
+      "subject": "ChatGPT full-bleed bakery, NIB Female Model 1 as chef centred, OK sign left, real NIB EthQR insert overlaid on the stand at right",
+      "support": "CTA + badges in translucent brown pill bottom-left just above footer ; honey “ነጋዴ ነኝ!” pill right of the hat",
+      "bg": "full photo, cream top wash + thin honeycomb outline sketch fading by mid-height",
+      "footer": "full-width yellow band, brown pieces, brown bee arc above",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nibtera-qr-stall-monday": {
+      "headline": "Monday greeting top-left, honey big word + white smaller line",
+      "subject": "same market-stall photo",
+      "support": "download CTA + badges bottom-right",
+      "bg": "full photo",
+      "footer": "floating brown pill with honey outline"
+    },
+    "nibtera-qr-elec": {
+      "headline": "mid-left stacked 3 lines in quotes, brown + honey QR, on cream left wash",
+      "subject": "ChatGPT full-bleed electronics shop, model right of centre holding stand toward camera",
+      "support": "brown 5% pill + honey two-line pill under headline, brown ነጋዴ ነኝ pill left of his head",
+      "bg": "full photo with cream left-side wash",
+      "footer": "full-width brown band, honey top rule, honey pieces",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nib-mastercard-giant": {
+      "headline": "top-left 2 lines brown + cream (brown shadow) with brown ribbon inline on line 2",
+      "subject": "ChatGPT studio: model leaning on giant exact Nib Mastercard, left 60%",
+      "support": "phone + World Elite (tilted) right column, cream English pill, prizes box lower-right",
+      "bg": "honeycomb wall (golden tonal hexes) + floor",
+      "footer": "floating brown rounded pill, honey pieces, brown bee arc above",
+      "logos": "Mastercard + NIB white pill left, brown pill right"
+    },
+    "nibtera-qr-coffee": {
+      "headline": "upper-right column, left-aligned 3 lines in quotes brown + honey QR, 5% pill inline after line 3",
+      "subject": "ChatGPT full-bleed coffee/spice shop, merchant left, stand centre, customer hand + phone from right",
+      "support": "honey single-line pill under headline, brown ነጋዴ ነኝ pill by shoulder, CTA + badges translucent brown bottom-left",
+      "bg": "full photo with soft cream radial wash upper-right",
+      "footer": "cream rounded card, brown pieces, honey bee arc",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nib-mastercard-traveller": {
+      "headline": "top-left 2 lines brown + honey (brown shadow) with brown ribbon inline",
+      "subject": "cut-out traveller right half holding real Nib Mastercard, faces left toward taglines",
+      "support": "left column: phone + World Elite, brown English pill, prizes box with honey tab",
+      "bg": "approved honeycomb (honey_bg.svg) + honey circle",
+      "footer": "full-width brown band, honey top rule, honey pieces",
+      "logos": "Mastercard + NIB white pill left, brown tagline pill right"
+    },
+    "nibtera-qr-fashion": {
+      "headline": "bottom-left stacked 3 lines in quotes, cream + honey QR, honey 5% pill under, plain sub line",
+      "subject": "ChatGPT full-bleed boutique, model right holding exact stand + pointing",
+      "support": "brown ነጋዴ ነኝ pill top-centre rotated",
+      "bg": "full photo with brown left-side shade",
+      "footer": "full-width honey band, brown pieces, brown bee arc",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nibtera-qr-proud": {
+      "headline": "top-centre single line brown + honey QR, brown 5% ribbon centred under",
+      "subject": "ChatGPT Remove-BG cut-out centred, holding exact stand at chest",
+      "support": "brown ነጋዴ ነኝ pill left (rotated), honey two-line pill right",
+      "bg": "cream honeycomb (hex_cream_bg) + honey half-sun behind torso with dashed ring",
+      "footer": "floating brown rounded pill, honey pieces, brown bee arc",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nib-mastercard-shopper": {
+      "headline": "right column left-aligned 2 lines brown + honey, brown ribbon on its own line",
+      "subject": "ChatGPT full-bleed shopping street, model left walking with bags, exact Nib Mastercard in hand",
+      "support": "right column: honey Spend Worldwide pill, phone + Elite card, brown English pill, prizes box with honey tab",
+      "bg": "full photo with cream right-side wash",
+      "footer": "cream rounded card with honey border, brown pieces",
+      "logos": "Mastercard + NIB white pill top-right",
+      "note": "v2: logo pill top-left, Spend Worldwide pill top-right, photo extended down"
+    },
+    "nibtera-phone-hand": {
+      "headline": "top-left 2 lines brown + honey, lowered",
+      "subject": "woman right, black phone floating over open palm",
+      "support": "download line + badges bottom-right, follow-us bottom-left",
+      "bg": "blurred branch interior",
+      "footer": "no band (per requester test design)",
+      "logos": "NIB pill left, NIBtera Online pill right"
+    },
+    "nibtera-qr-florist": {
+      "headline": "right column 3 lines in quotes brown + honey QR, brown 5% pill, honey two-line pill",
+      "subject": "real flower-shop photo, woman left holding exact stand",
+      "support": "brown ነጋዴ ነኝ pill top-centre",
+      "bg": "full real photo",
+      "footer": "full-width brown band, honey rule",
+      "logos": "NIB pill left, NIBtera QR pill right"
+    },
+    "nib-mastercard-hotel": {
+      "headline": "top-left 2 lines brown + honey with brown ribbon",
+      "subject": "full-bleed hotel lobby, man right holding open gift box of prizes, suitcase left",
+      "support": "phone + 2 cards bottom-left, brown English pill bottom-right",
+      "bg": "deeper warm hotel lobby, soft glow behind headline",
+      "footer": "floating brown rounded pill",
+      "logos": "Mastercard + NIB pill left, brown tagline pill right"
+    },
+    "nib-funfact-birr": {
+      "headline": "top-centre huge brown + white 2 lines",
+      "subject": "halftone cut-outs: hand with real 1 birr coin, magnifier",
+      "support": "torn cream answer card, brown tag top-right",
+      "bg": "honey with dot screens",
+      "footer": "cream rounded card, brown pieces"
+    },
+    "nib-funfact-bank": {
+      "headline": "top-left brown + honey on brown slab",
+      "subject": "halftone bench with coins, mouth, ear",
+      "support": "torn white card right",
+      "bg": "cream grid paper + honey circle",
+      "footer": "full-width brown band, honey pieces"
+    },
+    "nib-funfact-bee": {
+      "headline": "top-centre white + honey question",
+      "subject": "halftone bee and honey spoon",
+      "support": "A/B/C quiz pills, comment CTA, no answer shown",
+      "bg": "brown with hex and dots",
+      "footer": "honey band rounded top, brown pieces"
+    },
+    "nib-mastercard-cutout": {
+      "headline": "top-centre single line",
+      "subject": "cut-out traveller breaking out of a Mastercard-shaped window, right",
+      "support": "phone + World Elite card left, English cream pill, prizes box, store badges",
+      "bg": "blurred brown-shaded Paris photo",
+      "footer": "cream card, honey border",
+      "logos": "Mastercard+NIB white pill top-left, honey tagline pill top-right"
+    },
+    "nibtera-qr-pharmacy": {
+      "headline": "top-centre 2 lines brown + honey QR/5%, single headline only",
+      "subject": "ChatGPT full-bleed hospital pharmacy, hijab model (Model 6 face) in Halal green holding exact EthQR stand",
+      "support": "none",
+      "bg": "full photo with cream top wash",
+      "footer": "floating brown rounded pill, honey pieces, brown bee arc",
+      "logos": "NIB white pill left, NIBtera QR white pill right"
+    },
+    "nibtera-qr-book": {
+      "headline": "right column 4 lines brown + honey QR/5%, single headline only",
+      "subject": "ChatGPT edit of florist photo: woman left holding exact stand, bookshop bg, Halal-green hijab + apron",
+      "support": "none",
+      "bg": "full photo (bookshop) with cream right-side wash",
+      "footer": "full-width brown band, honey rule",
+      "logos": "NIB pill left, NIBtera QR pill right"
     }
-   ]
   },
-  "nib-mastercard-2": {
-   "version": 3,
-   "status": "awaiting_review",
-   "headline": "\u1295\u1265 \u121b\u1235\u1270\u122d \u12ab\u122d\u12f5",
-   "ribbon": "\u12e8\u1309\u12de\u12ce \u1201\u1290\u129b \u12a0\u130b\u122d!",
-   "photo": "photo_card2.png",
-   "feedback_log": [
-    {
-     "v": 2,
-     "note": "Bamlak (Nov 20): shadow behind taglines too dark - lightened scrim (.72/.5 -> .42/.27)."
-    },
-    {
-     "v": 2,
-     "note": "First v2 send was a stale cached copy (v1); resent correct v2 via commit-pinned URL, size verified."
-    },
-    {
-     "v": 3,
-     "note": "Reviewer replied to traveller v2 file (Nov 20): top tagline \u1295\u1265 \u121b\u1235\u1270\u122d \u12ab\u122d\u12f5; second tagline \u12e8\u1309\u12de\u12ce \u1201\u1290\u129b \u12a0\u130b\u122d!"
-    }
-   ]
-  },
-  "nibtera-building": {
-   "version": 4,
-   "status": "awaiting_review",
-   "headline": "\u12e8\u1205\u1295\u133b\u12ce\u1295 \u12a0\u1235\u1270\u12f3\u12f0\u122d \u12ab\u1209\u1260\u1275 \u1206\u1290\u12cd \u1260[NIBtera Building logo]",
-   "photo": "photo_bld.png",
-   "footer_style": "pill band (yellow Follow-us section + brown band, white text), from approved Remit sample",
-   "feedback_log": [
-    {
-     "v": 2,
-     "note": "Bamlak (Nov 20): approved-post honeycomb bg for white-bg images; yellow+brown mixed tagline; tagline moved lower; added smaller CTA \"\u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u1201\u1291\u1291 \u12ed\u1320\u1240\u1219!\" with App Store/Google Play badges."
-    },
-    {
-     "v": 3,
-     "note": "Reviewer (@InjeraDm, Nov 20): move download icons + text lower for more space below the tagline."
-    },
-    {
-     "v": 4,
-     "note": "Reviewer (@InjeraDm, Nov 20): tagline changed to \"\u12e8\u1205\u1295\u133b\u12ce\u1295 \u12a0\u1235\u1270\u12f3\u12f0\u122d \u12ab\u1209\u1260\u1275 \u1206\u1290\u12cd \u1260[logo]\"."
-    }
-   ]
-  },
-  "nibtera-apps": {
-   "version": 3,
-   "status": "awaiting",
-   "file": "posts/nibtera-apps.png",
-   "source": "source/nibtera-apps.html"
-  },
-  "nibtera-apps-concepts": {
-   "status": "awaiting choice",
-   "files": [
-    "posts/nibtera-apps-c1.png",
-    "posts/nibtera-apps-c2.png",
-    "posts/nibtera-apps-c3.png"
-   ],
-   "note": "Umbrella / Hive / Woven Roof rough drafts for creative director to choose"
-  },
-  "nibtera-bee-hunt": {
-   "version": 4,
-   "file": "source/renders/nibtera-bee-hunt4.png",
-   "source": "source/nibtera-bee-hunt4.html",
-   "status": "awaiting_review",
-   "canva_page": {
-    "page_id": "PBVv6s7cWMmFSM8y",
-    "page_number": 74
-   },
-   "telegram_message_id": 215,
-   "note": "Sunday Interactive: 7 hidden bees; the 7th is the lower dot of the comma after \u12a8\u120d\u1265 in the sign-off. Sent as Canva export via export URL."
-  },
-  "nibtera-smart": {
-   "version": 2,
-   "file": "posts/nibtera-smart2.png"
-  },
-  "nibtera-fayda": {
-   "version": 3,
-   "file": "posts/nibtera-fayda3.png"
-  },
-  "nibtera-remit": {
-   "status": "awaiting_review",
-   "version": 1,
-   "headline": "\u12a8\u12cd\u132d \u12c8\u12f0 \u1200\u1308\u122d \u1264\u1275\u1363 \u1260\u1240\u120b\u1209!",
-   "source": "source/nibtera-remit.html",
-   "image": "posts/nibtera-remit.png",
-   "service_source": "Bamlak requested NIBtera Remit launch post (Nov 25); Pinterest inspo: LemFi 'Every Transfer Brings You Closer' family-with-phone pin",
-   "feedback_log": [
-    "v1: NIBtera Remit launch post; ChatGPT family scene (NIB male/female/kid models, phone back to camera, no invented Remit UI) cut out onto yellow; no Remit screen/logo in project files so NIBtera Online logo used top-right"
-   ]
-  },
-  "nibtera-qr": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u1260\u12a0\u1295\u12f5 \u1235\u12ab\u1295\u1363 \u12ad\u134d\u12eb \u1270\u1348\u1338\u1218!",
-   "source": "source/nibtera-qr2.html",
-   "image": "posts/nibtera-qr2.png",
-   "service_source": "Miro Phase 4, Month 10, Week 1 (Nov 23-29): Thursday slot carries the NIBtera QR caption",
-   "feedback_log": [
-    "v1: NIBtera QR post. ONE Pinterest pin (Epic Pay 'Every scan has a story': hand scanning a QR stand, low angle) recreated in ChatGPT with the real NIB QR stand (ETHQR); scene top extended 140px for headline room; headline top-right; sent to @InjeraDm. Wording flagged to Bamlak for confirmation.",
-    "v2 (Bamlak, before review): reverse the direction of the stand and hand/phone because a previously approved QR post has the same direction. ChatGPT regenerated the scene: stand on the right, hand and phone from the left (stand text not mirrored); top extended 70px; layout otherwise unchanged. v1 file kept until approval."
-   ]
-  },
-  "nibtera-telebirr": {
-   "version": 4,
-   "file": "posts/nibtera-telebirr4.png",
-   "source": "source/nibtera-telebirr4.html",
-   "status": "awaiting_review",
-   "feedback_log": [
-    "v2 (requester): honeycomb bg when empty, '\u12a8\u1274\u120c\u1265\u122d' in telebirr blue, realistic flame rising from phone without covering screen",
-    "v2 (requester): honeycomb bg when empty, first headline line in telebirr blue #0070b8, realistic wispy smoke rising from phone top without covering screen",
-    "v3 (requester): use updated NIB ATM (attached reference), more visible honeycomb, App Store/Google Play badges with \u1295\u1265 \u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! tagline",
-    "v4 (requester): sign-off in honey on brown like the supplied artwork; tagline \u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! written without a card; ATM redrawn slim like the reference"
-   ]
-  },
-  "nibtera-vcard": {
-   "version": 4,
-   "file": "posts/nibtera-vcard4.png",
-   "source": "source/nibtera-vcard4.html",
-   "status": "awaiting_review",
-   "feedback_log": [
-    "v2 (requester): removed coins and phone UI; NIBtera Online logo top-right; NIB yellow-cream theme (no orange); tagline \u12eb\u123b\u12ce\u1275\u1295 \u1260\u1235\u120d\u12ad\u12ce \u12ed\u1308\u1260\u12eb\u12e9 !; app-store badges + \u1295\u1265 \u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! CTA",
-    "v3 (requester): tagline \u12eb\u123b\u12ce\u1275\u1295 \u1260\u1235\u120d\u12ad\u12ce \u12ed\u1308\u1260\u12eb\u12e9!, CTA \u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! with store badges, bag + watch tiles moved up so CTA no longer covers bag",
-    "v4 (requester): sign-off in honey on brown like the supplied artwork; tagline \u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! written without a card"
-   ]
-  },
-  "nibtera-phone": {
-   "version": 4,
-   "file": "posts/nibtera-phone4.png",
-   "status": "awaiting_review",
-   "service": "NIB By Phone Number"
-  },
-  "nib-world-elite-debit": {
-   "status": "awaiting_review",
-   "version": 4,
-   "headline": "\u1295\u1265 \u12c8\u122d\u120d\u12f5 \u12a2\u120a\u1275 \u12f4\u1262\u1275 \u12ab\u122d\u12f5 / \u1240\u12f3\u121a \u121d\u122d\u132b\u12ce!",
-   "source": "source/nib-world-elite-debit.html",
-   "image": "posts/nib-world-elite-debit.png",
-   "service_source": "Bamlak supplied the card photo (man holding NIB World Elite Debit card) and the golden-sunset background plus both taglines; Miro/Pinterest/ChatGPT steps replaced by his supplied images",
-   "feedback_log": [
-    "v1: sunset bg, supplied transparent man+card cut-out unchanged, headline bottom-left 3 lines white+honey with dark scrim, honey pill tagline, brown full band footer with honey pieces, NIB white pill left, NIBtera Online white pill right",
-    "v2 (Bamlak): background didn't fit the man's high camera angle/legs -> generated a new golden-sunset plate in ChatGPT shot from a high angle (ground plane seen from above, sun glare upper-left), re-placed contact + cast shadows under his shoes; everything else unchanged",
-    "v3 (creative director, Miro sticky on v2): 'The shadow of the feet needs fixing!!!' -> replaced blob ellipses with a shadow cast from the man's own leg/shoe silhouette, starting at the sole contact lines (left toe->heel, right heel->toe), sheared away from the sun (upper-left), foreshortened, sharp at contact and softer/fading with distance, plus a thin contact occlusion; script work/shadow_wed.py",
-    "v4 (Bamlak): taglines moved to the top-left: headline 61px below the NIB logo, tagline pill exactly double that gap (122px) below the headline; headline 84px, pill text 32px so it clears the hand; scrim moved behind the headline for contrast. Everything else unchanged"
-   ]
-  },
-  "nibtera-taxi": {
-   "version": 2,
-   "file": "posts/nibtera-taxi.png",
-   "status": "awaiting_review"
-  },
-  "nibtera-online-sofa": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295 / \u12e8\u1265\u120d\u1206\u127d \u121d\u122d\u132b!",
-   "source": "source/nibtera-online-sofa.html",
-   "image": "posts/nibtera-online-sofa.png",
-   "inspo": "Talabat sofa ad supplied by Bamlak (Dec 1)",
-   "feedback_log": [
-    "v1: NIBtera Online post from Bamlak's Talabat sofa inspo; taglines and CTA '\u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u1201\u1291\u1291 \u12ed\u1320\u1240\u1219!' as supplied; scene via ChatGPT, exact NIBtera Online home screen overlaid in code",
-    "v2 (Bamlak, Dec 2): headline spelling changed from \u12e8\u1265\u120d\u1205\u12ce\u127d to \u12e8\u1265\u120d\u1206\u127d"
-   ]
-  },
-  "nibtera-askuala": {
-   "status": "awaiting_review",
-   "version": 1,
-   "headline": "\u12e8\u1275\u121d\u1205\u122d\u1275 \u1264\u1275 \u12ad\u134d\u12eb \u1260\u1235\u120d\u12ad!",
-   "source": "source/nibtera-askuala.html",
-   "image": "posts/nibtera-askuala.png",
-   "service_source": "Miro 'This week contents' list (Month 10): NIBtera Askuala = pay school fees (confirmed by Bamlak)",
-   "feedback_log": [
-    "v1: Askuala post; Pinterest + ChatGPT steps skipped (Chrome not connected, Bamlak chose to build from NIB assets); real Mini Apps screen on gold phone with NIBASKUALA tile highlighted; no model photo"
-   ]
-  },
-  "nibtera-pos": {
-   "status": "awaiting_review",
-   "version": 4,
-   "headline": "\u1295\u1265 \u1356\u1235 / \u121d\u1279! \u12a0\u1235\u1270\u121b\u121b\u129d! \u1348\u1323\u1295!",
-   "source": "source/nibtera-pos4.html",
-   "image": "posts/nibtera-pos4.png",
-   "inspo": "Maysarah payment-methods post (hands passing card to POS) supplied by Bamlak (Dec 2)",
-   "service_source": "Bamlak supplied the service (NIBtera POS), taglines, inspo, POS, Platinum card and hand references (Miro/Pinterest steps replaced)",
-   "feedback_log": [
-    "v1: ChatGPT scene from Bamlak's inspo (palm hand holding NIBtera POS left, back-of-hand with habesha kemis sleeve holding the card right, honey ribbon); second ChatGPT pass moved the thumb to the card edge; exact POS screen and exact NIB Platinum card overlaid in code (work/pos/comp.py); three glass tiles for the supporting taglines; headline bottom-centre",
-    "v2 (Bamlak, Dec 2): 1) honeycomb background (no blank bg), 2) right hand changed to an Ethiopian man's hand (different from the woman's), 3) habesha kemis removed, brand-colour sleeve instead (deep brown #8a4d1f with honey #fdb913 cuff stripe), 4) card thumb area fixed (thumb only touches the card edge; exact card re-overlaid with a colour-based thumb mask). ChatGPT regenerated the scene; tiles moved up/smaller to clear the POS; headline 136px. v1 file kept until approval.",
-    "v3 (creative director, Miro stickies on v2): (a) yellow ribbon must be BEHIND the woman's hand, (b) card needed fixing at the thumb, cutout adjusted. ChatGPT regenerated with the ribbon strictly behind both hands and the man's thumb in front of the card edge; exact POS screen + exact card re-overlaid, thumb cutout traced as a polygon (work/pos/comp2.py THUMBPOLY). v1 and v2 files kept until approval.",
-    "v4 (Bamlak, Dec 7): redo at 1654 x 1645. Same design as v3; scene upscaled 1.319x and the exact POS screen + card re-composited at native scale (SC=1.318979 in work/pos/comp2.py), HTML stage scaled and cropped 4px top / 5px bottom, rendered with source/render_wh.py. v1-v3 files kept until approval."
-   ],
-   "size": "1654x1645"
-  },
-  "nibtera-vcard-jumma": {
-   "version": 2,
-   "file": "posts/nibtera-vcard-jumma.png",
-   "source": "source/nibtera-vcard-jumma.html",
-   "status": "awaiting_review",
-   "feedback_log": [
-    "v1: Jumma virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
-    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday"
-   ]
-  },
-  "nibtera-vcard-sunday": {
-   "version": 5,
-   "file": "posts/nibtera-vcard-sunday.png",
-   "source": "source/nibtera-vcard-sunday.html",
-   "status": "awaiting_review",
-   "feedback_log": [
-    "v1: Sunday virtual card redesign (rearranged from supplied post, same tagline/font/interface, no hands/models per requester)",
-    "v2 (requester): pill tagline straight on both; removed stroke on yellow headline lines of Sunday",
-    "v3 (Bamlak: quality low, font too big): rebuilt with real gold phone photo (reflection plate removed, phone_gold_clean.png) holding the exact Virtual Card screenshot at native-ish scale, embossed shaded honeycomb + glowing yellow disc + soft vignette, headline 176->124px, pill 58->42px, CTA 30->28px, left column vertically centred; generator work/vc_sunday_v3.py"
-   ]
-  },
-  "nibtera-qr-boutique": {
-   "status": "awaiting_review",
-   "version": 6,
-   "headline": "\u1260\u1295\u1265 'QR'\u12eb\u1308\u1260\u12eb\u12e9! / \u12e85% \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-boutique.html",
-   "image": "posts/nibtera-qr-boutique.png",
-   "service_source": "Bamlak supplied the scene (woman holding NIB EthQR stand in a perfume boutique) and both taglines; Miro/Pinterest/ChatGPT steps replaced by his supplied image",
-   "feedback_log": [
-    "v1: full-bleed boutique photo unchanged, headline right-aligned top-right (white + honey 'QR') on soft brown scrim, honey pill 5% tagline under it, floating yellow pill footer with white outline and brown pieces, NIB white pill left, NIBtera QR white pill right",
-    "v2 (Bamlak): base image swapped to new boutique photo (woman in honey polo + brown apron at counter with QR stand); headline 80px moved up to clear her hair, 5% pill narrowed (34px) and raised; everything else unchanged",
-    "v3 (Bamlak): taglines larger and split either side of her: headline left (104px, 2 lines white + honey 'QR', brown scrim moved left), 5% pill right under the NIBtera QR logo (42px), level with headline line 1",
-    "v4 (Bamlak): both taglines placed lower: headline top 146->222 (98px), 5% pill 150->300 (39px) beside her face; scrim lowered to match",
-    "v5 (Bamlak): base image changed to caf\u00e9 scene (waitress shows QR stand, customer scans with phone); tagline \u1270\u1218\u120b\u123d->\u1309\u122d\u123b with ! added; second tagline now directly beneath the headline as a brown pill with honey outline and a large honey '5%'; headline one line top-centre-right; download line + store badges added under it (phone in scene)"
-   ]
-  },
-  "nib-mastercard-paris": {
-   "version": 2,
-   "status": "awaiting_review",
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u12dd\u1293\u1291\u1363",
-   "ribbon": "\u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-paris.html",
-   "image": "posts/nib-mastercard-paris.png",
-   "feedback_log": [
-    "v1 (Bamlak, Dec 7): redesign of the Paris/Eiffel Mastercard post; regenerated ChatGPT base image with NIB Female Model 2 in the original trench-coat outfit; white gradient kept; tagline + rewards strip like nib-mastercard-travel; footer = yellow band with brown left cap (like the approved Passbook post).",
-    "v2 (Bamlak): taglines copied from nib-mastercard-travel (headline, pill, English info box); rendered at 1654x1654 via source/render_hd.py (device scale 1654/1254)."
-   ],
-   "size": "1654x1654"
-  },
-  "nib-mastercard-travel": {
-   "version": 3,
-   "status": "awaiting_review",
-   "size": "1654x1654",
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u12dd\u1293\u1291\u1363",
-   "ribbon": "\u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-travel.html",
-   "image": "posts/nib-mastercard-travel.png",
-   "feedback_log": [
-    "v1 (Bamlak, Dec 7): redesign of the Mastercard travel post with a regenerated ChatGPT airport image (same model, brown suit), tagline set by Bamlak, layout in style of his Mastercard rewards reference.",
-    "v2 (Bamlak): top-right \"Spend Worldwide. Get Rewarded!\" in brand yellow; sign-off in its own thin brown pill, yellow bee-line arc outside above it.",
-    "v3 (Bamlak): re-rendered at 1654x1654 (source/render_hd.py)."
-   ]
-  },
-  "nib-mastercard-plane": {
-   "version": 1,
-   "status": "awaiting_review",
-   "size": "1654x1654",
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u12dd\u1293\u1291\u1363",
-   "ribbon": "\u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-plane.html",
-   "image": "posts/nib-mastercard-plane.png",
-   "feedback_log": [
-    "v1 (Bamlak, Dec 7): redesign of the airplane Mastercard post; regenerated ChatGPT cabin image with NIB Male Model 1 in the original outfit (rust linen shirt, white tee, beige trousers, white backpack); taglines, info box, rewards strip and footer same as nib-mastercard-travel; white gradient left; 1654x1654."
-   ]
-  },
-  "nibtera-qr-market": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u1260\u1295\u1265 'QR' \u12eb\u1308\u1260\u12eb\u12e9! / \u12e85% \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-market2.html",
-   "image": "posts/nibtera-qr-market2.png",
-   "service_source": "Bamlak: NIBtera QR, logos/taglines from the caf\u00e9 post, supermarket checkout inspo he supplied",
-   "feedback_log": [
-    "v1: ChatGPT supermarket checkout (NIB Male Model 3 cashier with brown apron holding the real NIB EthQR stand, NIB Female Model 5 customer in olive hijab scanning with phone); exact stand insert overlaid in code with thumb in front; caf\u00e9 post logos/headline/5% pill/download CTA moved to top-centre; floating yellow pill footer; 1654x1654",
-    "v2 (Bamlak): his supplied base image (cashier in beige shirt + brown apron, woman with curly hair, yellow scarf, tan bag); QR stand insert replaced in code with the real NIB EthQR artwork, thumb kept in front; download line + badges moved off the tagline stack into a translucent brown card mid-scene between the two faces"
-   ]
-  },
-  "nibtera-jumma-chair": {
-   "version": 2,
-   "file": "posts/nibtera-jumma-chair2.png",
-   "source": "source/nibtera-jumma-chair2.html",
-   "status": "awaiting_review",
-   "size": 1654,
-   "feedback_log": [
-    "v1: Jumu'ah Halal post from Bamlak-supplied chair-phone inspo; chair recoloured to Halal green, legs + phone to Halal gold, exact NIBtera Halal homepage warped onto the bent screen (status bar + plain gaps added, no UI element altered)",
-    "v2 (Bamlak): phone moved left (faces into the post), taglines right-aligned on the right, crescent/star removed; chair recolour + interface regenerated in ChatGPT, wrong UI text (Send to NIB Bank, promo banner, carousel card) replaced with the exact screenshot via local homographies"
-   ]
-  },
-  "nibtera-vcard-palm": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u12ab\u122d\u12f5\u12ce \u1260\u12a5\u1305\u12ce!",
-   "source": "source/nibtera-vcard-palm.html",
-   "image": "posts/nibtera-vcard-palm.png",
-   "service_source": "Requested by Bamlak (Dec 8): NIB Virtual Card, inspo supplied (floating glass Instagram panel over palm)",
-   "feedback_log": [
-    "v1: recreated Bamlak's inspo: NIB Male Model 1 (ChatGPT scene, face unchanged, brown tee, warm brown studio) with the exact NIB Virtual Card overlaid in code floating over his palm; headline \u12ab\u122d\u12f5\u12ce \u1260\u12a5\u1305\u12ce!, pill \u12d3\u1208\u121d \u12a0\u1240\u134d \u130d\u1265\u12ed\u1275 \u1260\u1240\u120b\u1209!, download CTA + badges; NIBtera Virtual Card logo top-right; 1654px",
-    "v2 (Bamlak): top-right logo -> NIBtera Online; world-map pattern added to brown bg (ChatGPT); t-shirt changed to honey yellow; CTA line + store badges moved much lower with clear gap below the pill tagline"
-   ]
-  },
-  "nibtera-vcard-rewards": {
-   "status": "awaiting_review",
-   "version": 6,
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u12dd\u1293\u1291\u1363 / \u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nibtera-vcard-rewards.html",
-   "image": "posts/nibtera-vcard-rewards.png",
-   "service_source": "Bamlak (Dec 8): redesign of the NIB Virtual Card palm post + World Elite and Nib Mastercard cards, rewards concept from the Paris Mastercard post",
-   "feedback_log": [
-    "v1: same model/bg/pose as nibtera-vcard-palm v2; Mastercard + NIB logo (white pill) top-left, 'Spend Worldwide. Get Rewarded!' top-right, headline/pill from Paris post; World Elite (Bamlak-supplied flat card) + Nib Mastercard added on the right; prizes strip (TV, iPhone 17, Apple Watch, Trip Gift Voucher); CTA/badges dropped (no phone); 1654px",
-    "v2 (Bamlak): all three cards (Virtual, World Elite, Nib Mastercard) now equal size, side by side over his palm (ChatGPT regenerated the hand empty; exact card art composited in code); top tagline lowered + enlarged (42/66px); added 'Unlock the World. Spend Globally. Get Rewarded' above the prizes box; prizes box restructured 2x2 in the freed right side",
-    "v3: tagline as top-right logo; removed card shadows/effects; hi-res cards; removed yellow stroke on footer pill",
-    "v4: top-right tagline smaller and angled (-5deg) like reference",
-    "v5 (director): \u12ed\u12dd\u1293\u1291->\u12ed\u1308\u1260\u12eb\u12e9; 'Get Rewarded with Nib Mastercards!'; prizes much lower; virtual card shown as phone with NIB Virtual Card interface, in the middle",
-    "v6 (user): phone body brand yellow"
-   ]
-  },
-  "nibtera-sunday-chair": {
-   "version": 2,
-   "file": "posts/nibtera-sunday-chair2.png",
-   "source": "source/nibtera-sunday-chair.html",
-   "status": "awaiting_review",
-   "size": 1654,
-   "canva_page": {
-    "page_id": "PB2NTHPVxwfYZMqL",
-    "page_number": 43
-   },
-   "note": "Canva sized export (1654) refused with access error; default export is 530px, so the 1654 render was sent",
-   "feedback_log": [
-    "v1: Sunday greeting (\u1218\u120d\u12ab\u121d \u12d5\u1208\u1270 \u1230\u1295\u1260\u1275!) version of the chair-phone post; chair mirrored to lean left, NIB brown/honey, exact NIBtera homepage overlaid on ChatGPT render",
-    "v2 (Bamlak): CTA+badges lower, exclamation mark brown, pill stroke removed, new ChatGPT screen flowing over the bend (no gap) with exact promo text patched in"
-   ]
-  },
-  "nibtera-remit-collage": {
-   "status": "awaiting_review",
-   "version": 1,
-   "headline": "\u1264\u1270\u1230\u1265\u12ce\u1295 / \u12a8\u1229\u1245 \u12ed\u12f0\u130d\u1349!",
-   "source": "source/nibtera-remit-collage.html",
-   "image": "posts/nibtera-remit-collage.png",
-   "service_source": "Bamlak (Dec 8): creative exploration, Claude picked NIBtera Remit; inspo @abyssiniadesign jebena collage",
-   "canva_page": {
-    "page_id": "PBXvJvQdXxFNvJzK",
-    "page_number": 46,
-    "size": "1654x1654 units, exports 1654px by default",
-    "old_530_page": 44
-   },
-   "feedback_log": [
-    "v1: ChatGPT collage (greyscale man's hand tilts phone like a jebena, honey pours into sini cup held by woman's hand; brown + cream woven discs on honey paper); exact NIBtera homepage overlaid on the phone; pill \u1295\u1265\u1270\u122b \u122c\u121a\u1275; CTA + badges; brown band footer. Canva custom-size export refused, sent the 1654 render.",
-    "Canva size fixed: new 1654-unit page 46 exports 1654x1654 (the 530-unit page 44 only exports 530px)."
-   ]
-  },
-  "nibtera-all-in-one": {
-   "status": "awaiting_review",
-   "version": 1,
-   "headline": "\u1201\u1209\u121d / \u1260\u12a0\u1295\u12f5!",
-   "source": "source/nibtera-all-in-one.html",
-   "image": "posts/nibtera-all-in-one.png",
-   "service_source": "Bamlak (Dec 8): creative exploration, Claude picked NIBtera Online (all services); inspo @dschwen Connect-Four grid",
-   "canva_page": {
-    "page_id": "PB2v1j3h7S37g2sC",
-    "page_number": 47,
-    "size": "1654x1654 units, exports 1654px by default",
-    "old_530_page": 45
-   },
-   "feedback_log": [
-    "v1: code-drawn brown board 5x3, honey/cream tokens with service icons (school fees, bus, QR, transfer, fuel, card, top-up, bills, building, cash), NIB bee token dropping into col 5; pill \u1201\u1209\u121d \u12a0\u1308\u120d\u130d\u120e\u1276\u127d \u1260\u12a0\u1295\u12f5 \u1218\u1270\u130d\u1260\u122a\u12eb!; CTA + badges; yellow band footer. Canva custom-size export refused, sent the 1654 render.",
-    "Canva size fixed: new 1654-unit page 47 exports 1654x1654 (the 530-unit page 45 only exports 530px)."
-   ]
-  },
-  "nibtera-qr-stall": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u201c\u1260\u1295\u1265 'QR' \u12a5\u12eb\u1308\u1260\u12eb\u12e8\u1201 \u1290\u12cd!\u201d / \u12a85% \u1309\u122d\u123b \u130b\u122d! / \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d",
-   "source": "source/nibtera-qr-stall.html",
-   "image": "posts/nibtera-qr-stall.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 9): NIBtera QR, his inspo 's' (laughing vendor at market stall), NIB Male Model 2, taglines from the approved NIBtera QR supermarket post",
-   "canva_page": {
-    "page_id": "PBZHMbm683wB5M11",
-    "page_number": 53
-   },
-   "note": "Canva 1654 export done; sandbox could not download it (proxy 403), so Telegram got the Canva export URL and posts/ holds the identical 1654 render",
-   "feedback_log": [
-    "v1: ChatGPT recreation of the market-stall inspo with NIB Male Model 2 (straw hat, cream shirt, brown apron, arms open), real NIB EthQR insert overlaid on the stand in code; headline top-left white + honey 'QR', honey 5% pill, CTA + badges in translucent brown card bottom-right; floating brown pill footer with honey outline",
-    "v2 (Bamlak): sharper QR stand (insert composited at full 1654 res), golden whoosh removed (ChatGPT clean regeneration), CTA text+badges centred in the pill, new third tagline \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d in the honey pill style at right of hat, headline now \u201c\u1260\u1295\u1265 'QR' \u12a5\u12eb\u1308\u1260\u12eb\u12e8\u1201 \u1290\u12cd!\u201d in quotation marks, second tagline \u12a85% \u1309\u122d\u123b \u130b\u122d!"
-   ]
-  },
-  "nib-mastercard-bags": {
-   "status": "awaiting_review",
-   "version": 4,
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u1308\u1260\u12eb\u12e9\u1363 / \u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-bags4.html",
-   "image": "posts/nib-mastercard-bags.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 9): Nib Mastercard, taglines/logos/prizes/positions from nibtera-vcard-rewards v6, inspo = hand with shopping bags",
-   "feedback_log": [
-    "v1: ChatGPT approved 'Pretty woman hand' giving a thumbs up with 6 blank brand-coloured shopping bags on the wrist, cut out onto a ChatGPT brown world-map backdrop (graded to NIB brown); World Elite card, yellow phone with Nib Virtual Card UI and Nib Mastercard fanned beside the fist; honey glow; taglines, prizes box, logos and cream footer card as in the rewards post",
-    "v4: background of the side-grip hand removed with ChatGPT's own Remove BG (transparency recovered by white/black capture matting) instead of my script, to clear white marks between the strings"
-   ],
-   "canva_page": {
-    "page_id": "PBQ4sDPdyFnphcBG",
-    "page_number": 56
-   },
-   "file": "posts/nib-mastercard-bags4.png"
-  },
-  "nib-mastercard-world": {
-   "status": "awaiting_review",
-   "version": 3,
-   "source": "nib-mastercard-world.html",
-   "file": "posts/nib-mastercard-world3.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 9): second Nib Mastercard post, same taglines/logos/prize slot, new image, background and footer",
-   "inspo": "https://www.pinterest.com/pin/740912576246985448/",
-   "feedback_log": [
-    "v1: NIB Female Model 2 as a traveller with a honey suitcase (ChatGPT, cut out with ChatGPT Remove BG) on a cream disc, honey hex-outline background, dotted flight path; right column headline, brown ribbon, phone + 2 cards separate, slim brown English pill, prizes box; cream footer band with brown top stripe and dividers"
-   ],
-   "canva_page": {
-    "page_id": "PBcTDDfTPLJfpxGp",
-    "page_number": 58
-   }
-  },
-  "nibtera-qr-bakery": {
-   "status": "awaiting_review",
-   "version": 9,
-   "headline": "\u1260\u1295\u1265 'QR' \u12eb\u1308\u1260\u12eb\u12e9! / \u12e85% \u1309\u122d\u123b \u12eb\u130d\u1299! / \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d",
-   "source": "source/nibtera-qr-bakery.html",
-   "image": "posts/nibtera-qr-bakery.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 10): NIBtera QR, his bakery-chef inspo, NIB Female Model 1",
-   "canva_page": {
-    "page_id": "PBqfzBZnxLh6QPHR",
-    "page_number": 60
-   },
-   "telegram_message_id": 189,
-   "note": "Canva export must use export_quality pro (regular export is visibly blurred). Telegram file 0060-9080907554731582824.png, 2107107 bytes, sharpness matches render. Stray 530px Canva page 59 still to delete by hand.",
-   "feedback_log": [
-    "v1: chef in bakery holding NIB EthQR stand, top-centre headline, right pills, yellow band footer",
-    "v2 (Bamlak): campaign taglines like the other NIBtera QR posts (removed the extra top tagline), CTA + store badges moved down beside the footer (standing rule: always), thin honeycomb sketch on the top half; exported Canva at pro quality (regular quality was blurry)",
-    "v3 (Bamlak): added the \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d honey pill (as on the stall post); replaced the WHOLE QR stand paper with the real stand image (v1/v2 only covered the top, leaving two different whites) and levelled the paper white to one tone",
-    "v4: headline -> \u1260\u1295\u1265 'QR' \u12a5\u12eb\u1308\u1260\u12eb\u12e8\u1201 \u1290\u12cd! (quotes intentional)",
-    "v5: whole headline wrapped in double quotes \u201c\u2026\u201d (inner 'QR' single quotes kept)",
-    "v6: second tagline -> \u12a85% \u1309\u122d\u123b \u130b\u122d!",
-    "v7: download CTA removed; \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d moved to its spot (bottom-left); top-right pill -> \u12a5\u122d\u1235\u12ce\u121d \u12eb\u1308\u1260\u12eb\u12e9!",
-    "v8: \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d pill brown fill with yellow text",
-    "v9: top-right pill -> \u12a5\u122d\u1235\u12ce\u121d \u12a5\u12eb\u1308\u1260\u12eb\u12e9 \u1309\u122d\u123b \u12eb\u130d\u1299! (two lines)"
-   ]
-  },
-  "nibtera-qr-stall-monday": {
-   "status": "awaiting_review",
-   "version": 2,
-   "source": "source/nibtera-qr-stall-monday.html",
-   "image": "posts/nibtera-qr-stall-monday.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 12): NIBtera QR stall post with the three taglines replaced by the Monday greeting \u1218\u120d\u12ab\u121d \u12e8\u1225\u122b \u1233\u121d\u1295\u1275! in Nokia",
-   "feedback_log": [
-    "v1: removed the quoted headline, the 5% pill and the \u1290\u130b\u12f4 \u1290\u129d pill; greeting honey \u1218\u120d\u12ab\u121d 176px + white \u12e8\u1225\u122b \u1233\u121d\u1295\u1275! 80px with brown offset shadow, top-left; scrim lightened; rest unchanged",
-    "v2: greeting lowered (top 170px, size 164px); download CTA with badges removed"
-   ],
-   "canva_page": {
-    "page_id": "PB06gdrYdmm9bX88",
-    "page_number": 63
-   },
-   "telegram_message_id": 190,
-   "note": "Canva pro export sent to Telegram by URL (file 0063-5072704090147142490.png, 3099695 bytes); sandbox cannot download from Canva"
-  },
-  "nibtera-qr-elec": {
-   "status": "approved",
-   "version": 1,
-   "headline": "\u201c\u1260\u1295\u1265 'QR' \u12a5\u12eb\u1308\u1260\u12eb\u12e8\u1201 \u1290\u12cd!\u201d / \u12a85% \u1309\u122d\u123b \u130b\u122d! / \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d / \u12a5\u122d\u1235\u12ce\u121d \u12a5\u12eb\u1308\u1260\u12eb\u12e9 \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-elec.html",
-   "image": "posts/nibtera-qr-elec.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 1, same taglines/concept as the bakery post",
-   "inspo": "https://www.pinterest.com/pin/1036742776733174696/",
-   "canva_page": {
-    "page_id": "PBgTVsXdkmfzykZf",
-    "page_number": 64
-   },
-   "telegram_message_id": 192,
-   "note": "Canva pro export sent to Telegram by URL (file 0064-887734349183194116.png, 2492051 bytes); sandbox cannot download from Canva, posts/ holds the 1654 render",
-   "feedback_log": [
-    "v1: ChatGPT electronics/phone-accessories shop, NIB Male Model 1 in honey polo + brown trousers holding the stand toward camera; exact NIB EthQR insert aligned by SIFT homography, fingers kept in front; headline stacked mid-left on cream wash, brown 5% pill, honey two-line pill, brown \u1290\u130b\u12f4 \u1290\u129d pill beside his head; full-width brown band footer with honey top rule",
-    "Bamlak (Dec 14): perfect, approved"
-   ]
-  },
-  "nib-mastercard-giant": {
-   "status": "awaiting_review",
-   "version": 3,
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u1308\u1260\u12eb\u12e9\u1363 / \u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-giant.html",
-   "image": "posts/nib-mastercard-giant.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 1, same taglines/concept as recent Mastercard posts",
-   "inspo": "Pinterest: woman resting hand on giant tilted card (white studio)",
-   "canva_page": {
-    "page_id": "PB7whjlHNsTrLNKb",
-    "page_number": 65
-   },
-   "telegram_message_id": 197,
-   "note": "v3 Canva pro export sent to Telegram by URL (file 0065-7688169787458561362.png, 1954766 bytes); posts/ holds the 1654 render (Canva download blocked from sandbox)",
-   "feedback_log": [
-    "v1: ChatGPT honey studio, NIB Female Model 1 (cream blouse, brown wide-leg trousers) leaning on a giant card; exact Nib Mastercard art (mc_card_tight) warped over it at true ratio, fingers kept in front, floor shadow; headline top-left brown + cream, brown ribbon inline; phone + World Elite card, cream English pill, prizes box right; floating brown pill footer with brown bee arc",
-    "Bamlak (Dec 14) on v1: add honeycomb pattern on bg + change pose (leaning too far for a formal brand). v2: ChatGPT scene, upright pose (hand on hip, other hand resting on card), honeycomb wall in golden tones, scene zoomed out so head clears headline; exact card art re-composited, fingers in front; same Canva page 65 updated (asset MAHdsHWrjy8)",
-    "Bamlak (Dec 14) on v2: wall not exact #fdb913; face off; card+interface quality low; move ribbon lower. v3: wall recoloured in code to ~#fbb612 (HSV remap on wall/floor only); face regenerated in ChatGPT from a face crop of the model; phone+World Elite rebuilt from vcard_ui.jpg/elite_card.png at 3x and enlarged (phone 172, elite 222); ribbon top +40px; headline up 12; same Canva page 65 (asset MAHdsJ--3oU)"
-   ]
-  },
-  "nibtera-qr-coffee": {
-   "status": "awaiting_review",
-   "version": 4,
-   "headline": "\u201c\u1260\u1295\u1265 'QR' \u12a5\u12eb\u1308\u1260\u12eb\u12e8\u1201 \u1290\u12cd!\u201d / \u12a85% \u1309\u122d\u123b \u130b\u122d! / \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d / \u12a5\u122d\u1235\u12ce\u121d \u12a5\u12eb\u1308\u1260\u12eb\u12e9 \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-coffee.html",
-   "image": "posts/nibtera-qr-coffee.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 14): NIBtera QR, NIB Male Model 2, same taglines/concept as nibtera-qr-elec",
-   "inspo": "https://www.pinterest.com/pin/597501075611923582/",
-   "canva_page": {
-    "page_id": "PBhmcbVHGSvxtBY7",
-    "page_number": 68
-   },
-   "telegram_message_id": 202,
-   "note": "v4: white wash moved off the face",
-   "feedback_log": [
-    "v1: ChatGPT coffee & spice shop, NIB Male Model 2 merchant (honey polo, brown apron) left, real NIB EthQR insert aligned by SIFT homography centre, customer hand from right scanning with phone back toward the stand; headline left-aligned upper-right with inline brown 5% pill, honey single-line pill under it, brown \u1290\u130b\u12f4 \u1290\u129d pill by his shoulder; CTA + badges bottom-left; cream card footer"
-   ],
-   "canva_file": "0068-4428689657934187192.png"
-  },
-  "nib-mastercard-traveller": {
-   "status": "awaiting_review",
-   "version": 2,
-   "headline": "\u12f5\u1295\u1260\u122d \u1233\u12ed\u1308\u12f5\u1265\u12ce \u12ed\u1308\u1260\u12eb\u12e9\u1363 / \u123d\u120d\u121b\u1276\u127d\u1295 \u12eb\u130d\u1299!",
-   "source": "source/nib-mastercard-traveller.html",
-   "image": "posts/nib-mastercard-traveller.png",
-   "size": 1654,
-   "service_source": "Bamlak (Dec 14): Nib Mastercard, NIB Female Model 4, same taglines/concept as nib-mastercard-giant",
-   "inspo": "https://www.pinterest.com/pin/4599582722998412672/",
-   "canva_page": {
-    "page_id": "PB5nsblSF9DX61ML",
-    "page_number": 69
-   },
-   "telegram_message_id": 203,
-   "note": "v2: bag and passport removed, thumbs up, smaller card (card art anchored at thumb)",
-   "feedback_log": [
-    "v1: ChatGPT traveller (honey blouse, brown backpack, cream trousers, passport + boarding pass), cut out with ChatGPT Remove BG (alpha captured separately); exact Nib Mastercard art composited on her held card, thumb in front; approved honeycomb bg + honey circle; left column headline/ribbon, phone + World Elite, brown English pill, prizes box; full-width brown band footer, bee-line arc tucked behind her hand"
-   ],
-   "canva_file": "0069-2753350594482382367.png"
-  },
-  "nibtera-qr-fashion": {
-   "version": 1,
-   "file": "posts/nibtera-qr-fashion.png",
-   "status": "awaiting_review",
-   "telegram_message_id": 206,
-   "canva_page": {
-    "page_id": "PBvCfpgsR63sKJJk",
-    "page_number": 70
-   },
-   "canva_file": "0070-5774140051527219321.png",
-   "inspo": "https://www.pinterest.com/pin/1100637596463317196/",
-   "model": "NIB Female Model 3"
-  },
-  "nibtera-qr-proud": {
-   "version": 4,
-   "file": "posts/nibtera-qr-proud.png",
-   "status": "awaiting_review",
-   "telegram_message_id": 210,
-   "canva_page": {
-    "page_id": "PB3s5kjP1ZpF64dN",
-    "page_number": 71
-   },
-   "canva_file": "0071-7807515293627843326.png",
-   "inspo": "https://www.pinterest.com/pin/1100637596461449188/",
-   "model": "NIB Female Model 6"
-  },
-  "nib-mastercard-shopper": {
-   "version": 4,
-   "file": "posts/nib-mastercard-shopper.png",
-   "status": "awaiting_review",
-   "telegram_message_id": 212,
-   "canva_page": {
-    "page_id": "PBpBDHq4jzfMqVdX",
-    "page_number": 72
-   },
-   "canva_file": "0072-4158473695923345527.png",
-   "inspo": "https://www.pinterest.com/pin/1099370959079467035/",
-   "model": "NIB Male Model 1"
-  },
-  "nibtera-phone-hand": {
-   "version": 2,
-   "file": "source/renders/nibtera-phone-hand.png",
-   "status": "awaiting_review",
-   "service": "NIB By Phone Number",
-   "canva_page": {
-    "page_id": "PBWxcHzn1sqHW8nN",
-    "page_number": 73
-   },
-   "telegram_message_id": 214
-  },
-  "nibtera-qr-florist": {
-   "version": 2,
-   "file": "posts/nibtera-qr-florist2.png",
-   "status": "awaiting_review",
-   "telegram_message_id": 221,
-   "canva_page": {
-    "page_id": "PBKdmwmCB0PCTHJd",
-    "page_number": 75
-   },
-   "canva_file_size": 2306921,
-   "model": "NIB Female Model 5",
-   "note": "Canva export sent by URL; posts/ holds the 1654 render"
-  },
-  "nib-mastercard-hotel": {
-   "version": 9,
-   "file": "posts/nib-mastercard-hotel9.png",
-   "status": "awaiting_review",
-   "telegram_message_id": 231,
-   "canva_page": {
-    "page_id": "PBds559d46xdkrdX",
-    "page_number": 76
-   },
-   "canva_file_size": 2407775,
-   "model": "NIB Male Model 1",
-   "note": "v4 (Bamlak, Dec 17): headline line 1 yellow / line 2 brown, ribbon on its own line below, English pill lower, yellow bee line running over it. Canva export sent by URL; posts/ holds the 1654 render",
-   "source": "source/nib-mastercard-hotel-box9.html"
-  },
-  "nib-funfact-birr": {
-   "status": "awaiting_review",
-   "version": 1,
-   "source": "source/nib-funfact-birr.html",
-   "image": "posts/nib-funfact-birr.png",
-   "canva_page": {
-    "page_id": "PBnK4knRS75VyKVF",
-    "page_number": 77
-   },
-   "telegram_message_id": 218,
-   "feedback_log": [
-    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
-   ]
-  },
-  "nib-funfact-bank": {
-   "status": "awaiting_review",
-   "version": 1,
-   "source": "source/nib-funfact-bank.html",
-   "image": "posts/nib-funfact-bank.png",
-   "canva_page": {
-    "page_id": "PB0KghVr5HSYZ9JJ",
-    "page_number": 78
-   },
-   "telegram_message_id": 219,
-   "feedback_log": [
-    "v1 sent as Canva export URL (download blocked; posts/ holds the render)"
-   ]
-  },
-  "nib-funfact-bee": {
-   "status": "awaiting_review",
-   "version": 2,
-   "source": "source/nib-funfact-bee.html",
-   "image": "posts/nib-funfact-bee.png",
-   "canva_page": {
-    "page_id": "PBb95400RStyYXQ8",
-    "page_number": 79
-   },
-   "telegram_message_id": 220,
-   "feedback_log": [
-    "v1 sent as Canva export URL (download blocked; posts/ holds the render)",
-    "v2: requester asked to remove the upside-down answer; same Canva page 79, resent as reply"
-   ]
-  },
-  "nib-mastercard-cutout": {
-   "status": "awaiting_review",
-   "version": 1,
-   "file": "source/renders/nib-mastercard-cutout.png",
-   "source": "source/nib-mastercard-cutout.html",
-   "canva_page": {
-    "page_id": "PBCjyZQVQd4Fzph4",
-    "page_number": 80
-   },
-   "telegram_message_id": 224,
-   "model": "NIB Male Model 2",
-   "note": "Telegram got the Canva export at default size (likely 530px); full-size export refused and download host blocked. No export saved in posts/."
-  },
-  "nibtera-qr-pharmacy": {
-   "status": "awaiting_review",
-   "version": 1,
-   "headline": "\u1260\u1295\u1265 'QR' \u12ed\u1308\u1260\u12eb\u12e9\u1363 \u12e85% \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-pharmacy.html",
-   "image": "posts/nibtera-qr-pharmacy.png",
-   "feedback_log": [
-    "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed",
-    "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host"
-   ],
-   "canva_page": {
-    "page_id": "PBzfbQRK8p1LnMH3",
-    "page_number": 81
-   }
-  },
-  "nibtera-qr-book": {
-   "status": "awaiting_review",
-   "version": 3,
-   "headline": "\u1260\u1295\u1265 'QR' \u12ed\u1308\u1260\u12eb\u12e9\u1363 \u12e85% \u1309\u122d\u123b \u12eb\u130d\u1299!",
-   "source": "source/nibtera-qr-book.html",
-   "image": "posts/nibtera-qr-book-render.png",
-   "model": "NIB Female Model 5",
-   "feedback_log": [
-    "v1: edit of nibtera-qr-florist per Bamlak (Dec 18): new bookshop bg, Halal-green hijab+apron, single new headline, other taglines and the \u1290\u130b\u12f4 \u1290\u129d tag removed",
-    "v1 sent to CD on Telegram (msg 234) as Canva export",
-    "v2 (Bamlak Dec 18): hijab and apron both set to brand Halal green #06542a (from Nib Halal logo); v2 sent to CD (msg 237) as Canva export"
-   ],
-   "canva_page": {
-    "page_id": "PBjTxr6vtbMVL8XF",
-    "page_number": 82
-   },
-   "telegram_message_id": 238,
-   "canva_file_size": 2831269,
-   "note": "Canva export sent by URL (file 0082-490292090583818892.png); shell cannot reach export host, posts/ holds the 1654 render"
-  }
- },
- "standing_rules": [
-  "NIBtera Online pill ALWAYS top-right (right:75 top:28). Never move it; keep photo subjects (hands, heads) out of that corner instead.",
-  "NIB International Bank logo gets its own white oval background (left:62 top:28) whenever it is not clearly legible on the photo (branding priority). Used on Tap v4.",
-  "Scanning/action scenes must clearly show the action (e.g. scanner phone camera aimed at the QR).",
-  "When both phones must show screens, use a high-angle photo (green chroma screen on the scanner phone, white on the QR phone) and composite real UI on both.",
-  "Phone owners are different people: give them visibly different hands (use Project files 'Pretty woman hand(s).png' as reference for the woman's hand). For scan scenes use the scanner's first-person POV, scanner phone in foreground aimed at the other phone.",
-  "NIBtera Online logo (white pill) on every post, top-right (Bamlak, Nov 20).",
-  "Headline font: Nokia Bold (source/NokiaBold.ttf, from Project Amharic font pack) at ~92-96px with 4px same-colour text-stroke for extra boldness, yellow #fdb913; sub-tagline ribbons are fully rounded pills (border-radius 999px), never squared (Bamlak, Nov 20).",
-  "Telegram sends: ALWAYS use a commit-pinned URL https://raw.githubusercontent.com/Bamlak27/nib-posts/<full commit sha>/posts/<file>.png (never /main/?v=N - GitHub CDN serves stale cached copies). After sending, check Telegram file_size equals the local file size; if not, resend.",
-  "Footer: content always the same (Follow us+socials+web, QR scan me, 24/7 9698, sign-off) but STYLE must be varied between graphics. Styles so far: (1) full-width brown band; (2) floating pill band with yellow Follow-us section and white text on brown (source/nib-building.html .fb). Product logo top-right changes per service (NIBtera Building for building posts). Logo may also be placed inline in the tagline.",
-  "White/plain-background photos: cut out the subject and use source/honey_bg.svg (approved-post honeycomb: large pale cream/yellow hexes + yellow circle behind subject).",
-  "Taglines mix brand yellow #fdb913 and brown (not one colour) and need not sit at the top - place them in free space, lower down when there is room.",
-  "Reviewer feedback may be a reply to an older file: use reply_to_message in getUpdates (its caption/file_name) to identify which post/version it targets before editing.",
-  "Never change the NIB colour theme: yellow #fdb913, brown #8a4d1f, cream; no orange backgrounds (Bamlak, Nov 26)",
-  "Whenever a phone appears, add App Store + Google Play badges with the line \u1295\u1265 \u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! (Bamlak, Nov 26)",
-  "Use the updated NIB ATM (yellow body, brown top/side panel with white zigzag, black base, bee icon) from the director's reference image in all ATM scenes (Bamlak, Nov 26)",
-  "Sign-off must look like the supplied yellow/honey bee-line artwork (use c_sig on brown); download tagline is \u1295\u1265\u1270\u122b \u12a6\u1295\u120b\u12ed\u1295\u1295 \u12a0\u12cd\u122d\u12f0\u12cd \u12ed\u1320\u1240\u1219! written plain, no card needed; the NIB ATM must be slim/tall like the reference (Bamlak, Nov 26)",
-  "ALWAYS generate the image scene with ChatGPT (never hand-cut models); correct it with detailed prompts + face close-up references until faces match; follow the inspo placement/pose exactly; people waist-up with realistic scale to the building; empty background = honeycomb (Bamlak, Nov 26)",
-  "Held objects (QR stand, cards) must be true-to-life size relative to the hands, never oversized. Ask for the smaller size inside the ChatGPT image, then overlay the exact art again at that size; never just shrink it in the design (blur) (Bamlak, Dec 16 2026)"
- ],
- "layouts": {
-  "nibtera-apps": {
-   "headline": "top-left, 2 words, brown+yellow, pill tagline beneath",
-   "subject": "woman cut-out right on honeycomb+circle",
-   "support": "CTA badges bottom-left",
-   "bg": "honeycomb cream + yellow circle",
-   "footer": "cream card"
-  },
-  "nibtera-bee-hunt": {
-   "headline": "top-left, Az Alkmar large + small 2nd line",
-   "subject": "none (honeycomb scene)",
-   "support": "-",
-   "bg": "honeycomb scene",
-   "footer": "cream card"
-  },
-  "nibtera-smart": {
-   "headline": "top-left, brown+yellow, pill tagline beneath",
-   "subject": "woman cut-out right on honeycomb+circle",
-   "support": "CTA badges bottom-left",
-   "bg": "honeycomb cream + yellow circle",
-   "footer": "brown band"
-  },
-  "nibtera-fayda": {
-   "headline": "giant 2-line brown top-left",
-   "subject": "head&shoulders bottom-right large",
-   "support": "tilted ID card + tilted phone overlapping",
-   "background": "yellow rings + faint hex",
-   "banner": "cream rounded",
-   "footer": "brown full band",
-   "logos": "NIB pill left, NIBtera Saving pill right"
-  },
-  "nibtera-fayda2": {
-   "headline": "top-centre single line, all brown",
-   "subject": "full-bleed ChatGPT scene (man seated, eye level), subject right-centre",
-   "support": "exact UI on phone left + exact ID card right, both held; yellow rounded banner bottom-left",
-   "bg": "full-bleed photo with light yellow wash",
-   "footer": "yellow rounded pill with brown outline",
-   "logos": "NIB white pill left, NIBtera Saving plain right"
-  },
-  "nibtera-fayda3": {
-   "headline": "top-centre single line, all brown",
-   "subject": "full-bleed ChatGPT scene (man seated, eye level), subject right-centre",
-   "support": "exact UI on phone left + exact ID card right, both held; yellow rounded banner bottom-left",
-   "bg": "full-bleed photo with light yellow wash",
-   "footer": "yellow rounded pill with brown outline",
-   "logos": "NIB white pill left, NIBtera Saving plain right"
-  },
-  "nibtera-remit": {
-   "headline": "bottom-left, 3 lines brown+white, brown pill tagline beneath",
-   "subject": "family cut-out right, large, bleeding off right/bottom",
-   "support": "USD coin + real 100 birr note with dashed arc, top-left",
-   "bg": "solid yellow + cream glow + white hex outline",
-   "footer": "brown full band",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-qr": {
-   "headline": "top-right aligned, 2 words brown+yellow, brown pill tagline beneath",
-   "subject": "full-bleed low-angle POV: stand on the RIGHT, hand with phone from the LEFT, scanning the real NIB QR stand",
-   "support": "none (scan brackets on phone screen)",
-   "bg": "full photo (warm cafe bokeh) with cream wash at top",
-   "footer": "cream card with yellow outline",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nibtera-telebirr": {
-   "headline": "bottom-right aligned, 2 lines brown+yellow, brown pill tagline beneath",
-   "subject": "full-bleed: realistic flame rising from phone (exact telebirr screen visible) carrying the NIB ATM",
-   "support": "brown pill tagline + plain download tagline and store badges",
-   "bg": "honeycomb cream (generated honeycomb with light wash)",
-   "footer": "full-width brown band, honey pieces",
-   "logos": "NIB white pill left, telebirr white pill right"
-  },
-  "nibtera-vcard": {
-   "headline": "top-left stacked 2 lines, brown + yellow",
-   "subject": "woman seated on sofa shopping on phone, bottom-right, exact virtual card floating centre + exact app screen on floating phone, glass product tiles",
-   "support": "plain download tagline and store badges bottom-left",
-   "bg": "honey honeycomb scene (full render)",
-   "footer": "brown rounded pill with yellow outline, honey pieces",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-phone": {
-   "headline": "top-centre 2 lines, brown + cream (brown shadow)",
-   "subject": "ChatGPT scene like the Pinterest inspo: woman left / man right on facing balconies, waist-up, coins arc between phones",
-   "support": "3 small real birr notes in coin-arc positions (top-centre + one each side); plain download tagline + badges centred",
-   "bg": "honey wall facade with honeycomb (generated)",
-   "footer": "full-width brown band, honey pieces",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nib-world-elite-debit": {
-   "headline": "top-left under the NIB logo, 3 lines white + honey on soft dark scrim, honey pill tagline beneath at double the logo-to-headline gap",
-   "subject": "supplied man+card cut-out, large, right, high-angle, standing on the golden ground with contact and cast shadows",
-   "support": "honey pill tagline",
-   "bg": "full-bleed ChatGPT-generated golden sunset plate, high camera angle (ground from above), same theme as supplied sunset",
-   "footer": "brown full band, honey pieces",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-taxi": {
-   "headline": "bottom-left over honeycomb seat",
-   "subject": "first-person passenger hand + phone, driver from behind",
-   "support": "plain tagline + badges under headline",
-   "bg": "full photo (taxi interior)",
-   "footer": "yellow rounded pill with brown outline"
-  },
-  "nibtera-online-sofa": {
-   "headline": "top-centre: yellow rounded pill tagline (slightly tilted) + 2 stacked lines cream + yellow",
-   "subject": "top-down honey sofa with gold phone showing exact NIBtera Online home screen, lower-right",
-   "support": "plain CTA + App Store / Google Play badges bottom-left",
-   "bg": "solid chocolate brown with faint honeycomb",
-   "footer": "cream card with yellow outline, brown pieces",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-askuala": {
-   "headline": "right-aligned, 3 lines brown + outlined yellow, bottom-right of centre",
-   "subject": "large tilted gold phone left with real Mini Apps screen, NIBASKUALA tile ringed",
-   "support": "Askuala logo in white pill under headline, graduation cap, coins, book stack, CTA + badges right",
-   "bg": "cream honeycomb + big yellow circle",
-   "footer": "full-width yellow band with brown pieces",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-pos": {
-   "headline": "bottom-centre single line, brown + yellow (brown shadow), 150px",
-   "subject": "ChatGPT full-bleed scene: woman's hand holding POS left, Ethiopian man's hand in brown sleeve holding card right, honey ribbon",
-   "support": "three glass tiles in an arc at top with icons (\u121d\u1279! / \u12a0\u1235\u1270\u121b\u121b\u129d! / \u1348\u1323\u1295!)",
-   "bg": "full photo, ChatGPT honeycomb (large pale cream/yellow hexes, white outlines) on cream gradient",
-   "footer": "brown rounded pill with yellow outline, honey pieces",
-   "logos": "NIB white pill left, NIBtera POS white pill right"
-  },
-  "nibtera-vcard-jumma": {
-   "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
-   "subject": "CSS phone mockup right, tilted -7deg, exact NIB Virtual Card screen, no people/hands",
-   "support": "plain CTA + store badges bottom-left",
-   "bg": "cream with faint green geometric star pattern + pale green circle",
-   "footer": "full-width green band, gold pieces",
-   "logos": "NIB plain left, Nib Halal plain right"
-  },
-  "nibtera-vcard-sunday": {
-   "headline": "left stacked, 2-3 lines two-tone, tilted pill tagline under it",
-   "subject": "real gold phone photo right, tilted -7deg, exact NIB Virtual Card screen, on glowing yellow disc",
-   "support": "plain CTA + store badges bottom-left",
-   "bg": "cream honeycomb + big yellow circle",
-   "footer": "full-width brown band, honey pieces",
-   "logos": "NIB plain left, NIBtera Online white pill right"
-  },
-  "nibtera-qr-boutique": {
-   "headline": "top-centre-right single line white + honey 'QR', brown pill with big honey 5% beneath",
-   "subject": "supplied full-bleed caf\u00e9 scene: waitress left with QR stand, customer right scanning with phone",
-   "support": "download line + store badges under the pill",
-   "bg": "full photo with local brown scrim",
-   "footer": "floating yellow rounded pill with white outline, brown pieces",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nib-mastercard-paris": {
-   "headline": "top-left 2 lines brown, yellow pill tagline beneath",
-   "subject": "ChatGPT Trocadero sunset photo, model right walking, Eiffel Tower far right",
-   "support": "tilted card + cream Amharic info box, rewards strip with brown tab, yellow tilted tagline top-right",
-   "bg": "full-bleed photo with white gradient on left",
-   "footer": "full-width yellow band, brown rounded left cap, brown pieces, bee arc above",
-   "logos": "Mastercard + NIB plain, no product logo"
-  },
-  "nib-mastercard-travel": {
-   "headline": "top-left 2 lines brown, yellow pill tagline beneath",
-   "subject": "ChatGPT airport photo, model right with phone, tote and suitcase",
-   "support": "tilted card + cream info box, rewards strip with brown tab, yellow tilted tagline top-right",
-   "bg": "full-bleed airport photo with light cream wash on left",
-   "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
-   "logos": "Mastercard + NIB plain, no product logo"
-  },
-  "nib-mastercard-plane": {
-   "headline": "top-left 2 lines brown, yellow pill tagline beneath",
-   "subject": "ChatGPT airplane cabin photo, man right with phone and white backpack",
-   "support": "tilted card + cream info box, rewards strip with brown tab, yellow tilted tagline top-right",
-   "bg": "full-bleed cabin photo with white gradient on left",
-   "footer": "two brown rounded pills (info left, sign-off right) with yellow bee arc above",
-   "logos": "Mastercard + NIB plain, no product logo"
-  },
-  "nibtera-qr-market": {
-   "headline": "top-centre single line white + honey 'QR', brown 5% pill + download CTA beneath",
-   "subject": "Bamlak-supplied supermarket checkout: cashier left holding QR stand, curly-haired customer right scanning",
-   "support": "download line + store badges in translucent brown card mid-scene",
-   "bg": "full photo with brown radial scrim behind text",
-   "footer": "floating yellow rounded pill with white outline, brown pieces",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nibtera-jumma-chair": {
-   "headline": "right, vertically centred, 2 huge stacked right-aligned lines AZ ALKMAR (green + Halal gold), green pill with gold outline beneath",
-   "subject": "ChatGPT chair-phone cut-out LEFT, facing right into the text, inside a pale-green mihrab arch (no crescent)",
-   "support": "download line + store badges lower-right",
-   "bg": "Halal-tinted honeycomb",
-   "footer": "full-width Halal green band with gold top rule, gold pieces",
-   "logos": "NIB plain left, Nib Halal plain right (restored full logo)"
-  },
-  "nibtera-vcard-palm": {
-   "headline": "right-aligned mid-right, 2 stacked lines yellow + cream on dark photo, yellow pill tagline beneath",
-   "subject": "ChatGPT full-bleed studio shot, man left-centre, exact virtual card floating over open palm (inspo recreation)",
-   "support": "download line + store badges right-aligned under the pill",
-   "bg": "full photo, warm deep-brown studio gradient with faint world-map continents and honey rim glow",
-   "footer": "floating cream card with yellow outline, brown pieces, honey bee arc above",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-vcard-rewards": {
-   "headline": "right column, 2 lines cream + yellow, yellow pill beneath",
-   "subject": "same ChatGPT studio shot, man left, exact virtual card floating over palm",
-   "support": "three equal cards (Virtual, World Elite, Nib Mastercard) over his palm; English tagline + 2x2 prizes box with brown tab on the right",
-   "bg": "full photo, brown studio with faint world map",
-   "footer": "cream card with yellow outline, brown pieces, honey bee arc above",
-   "logos": "Mastercard + NIB in one white pill left, tilted yellow tagline right, no product logo"
-  },
-  "nibtera-sunday-chair": {
-   "headline": "left, vertically centred, 2 stacked AZ ALKMAR lines (brown 250px + honey 196px), brown pill with honey outline beneath",
-   "subject": "mirrored chair-phone cut-out RIGHT leaning left toward text, on honeycomb + big yellow circle",
-   "support": "download line + store badges lower-left",
-   "bg": "cream honeycomb + yellow circle",
-   "footer": "full-width brown band with honey top rule, honey pieces",
-   "logos": "NIB plain left, NIBtera Online plain right"
-  },
-  "nibtera-remit-collage": {
-   "headline": "bottom-left, 2 stacked lines brown + cream with brown offset shadow, brown pill beneath",
-   "subject": "ChatGPT greyscale-hands collage across upper half (phone pouring honey into sini cup)",
-   "support": "download line + badges right-aligned bottom-right",
-   "bg": "flat honey textured paper with brown + cream woven discs (collage)",
-   "footer": "full-width brown band, honey pieces, brown bee arc above",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-all-in-one": {
-   "headline": "top-left, 2 stacked lines yellow + cream with brown drop shadow, yellow pill beneath",
-   "subject": "code-drawn Connect-Four board (5x3) filling lower half, bee token falling top-right",
-   "support": "download line + badges in one row under the board",
-   "bg": "solid brown board with faint dot grain",
-   "footer": "full-width yellow band, brown pieces, honey bee arc above",
-   "logos": "NIB white pill left, NIBtera Online white pill right"
-  },
-  "nibtera-qr-stall": {
-   "headline": "top-left, 3 stacked lines in quotation marks white + honey 'QR', honey pill beneath; second honey pill right of the hat",
-   "subject": "ChatGPT full-bleed market stall, vendor right of centre, left arm presenting the headline, NIB EthQR stand on counter",
-   "support": "download line + badges in translucent brown card bottom-right over the lemons",
-   "bg": "full photo, warm canopy bokeh with brown radial scrim behind the text",
-   "footer": "floating brown rounded pill with honey outline, honey pieces",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nib-mastercard-bags": {
-   "headline": "top-left, 2 stacked lines cream + honey with brown offset shadow, honey swallow-tail ribbon beneath",
-   "subject": "ChatGPT hand in side profile gripping bag handles naturally (fist, knuckles, no spread fingers), arm from left edge",
-   "support": "phone + two cards in right column; English tagline in slim single honey pill; prizes box lower-right",
-   "bg": "brown world-map backdrop with honey glows",
-   "footer": "cream rounded card, brown pieces, honey bee arc",
-   "logos": "Mastercard + NIB white pill left, brown pill with honey outline right, same top/height, mirrored margins"
-  },
-  "nib-mastercard-world": {
-   "headline": "right-aligned top-right, 2 lines brown + white with brown offset shadow, brown rounded-rect ribbon beneath",
-   "subject": "cut-out traveller, natural mid-stride, brown trousers, on honey disc",
-   "support": "phone + 2 cards in right column; slim brown English pill; prizes box lower-right; dotted flight path with plane",
-   "bg": "white/pale-yellow honeycomb (hex_cream_bg.svg)",
-   "footer": "full-width cream band, thick brown top stripe, brown pieces with thin brown dividers",
-   "logos": "Mastercard + NIB white pill left, brown pill with cream outline right"
-  },
-  "nibtera-qr-bakery": {
-   "headline": "top-centre single line brown + honey QR (campaign tagline) with brown pill beneath",
-   "subject": "ChatGPT full-bleed bakery, NIB Female Model 1 as chef centred, OK sign left, real NIB EthQR insert overlaid on the stand at right",
-   "support": "CTA + badges in translucent brown pill bottom-left just above footer ; honey \u201c\u1290\u130b\u12f4 \u1290\u129d!\u201d pill right of the hat",
-   "bg": "full photo, cream top wash + thin honeycomb outline sketch fading by mid-height",
-   "footer": "full-width yellow band, brown pieces, brown bee arc above",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nibtera-qr-stall-monday": {
-   "headline": "Monday greeting top-left, honey big word + white smaller line",
-   "subject": "same market-stall photo",
-   "support": "download CTA + badges bottom-right",
-   "bg": "full photo",
-   "footer": "floating brown pill with honey outline"
-  },
-  "nibtera-qr-elec": {
-   "headline": "mid-left stacked 3 lines in quotes, brown + honey QR, on cream left wash",
-   "subject": "ChatGPT full-bleed electronics shop, model right of centre holding stand toward camera",
-   "support": "brown 5% pill + honey two-line pill under headline, brown \u1290\u130b\u12f4 \u1290\u129d pill left of his head",
-   "bg": "full photo with cream left-side wash",
-   "footer": "full-width brown band, honey top rule, honey pieces",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nib-mastercard-giant": {
-   "headline": "top-left 2 lines brown + cream (brown shadow) with brown ribbon inline on line 2",
-   "subject": "ChatGPT studio: model leaning on giant exact Nib Mastercard, left 60%",
-   "support": "phone + World Elite (tilted) right column, cream English pill, prizes box lower-right",
-   "bg": "honeycomb wall (golden tonal hexes) + floor",
-   "footer": "floating brown rounded pill, honey pieces, brown bee arc above",
-   "logos": "Mastercard + NIB white pill left, brown pill right"
-  },
-  "nibtera-qr-coffee": {
-   "headline": "upper-right column, left-aligned 3 lines in quotes brown + honey QR, 5% pill inline after line 3",
-   "subject": "ChatGPT full-bleed coffee/spice shop, merchant left, stand centre, customer hand + phone from right",
-   "support": "honey single-line pill under headline, brown \u1290\u130b\u12f4 \u1290\u129d pill by shoulder, CTA + badges translucent brown bottom-left",
-   "bg": "full photo with soft cream radial wash upper-right",
-   "footer": "cream rounded card, brown pieces, honey bee arc",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nib-mastercard-traveller": {
-   "headline": "top-left 2 lines brown + honey (brown shadow) with brown ribbon inline",
-   "subject": "cut-out traveller right half holding real Nib Mastercard, faces left toward taglines",
-   "support": "left column: phone + World Elite, brown English pill, prizes box with honey tab",
-   "bg": "approved honeycomb (honey_bg.svg) + honey circle",
-   "footer": "full-width brown band, honey top rule, honey pieces",
-   "logos": "Mastercard + NIB white pill left, brown tagline pill right"
-  },
-  "nibtera-qr-fashion": {
-   "headline": "bottom-left stacked 3 lines in quotes, cream + honey QR, honey 5% pill under, plain sub line",
-   "subject": "ChatGPT full-bleed boutique, model right holding exact stand + pointing",
-   "support": "brown \u1290\u130b\u12f4 \u1290\u129d pill top-centre rotated",
-   "bg": "full photo with brown left-side shade",
-   "footer": "full-width honey band, brown pieces, brown bee arc",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nibtera-qr-proud": {
-   "headline": "top-centre single line brown + honey QR, brown 5% ribbon centred under",
-   "subject": "ChatGPT Remove-BG cut-out centred, holding exact stand at chest",
-   "support": "brown \u1290\u130b\u12f4 \u1290\u129d pill left (rotated), honey two-line pill right",
-   "bg": "cream honeycomb (hex_cream_bg) + honey half-sun behind torso with dashed ring",
-   "footer": "floating brown rounded pill, honey pieces, brown bee arc",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nib-mastercard-shopper": {
-   "headline": "right column left-aligned 2 lines brown + honey, brown ribbon on its own line",
-   "subject": "ChatGPT full-bleed shopping street, model left walking with bags, exact Nib Mastercard in hand",
-   "support": "right column: honey Spend Worldwide pill, phone + Elite card, brown English pill, prizes box with honey tab",
-   "bg": "full photo with cream right-side wash",
-   "footer": "cream rounded card with honey border, brown pieces",
-   "logos": "Mastercard + NIB white pill top-right",
-   "note": "v2: logo pill top-left, Spend Worldwide pill top-right, photo extended down"
-  },
-  "nibtera-phone-hand": {
-   "headline": "top-left 2 lines brown + honey, lowered",
-   "subject": "woman right, black phone floating over open palm",
-   "support": "download line + badges bottom-right, follow-us bottom-left",
-   "bg": "blurred branch interior",
-   "footer": "no band (per requester test design)",
-   "logos": "NIB pill left, NIBtera Online pill right"
-  },
-  "nibtera-qr-florist": {
-   "headline": "right column 3 lines in quotes brown + honey QR, brown 5% pill, honey two-line pill",
-   "subject": "real flower-shop photo, woman left holding exact stand",
-   "support": "brown \u1290\u130b\u12f4 \u1290\u129d pill top-centre",
-   "bg": "full real photo",
-   "footer": "full-width brown band, honey rule",
-   "logos": "NIB pill left, NIBtera QR pill right"
-  },
-  "nib-mastercard-hotel": {
-   "headline": "top-left 2 lines brown + honey with brown ribbon",
-   "subject": "full-bleed hotel lobby, man right holding open gift box of prizes, suitcase left",
-   "support": "phone + 2 cards bottom-left, brown English pill bottom-right",
-   "bg": "deeper warm hotel lobby, soft glow behind headline",
-   "footer": "floating brown rounded pill",
-   "logos": "Mastercard + NIB pill left, brown tagline pill right"
-  },
-  "nib-funfact-birr": {
-   "headline": "top-centre huge brown + white 2 lines",
-   "subject": "halftone cut-outs: hand with real 1 birr coin, magnifier",
-   "support": "torn cream answer card, brown tag top-right",
-   "bg": "honey with dot screens",
-   "footer": "cream rounded card, brown pieces"
-  },
-  "nib-funfact-bank": {
-   "headline": "top-left brown + honey on brown slab",
-   "subject": "halftone bench with coins, mouth, ear",
-   "support": "torn white card right",
-   "bg": "cream grid paper + honey circle",
-   "footer": "full-width brown band, honey pieces"
-  },
-  "nib-funfact-bee": {
-   "headline": "top-centre white + honey question",
-   "subject": "halftone bee and honey spoon",
-   "support": "A/B/C quiz pills, comment CTA, no answer shown",
-   "bg": "brown with hex and dots",
-   "footer": "honey band rounded top, brown pieces"
-  },
-  "nib-mastercard-cutout": {
-   "headline": "top-centre single line",
-   "subject": "cut-out traveller breaking out of a Mastercard-shaped window, right",
-   "support": "phone + World Elite card left, English cream pill, prizes box, store badges",
-   "bg": "blurred brown-shaded Paris photo",
-   "footer": "cream card, honey border",
-   "logos": "Mastercard+NIB white pill top-left, honey tagline pill top-right"
-  },
-  "nibtera-qr-pharmacy": {
-   "headline": "top-centre 2 lines brown + honey QR/5%, single headline only",
-   "subject": "ChatGPT full-bleed hospital pharmacy, hijab model (Model 6 face) in Halal green holding exact EthQR stand",
-   "support": "none",
-   "bg": "full photo with cream top wash",
-   "footer": "floating brown rounded pill, honey pieces, brown bee arc",
-   "logos": "NIB white pill left, NIBtera QR white pill right"
-  },
-  "nibtera-qr-book": {
-   "headline": "right column 4 lines brown + honey QR/5%, single headline only",
-   "subject": "ChatGPT edit of florist photo: woman left holding exact stand, bookshop bg, Halal-green hijab + apron",
-   "support": "none",
-   "bg": "full photo (bookshop) with cream right-side wash",
-   "footer": "full-width brown band, honey rule",
-   "logos": "NIB pill left, NIBtera QR pill right"
-  }
- },
- "feedback_log": [
-  "Bamlak Nov 26: man face must match model exactly; phones backs to viewer; replace coins with real birr notes (200/100/50); centre badges",
-  "Bamlak Nov 26: faces must look exactly like his reference (neat-beard man, ponytail woman); notes small (a bit bigger than coins), placed exactly like the inspo coins",
-  "Nov 26: balcony phone concept rejected; new taxi POV design, no models",
-  "Nov 26: taxi v1 liked; remove honeycomb seat pattern, headline -> \"\u1260\u1230\u120d\u12ad \u1241\u1325\u122d \u1308\u1295\u12d8\u1266\u1295 \u12e8\u120b\u12a9\" (typed exactly)",
-  "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
-  "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
-  "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render"
- ]
+  "feedback_log": [
+    "Bamlak Nov 26: man face must match model exactly; phones backs to viewer; replace coins with real birr notes (200/100/50); centre badges",
+    "Bamlak Nov 26: faces must look exactly like his reference (neat-beard man, ponytail woman); notes small (a bit bigger than coins), placed exactly like the inspo coins",
+    "Nov 26: balcony phone concept rejected; new taxi POV design, no models",
+    "Nov 26: taxi v1 liked; remove honeycomb seat pattern, headline -> \"በሰልክ ቁጥር ገንዘቦን የላኩ\" (typed exactly)",
+    "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
+    "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
+    "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render"
+  ]
 }
