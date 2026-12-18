@@ -803,6 +803,17 @@
     "page_id": "PBzfbQRK8p1LnMH3",
     "page_number": 81
    }
+  },
+  "nibtera-qr-book": {
+   "status": "draft",
+   "version": 1,
+   "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-book.html",
+   "image": "posts/nibtera-qr-book.png",
+   "model": "NIB Female Model 5",
+   "feedback_log": [
+    "v1: edit of nibtera-qr-florist per Bamlak (Dec 18): new bookshop bg, Halal-green hijab+apron, single new headline, other taglines and the ነጋዴ ነኝ tag removed"
+   ]
   }
  },
  "standing_rules": [
@@ -1211,6 +1222,14 @@
    "bg": "full photo with cream top wash",
    "footer": "floating brown rounded pill, honey pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-qr-book": {
+   "headline": "right column 4 lines brown + honey QR/5%, single headline only",
+   "subject": "ChatGPT edit of florist photo: woman left holding exact stand, bookshop bg, Halal-green hijab + apron",
+   "support": "none",
+   "bg": "full photo (bookshop) with cream right-side wash",
+   "footer": "full-width brown band, honey rule",
+   "logos": "NIB pill left, NIBtera QR pill right"
   }
  },
  "feedback_log": [
