@@ -788,6 +788,16 @@
    "telegram_message_id": 224,
    "model": "NIB Male Model 2",
    "note": "Telegram got the Canva export at default size (likely 530px); full-size export refused and download host blocked. No export saved in posts/."
+  },
+  "nibtera-qr-pharmacy": {
+   "status": "in_progress",
+   "version": 1,
+   "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-pharmacy.html",
+   "image": "posts/nibtera-qr-pharmacy.png",
+   "feedback_log": [
+    "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed"
+   ]
   }
  },
  "standing_rules": [
@@ -1188,6 +1198,14 @@
    "bg": "blurred brown-shaded Paris photo",
    "footer": "cream card, honey border",
    "logos": "Mastercard+NIB white pill top-left, honey tagline pill top-right"
+  },
+  "nibtera-qr-pharmacy": {
+   "headline": "top-centre 2 lines brown + honey QR/5%, single headline only",
+   "subject": "ChatGPT full-bleed hospital pharmacy, hijab model (Model 6 face) in Halal green holding exact EthQR stand",
+   "support": "none",
+   "bg": "full photo with cream top wash",
+   "footer": "floating brown rounded pill, honey pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
