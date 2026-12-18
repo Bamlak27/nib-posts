@@ -831,8 +831,17 @@
    "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "file": "source/renders/nibtera-qr-clothing.png",
    "feedback_log": [
-    "v1 (Bamlak Dec 18): edit of the clothing-shop QR post: ንጋዴ ነኝ tag + 2nd/3rd taglines removed, new single headline, attire recolored via ChatGPT to navy cardigan + lavender top (non-brand, no green); exact logos/QR stand/footer kept from original"
-   ]
+    "v1 (Bamlak Dec 18): edit of the clothing-shop QR post: ንጋዴ ነኝ tag + 2nd/3rd taglines removed, new single headline, attire recolored via ChatGPT to navy cardigan + lavender top (non-brand, no green); exact logos/QR stand/footer kept from original",
+    "v1 sent to CD on Telegram (msg 241) as Canva export"
+   ],
+   "canva_page": {
+    "page_id": "PBq8PYYw9W2bHb4c",
+    "page_number": 83,
+    "size": "1654x1654 units"
+   },
+   "telegram_message_id": 241,
+   "canva_file_size": 2505865,
+   "note": "Canva export (0083-5151517705554574315.png) sent to CD by URL; shell cannot reach the export host, posts/ holds no copy; render in source/renders/"
   }
  },
  "standing_rules": [
