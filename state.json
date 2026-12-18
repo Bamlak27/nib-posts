@@ -853,7 +853,15 @@
    "service_source": "Bamlak (Dec 18): rework of a supplied Mastercard design (man leaning on giant phone) in the layout of nib-mastercard-hotel v9",
    "feedback_log": [
     "v1: rebuilt from scratch. ChatGPT scene (same man as supplied design, leaning on giant phone, front-facing see-through suitcase with TV/iPhone/watch/Trip Gift Voucher inside), cut out with ChatGPT Remove BG; separate ChatGPT Dubai plate (Burj Khalifa, fountain lake); exact Nib Virtual Card UI (vc_ui_brown_3x) masked into the screen with fingers in front; tight 3-line Amharic headline (ይጎብኙ), yellow English box under it, two cards small side by side bottom-left (no extra phone); floating brown pill footer"
-   ]
+   ],
+   "canva_page": {
+    "page_id": "PBB7YV6gC8q9S48S",
+    "page_number": 84
+   },
+   "telegram_message_id": 242,
+   "canva_file": "0084-5151517705420356360.png",
+   "canva_file_size": 2588657,
+   "note": "Canva page made at 1654 units so the default export is full size (sized export refused). Export sent to Telegram by URL; download host blocked, so source/renders holds the 1654 render."
   }
  },
  "standing_rules": [
