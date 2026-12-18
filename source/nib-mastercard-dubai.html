@@ -1,0 +1,50 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Montserrat,Helvetica,Arial,sans-serif;background:#fff6ed}
+.bg{position:absolute;left:-30px;top:-130px;width:1442px;height:1442px}
+.wash{position:absolute;left:0;top:0;width:1254px;height:1254px;background:radial-gradient(ellipse 760px 560px at 190px 330px,rgba(255,246,237,.62),rgba(255,246,237,.30) 55%,rgba(255,246,237,0) 100%)}
+.sub{position:absolute;left:270px;top:172px;width:1003px;height:1003px;z-index:2}
+.sub>img{position:absolute;left:0;top:0;width:100%;height:100%}
+.shadow{filter:drop-shadow(0 16px 24px rgba(70,34,6,.35))}
+.scr{position:absolute;left:624.0px;top:256.0px;width:312.0px;height:696.0px;-webkit-mask-image:url(data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAYYAAANmCAAAAADbMHOSAAAK7klEQVR42u3dP2/c5gHA4felZLc27wwEcW0XTSgZaIBIHdMsrbQUHVKg6GB7dtd06NB+lS5ZsmS29RU6WAECBB3iQQKCDD0mLZTaLhLoWCNCc+yg2Cna05G8I3kX6/mNhn2C3+feP+TR5xAkSZIkSZIkSZIkSZIkSeegaAiqx6hikMoSQ/cDnmbp7D9V5MWiGtF4Vwx4kt3KklmvNcn38smpxtwSHTDEcuWXk+lv8DMGvOZsmOR7o/G8Eu0zXH75yb9W+d094w0+/ffHyjE6HfoiH4/mlWidIb7y5oeflSuxfJ+9nJzhExcbjbJ8LjF5YWZDC8v3mctJ7GpLPJW4fzhqCLH0vaHL5Tsu4wBSlsXo8N7haFyu6Elp2qj0tXz32qQYHbz3/nGDCbHe35BPG8G+l+9+Sobbrw4GBw0mROxm+KcM4vQR73/57mlpGo8O3ts/LpczG9LscgwhrG1MGfKpIx5f0OvHONx+NY0P6jq0yxCv/mojCTHNfrCRnpsRP2tlurIbQl2HtXYZvn767y+fPLnwsx9/P/5/5+2GycUb1x4dnfQ9G2IM6ebNX2cxXr62FhTisPZ8aI0hDrI0yW5vbaTnbvlpwWG9tZ+4czdL0ixNjP4cDuut/by3d4amwTSH8sFxT1t0HO6+vXsloTBln74+ePi47IdhuPu73SGD6Q7h8NOTXhiS137/iysUznC49NLnlcfWVvaGdGvbXDizwc/H+UHFbb42DjbJxp0NB6RZ9zW20tA9Q7pV+WPOdTXepi0wrG2aDIu+TxfeopPBa2/85kd2htm79IWPHne6Raeb23e2bpoMFaO0MZj90fD6one2b7+1PaBQecNt4+C4y0VpcuWXr1BYeFVadAiLjz8uDHOtValLhvLxh09Kw1xjVUq7ZIhX33zZMal6mLJbWeyQIX39dZdutZ6VSDtkiNltl271rq+SDhelqjVPzwZq9uP5SbcnANXbHJIFb1rdzjC0sDkkXd/CVZ2RThZ8GsMG3YpDsuDTGAPD28YeveY5gFW4rZQssPff3aHQ0h6dLDLLKKzA3hDszq2Nl6FciT06MRlW4To66eqeoZoMWNLVHXT1sjfEym/0UC8LvL1hJRiEAYMwYBAGDABXlyEO3ctosfU5vx1juHPXvYzlMqSbaZLd9TF0Twxn/AOV5OYftpI085xYPwzp1SdFOfUf1P10y/cy9LVFxzPWnWTjzuZ6QqGn2RAHO1t/O/j6f9coT+r1vCjFwfU3wl+ff4llevWfRQjBk3p9b9HJ5h+//RLLZPP2wWeT4IjU/0kp/fZLLONw+63bT0MIjki9XzfE5MpuCPvHIYThzm9/kp7Dr/Fcjcu3ONyNaf7NWgRgaVfRcbi7UViLln4zIw63S2vRCtxTIuBjHwzCgEEYMAgDBmEQBgzCgEEYMAgDBmHAIAwYhAGDMPiqJXXM4EvcVoHBl7itBoMvcbM3YBAGDMKA4cwmRmf5DGWR+z9XV4Ah38v9n6vLX5SKvMBgb8AgDBiEAYMwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCIMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAgdAKM6RZGo3PshlidivDsHyGNEsNj70BgzBgEAYM05sYneUzlEVeGJ7lM+R7eWl8lr4oFXmBwd6AwSHKHVYMwR1Wd1gx2BuclOQq2lW0XEXbG+Q4hEEYMAgDBmHAIAwYhAGDMPgQVB6Q8YCMPCBjb5CTEgZhwCAPyGAIHp708CSG4OFJewMGYRAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCIMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwCAMGYcAgDBiEAYMwYBAGDMKAQRgwCAMGYcAgDBiEAYMwYBAGDMKAQRgwGAIMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIRBGDAIAwZhwCAMGIQBgzBgEAYMwoBBGDAIAwZhwCAMGIQBgzBgEAYMwoDBEGAQBgzCgEEYMAgDBmHAIAwYhAGDMGAQBgzCgEEYMAgDBmHAIAwYhAGDMAgDBmHAIAwYhAGDMGAQBgzCgEEYMAgDBmHAIAwYhAGDMGAQBgzCgEEYMAiDMGAQBgzCgEEYMAgDBmHAIAwYhAGDMGAQBgzCgEEYMAgDBmHAIAwYhEEYMAgDBmHAIAwYhAGDMGAQBgzC8MIyTAzP8hnKIi+Mz/IZ8r28NEBLX5SKvMDQZhN7wwo0623tpNRXMxd5DL0xzDryJMGqtNp7gxPrSpyUnFhX4yraiXU17inZG3raGipOShz6uWyYyWCP7uuyYTaDPbqny4bZi1IxGmNY/t5QjkdWpT4UKhisSv3s0BUnJatSPzt0BYNVqZ8duorBqtTa1jBZ4MkMq1IvW0MVg1Wpl62hkiG/P3JHo/OtofLTt+Lw0HTofGuoZJiM7pkOnW8N1Z9Fmw5tzIXR/XwxBtOhjclQ9V5OgunQwzmp6qCTBNOhe4bKY39SZ0YdHLuGW2hNqrwIXqth+fSLGz/8nsGcf4P+5J2/fDX7t6zXeJnx+4Ns2+N93W3Q9R6eLI8PLEuLnFarN9e1Oi9UPv3i+o2L0YjO1fiD+3+vehOv13ul/Rh2hxy6mgw1GcrjB4HDfIfV44Ma111rNV/t5OjRNevSPAr77z78qjUGDnNuDPvv7I9Dewwc5rtk+NOf6xwy1xtML/vDHBtDvaP+WoMXPTl6dO26+dD6xtCQIZwc/WMQLoGov37U2hiaMoSTo4eHL5kQ9RUe1Lz70IwhnDz+9PNBuHQBRKsKTRlCeXL08OAiiHYVGjOEcPI4/whEuwpzMITyOUQgcdb1wvF+E4V5GJ5BXCi+vHShRDEFYfzJB+/uN/lsYO5BTNJssHErS9IsDSGy+C+EYnR477DZw78LjF+MaZYm2a0sCWmWnv4KhG8QimZPUSw2cDGGNEvDqUV4ptH0Jc49QmhhZY/x2fg/02hUY7rVdSvLORFCWxvs6djMMRua0zX7IX2hlWUo8vHo/lwIoeVzzhx/6aZ0Dd3meGc0/EuUZQihyItJvjca58V8T9Ytf4Y3pWs0sPOsk83kirwIYZLv5ZMiL8p5n1/5Dm6Qjdyaz4ZmcpN8L5+cYpQLPEP0wh8xm6+Tc8yGhQjOBUPXcqXn6CRJkiRJkiRJkiRJkiR9J/oPXn/bLc8L+v4AAAAASUVORK5CYII=);-webkit-mask-size:100% 100%;-webkit-mask-mode:luminance;mask-mode:luminance;z-index:3;overflow:hidden}
+.scr img{position:absolute;left:21.6px;top:22.4px;width:269.6px;height:652px}
+.logos{position:absolute;left:62px;top:28px;height:80px;padding:0 30px 0 22px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(20,8,0,.25);display:flex;align-items:center;gap:20px;z-index:6}
+.mc{position:relative;width:92px;height:56px}
+.mc i{position:absolute;top:0;width:56px;height:56px;border-radius:50%}
+.mc .r{left:0;background:#eb001b}.mc .y{left:36px;background:#f79e1b}
+.mc .o{left:36px;width:20px;height:56px;border-radius:0;background:transparent;overflow:hidden}
+.mc .o::before{content:"";position:absolute;left:-36px;top:0;width:56px;height:56px;border-radius:50%;background:#ff5f00;clip-path:circle(28px at 64px 28px)}
+.div{width:3px;height:54px;background:#81481d;opacity:.55;border-radius:2px}
+.logos img{height:54px;display:block}
+.tp{position:absolute;right:62px;top:28px;height:80px;padding:0 34px;background:#81481d;border-radius:999px;display:flex;flex-direction:column;justify-content:center;align-items:center;font-family:Montserrat;font-weight:900;box-shadow:0 8px 22px rgba(20,8,0,.3);z-index:6;text-align:center}
+.tp .a{font-size:21px;color:#fff6ed;line-height:1.05;-webkit-text-stroke:.6px #fff6ed}
+.tp .b{font-size:33px;color:#fdb913;line-height:1.05;-webkit-text-stroke:.8px #fdb913}
+.hl{position:absolute;left:62px;top:130px;z-index:5}
+.hd{font-family:NokiaB;font-weight:400;white-space:nowrap;font-size:96px;line-height:1;-webkit-text-stroke:3.6px currentColor;display:block}
+.hd.y{color:#fdb913;filter:drop-shadow(2px 4px 5px rgba(129,72,29,.55))}
+.hd.b{color:#81481d;margin-top:2px;filter:drop-shadow(0 3px 6px rgba(255,246,237,.7))}
+.rb{display:inline-flex;margin-top:12px;height:108px;padding:0 38px;align-items:center;background:#81481d;color:#fdb913;font-family:NokiaB;font-size:68px;-webkit-text-stroke:2.2px #fdb913;border-radius:999px;box-shadow:0 12px 26px rgba(60,28,4,.45)}
+.en{position:absolute;left:62px;top:466px;z-index:5;padding:12px 26px 13px;background:#fdb913;color:#81481d;font-weight:900;font-size:24.5px;line-height:1.3;-webkit-text-stroke:.5px #81481d;border-radius:24px;box-shadow:0 12px 26px rgba(60,28,4,.45);white-space:nowrap}
+.card{position:absolute;z-index:4;filter:drop-shadow(0 10px 14px rgba(60,28,4,.45))}
+.c1{left:34px;top:1004px;width:142px;transform:rotate(-6deg)}
+.c2{left:164px;top:1008px;width:142px;transform:rotate(5deg)}
+.ft{position:absolute;left:40px;right:40px;bottom:22px;height:100px;background:#81481d;border-radius:999px;box-shadow:0 10px 24px rgba(60,28,4,.35);z-index:7}
+.ft img{position:absolute;display:block}
+</style>
+<img class="bg" src="mc_dubai_bg.png"><div class="wash"></div>
+<div class="sub"><img class="shadow" src="mc_dubai_subject.png"></div>
+<div class="sub" style="z-index:3"><div class="scr"><img src="mc_dubai_ui.png"></div></div>
+<div class="logos"><div class="mc"><i class="r"></i><i class="y"></i><i class="o"></i></div><div class="div"></div><img src="logo3.png"></div>
+<div class="tp"><div class="a">Spend Worldwide.</div><div class="b">Get Rewarded!</div></div>
+<div class="hl"><span class="hd y">ድንበር ሳይገድብዎ</span><span class="hd b">ይጎብኙ፡</span><span class="rb">ሽልማቶችን ያግኙ!</span></div>
+<div class="en">Unlock the World. Spend Globally.<br>Get Rewarded with Nib Mastercards!</div>
+<img class="card c2" src="mc_card_tight.png">
+<img class="card c1" src="mcb_elite_hd.png">
+<div class="ft">
+<img src="c_soc.png" style="left:50px;top:19px;height:62px">
+<img src="c_qr.png" style="left:312.7px;top:22px;height:56px">
+<img src="c_hot.png" style="left:566.4px;top:23px;height:54px">
+<img src="sig_arc_brown.png" style="left:935px;top:-56px;width:200px">
+<div style="position:absolute;left:840.1px;top:12px;width:284px;height:70px;overflow:hidden"><img src="c_sig.png" style="left:0;top:-91px;height:160px"></div>
+</div>

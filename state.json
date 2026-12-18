@@ -842,6 +842,18 @@
    "telegram_message_id": 241,
    "canva_file_size": 2505865,
    "note": "Canva export (0083-5151517705554574315.png) sent to CD by URL; shell cannot reach the export host, posts/ holds no copy; render in source/renders/"
+  },
+  "nib-mastercard-dubai": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ድንበር ሳይገድብዎ ይጎብኙ፡ / ሽልማቶችን ያግኙ!",
+   "source": "source/nib-mastercard-dubai.html",
+   "image": "source/renders/nib-mastercard-dubai.png",
+   "size": 1654,
+   "service_source": "Bamlak (Dec 18): rework of a supplied Mastercard design (man leaning on giant phone) in the layout of nib-mastercard-hotel v9",
+   "feedback_log": [
+    "v1: rebuilt from scratch. ChatGPT scene (same man as supplied design, leaning on giant phone, front-facing see-through suitcase with TV/iPhone/watch/Trip Gift Voucher inside), cut out with ChatGPT Remove BG; separate ChatGPT Dubai plate (Burj Khalifa, fountain lake); exact Nib Virtual Card UI (vc_ui_brown_3x) masked into the screen with fingers in front; tight 3-line Amharic headline (ይጎብኙ), yellow English box under it, two cards small side by side bottom-left (no extra phone); floating brown pill footer"
+   ]
   }
  },
  "standing_rules": [
@@ -1258,6 +1270,14 @@
    "bg": "full photo (bookshop) with cream right-side wash",
    "footer": "full-width brown band, honey rule",
    "logos": "NIB pill left, NIBtera QR pill right"
+  },
+  "nib-mastercard-dubai": {
+   "headline": "top-left stacked tight, yellow + brown + brown pill, English yellow box under",
+   "subject": "ChatGPT cut-out man right-centre leaning on giant phone, see-through prize suitcase left",
+   "support": "two small cards side by side bottom-left",
+   "bg": "full ChatGPT Dubai photo (Burj Khalifa, lake) with light cream wash top-left",
+   "footer": "floating brown rounded pill",
+   "logos": "Mastercard+NIB white pill top-left, brown Spend Worldwide pill top-right"
   }
  },
  "feedback_log": [
