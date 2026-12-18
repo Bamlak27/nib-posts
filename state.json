@@ -805,15 +805,23 @@
    }
   },
   "nibtera-qr-book": {
-   "status": "draft",
+   "status": "awaiting_review",
    "version": 1,
    "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-book.html",
-   "image": "posts/nibtera-qr-book.png",
+   "image": "posts/nibtera-qr-book-render.png",
    "model": "NIB Female Model 5",
    "feedback_log": [
-    "v1: edit of nibtera-qr-florist per Bamlak (Dec 18): new bookshop bg, Halal-green hijab+apron, single new headline, other taglines and the ነጋዴ ነኝ tag removed"
-   ]
+    "v1: edit of nibtera-qr-florist per Bamlak (Dec 18): new bookshop bg, Halal-green hijab+apron, single new headline, other taglines and the ነጋዴ ነኝ tag removed",
+    "v1 sent to CD on Telegram (msg 234) as Canva export"
+   ],
+   "canva_page": {
+    "page_id": "PBjTxr6vtbMVL8XF",
+    "page_number": 82
+   },
+   "telegram_message_id": 234,
+   "canva_file_size": 2757657,
+   "note": "Canva export sent by URL (file 0082-490292090583818892.png); shell cannot reach export host, posts/ holds the 1654 render"
   }
  },
  "standing_rules": [
