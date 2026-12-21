@@ -791,19 +791,23 @@
   },
   "nibtera-qr-pharmacy": {
    "status": "awaiting_review",
-   "version": 4,
+   "version": 5,
    "headline": "በንብ 'QR' ይገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-pharmacy.html",
    "image": "posts/nibtera-qr-pharmacy.png",
    "feedback_log": [
     "v1: edit of nibtera-qr-proud per Bamlak (Dec 18): pharmacy scene, Halal-green attire, single new headline, taglines removed",
-    "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host"
+    "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host",
+    "v5 (Bamlak Dec 21): woman behind the pharmacy counter with pen and paper talking to a customer, QR stand on counter, greener less-blurred background; bank logo on stand replaced with official"
    ],
    "canva_page": {
     "page_id": "PBLj80jLr4Qf9ztT",
     "page_number": 81,
     "size": "1654x1654 units"
-   }
+   },
+   "telegram_message_id": 244,
+   "canva_file_size": 1959528,
+   "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nibtera-qr-book": {
    "status": "awaiting_review",
