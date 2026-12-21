@@ -791,7 +791,7 @@
   },
   "nibtera-qr-pharmacy": {
    "status": "awaiting_review",
-   "version": 9,
+   "version": 10,
    "headline": "በንብ 'QR' ያገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-pharmacy.html",
    "image": "posts/nibtera-qr-pharmacy.png",
@@ -802,15 +802,16 @@
     "v6 (Bamlak Dec 21): ይገበያዩ changed to ያገበያዩ; customer is an Ethiopian man scanning the QR with his phone; download line and store badges added",
     "v7 (Bamlak Dec 21): QR code restored from the stand artwork on stand and phone; note: that artwork code does not decode in a scanner test",
     "v8 (Bamlak Dec 21): space between 'QR' and ያገበያዩ; download line in brand yellow with brown outline",
-    "v9 (Bamlak Dec 21): never outline the text beside the download badges"
+    "v9 (Bamlak Dec 21): never outline the text beside the download badges",
+    "v10 (Bamlak Dec 21): line not visible enough, brown pill behind it (yellow text, no outline)"
    ],
    "canva_page": {
     "page_id": "PBLj80jLr4Qf9ztT",
     "page_number": 81,
     "size": "1654x1654 units"
    },
-   "telegram_message_id": 251,
-   "canva_file_size": 2281606,
+   "telegram_message_id": 252,
+   "canva_file_size": 2253996,
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nibtera-qr-book": {
