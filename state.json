@@ -791,7 +791,7 @@
   },
   "nibtera-qr-pharmacy": {
    "status": "awaiting_review",
-   "version": 7,
+   "version": 8,
    "headline": "በንብ 'QR' ያገበያዩ፣ የ5% ጉርሻ ያግኙ!",
    "source": "source/nibtera-qr-pharmacy.html",
    "image": "posts/nibtera-qr-pharmacy.png",
@@ -800,15 +800,16 @@
     "v1 sent to CD on Telegram (msg 232) as Canva export link; shell could not download export host",
     "v5 (Bamlak Dec 21): woman behind the pharmacy counter with pen and paper talking to a customer, QR stand on counter, greener less-blurred background; bank logo on stand replaced with official",
     "v6 (Bamlak Dec 21): ይገበያዩ changed to ያገበያዩ; customer is an Ethiopian man scanning the QR with his phone; download line and store badges added",
-    "v7 (Bamlak Dec 21): QR code restored from the stand artwork on stand and phone; note: that artwork code does not decode in a scanner test"
+    "v7 (Bamlak Dec 21): QR code restored from the stand artwork on stand and phone; note: that artwork code does not decode in a scanner test",
+    "v8 (Bamlak Dec 21): space between 'QR' and ያገበያዩ; download line in brand yellow with brown outline"
    ],
    "canva_page": {
     "page_id": "PBLj80jLr4Qf9ztT",
     "page_number": 81,
     "size": "1654x1654 units"
    },
-   "telegram_message_id": 249,
-   "canva_file_size": 2282062,
+   "telegram_message_id": 250,
+   "canva_file_size": 2277962,
    "note": "Canva export sent by URL; posts/ holds the 1654 render"
   },
   "nibtera-qr-book": {
