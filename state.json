@@ -935,6 +935,22 @@
     "v1: Female Model Top 2 as merchant in a handicraft shop, low-angle crouch holding the real EthQR stand (inspo: Pinterest pin 1069464242785540639). Canva export sent to CD on Telegram (msg 257) by URL; download to repo blocked.",
     "v2 (Bamlak): pose changed to seated on a stool (same shop, ChatGPT edit); same Canva page 91; export sent to CD as reply (msg 258)."
    ]
+  },
+  "nib-elite-lounge": {
+   "status": "in_progress",
+   "version": 1,
+   "headline": "ንብ ወርልድ ኢሊት ዴቢት ካርድ",
+   "ribbon": "የጉዞዎ ሁነኛ አጋር!",
+   "source": "source/nib-elite-lounge.html",
+   "image": "source/renders/nib-elite-lounge.png",
+   "size": 1654,
+   "model": "NIB Male Model 3",
+   "service_source": "Bamlak (Dec 22): Elite card, NIB Male Model 3, travelling with the card showing",
+   "inspo": "https://www.pinterest.com/pin/1108730002050514018/",
+   "rejected_inspo": "https://www.pinterest.com/pin/453878468721580910/ (man walking with card as shoulder bag; Bamlak: already used)",
+   "feedback_log": [
+    "v1: ChatGPT honey studio airport gate (seats, suitcase, plane windows, embossed honeycomb), exact World Elite art placed over the giant card at true 1.586 ratio (work/elite/comp_lounge.py)"
+   ]
   }
  },
  "standing_rules": [
@@ -1384,6 +1400,14 @@
    "bg": "full ChatGPT shop photo, cream wall",
    "footer": "floating yellow pill, no outline",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nib-elite-lounge": {
+   "headline": "right column 3 lines right-aligned, brown + white, brown pill under",
+   "subject": "giant World Elite card left, man seated on airport gate seats right-centre with suitcase",
+   "support": "none",
+   "bg": "honey yellow studio with embossed honeycomb and two plane windows",
+   "footer": "full-width cream band, brown pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [

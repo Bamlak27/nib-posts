@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#fdb913}
+.bg{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(90,52,24,.25);display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(90,52,24,.25);display:flex;align-items:center}.pill img{height:64px;display:block}
+h1{position:absolute;right:62px;top:134px;text-align:right;font-family:NokiaB;font-weight:400;font-size:100px;line-height:1.0;color:#81481d;-webkit-text-stroke:4px #81481d;white-space:nowrap}
+h1 .w{color:#fff;-webkit-text-stroke:4px #fff;text-shadow:3px 4px 0 #81481d}
+.rib{position:absolute;right:62px;top:464px;background:#81481d;color:#fdb913;font-family:NokiaB;font-size:36px;line-height:1;-webkit-text-stroke:1.2px #fdb913;padding:12px 28px 14px;border-radius:999px;white-space:nowrap}
+.ft{position:absolute;left:0;right:0;bottom:0;height:112px;background:#fff6ed}.ft>*{position:absolute}
+</style>
+<img class="bg" src="photo_elite_lounge.png">
+<div class="lg"><img src="logo3.png"></div>
+<div class="pill"><img src="nt_online_logo.png"></div>
+<h1>ንብ ወርልድ<br>ኢሊት ዴቢት<br><span class="w">ካርድ</span></h1>
+<div class="rib">የጉዞዎ ሁነኛ አጋር!</div>
+<div class="ft" id="ft"></div>
+<script>
+const F=document.getElementById('ft'),W=1254,H=112,M=62;
+const it=[['b_soc',1776/580,68],['b_qr',1972/609,60],['b_hot',1873/503,56],['b_sig',1352/761,150]];
+const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${x}px;height:${i[2]}px;width:${ws[k]}px;top:${k==3?H-i[2]-15:(H-i[2])/2}px`;F.appendChild(e);x+=ws[k]+gap});
+</script>
