@@ -959,6 +959,19 @@
    "canva_file": "0092-574735008809098002.png",
    "canva_file_size": 2572417,
    "note": "Canva pro export sent by URL (download host blocked here); source/renders holds the 1654 render"
+  },
+  "nibtera-phone-sofa": {
+   "status": "ready_not_sent",
+   "version": 1,
+   "service": "NIB By Phone Number",
+   "headline": "በስልክ ቁጥርዎ ብቻ ይላኩ፣ ይቀበሉ!",
+   "source": "source/nibtera-phone-sofa.html",
+   "file": "source/renders/nibtera-phone-sofa.png",
+   "canva_page": {
+    "page_id": "PBqSsyTdVjzq6Gnt",
+    "page_number": 93,
+    "size": "1654x1654 units"
+   }
   }
  },
  "standing_rules": [
@@ -1416,6 +1429,14 @@
    "bg": "honey yellow studio with embossed honeycomb and two plane windows",
    "footer": "full-width cream band, brown pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-phone-sofa": {
+   "headline": "top-right 3 lines right-aligned, brown + honey",
+   "subject": "woman on beanbag centre-left in front of giant gold phone (image supplied by Bamlak), real app screen overlaid",
+   "support": "yellow download line + badges centred low",
+   "bg": "cream honeycomb",
+   "footer": "full-width brown band",
+   "logos": "NIB pill left, NIBtera Online pill right"
   }
  },
  "feedback_log": [
