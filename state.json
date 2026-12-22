@@ -962,7 +962,7 @@
   },
   "nibtera-phone-sofa": {
    "status": "ready_not_sent",
-   "version": 1,
+   "version": 2,
    "service": "NIB By Phone Number",
    "headline": "በስልክ ቁጥርዎ ብቻ ይላኩ፣ ይቀበሉ!",
    "source": "source/nibtera-phone-sofa.html",
@@ -1435,7 +1435,7 @@
    "subject": "woman on beanbag centre-left in front of giant gold phone (image supplied by Bamlak), real app screen overlaid",
    "support": "yellow download line + badges centred low",
    "bg": "cream honeycomb",
-   "footer": "full-width brown band",
+   "footer": "floating yellow pill, brown pieces, brown bee arc",
    "logos": "NIB pill left, NIBtera Online pill right"
   }
  },
