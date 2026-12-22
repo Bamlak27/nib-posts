@@ -922,9 +922,9 @@
   },
   "nibtera-qr-merchant": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
-   "source": "source/nibtera-qr-merchant.html",
+   "source": "source/nibtera-qr-merchant2.html",
    "image": "source/renders/nibtera-qr-merchant.png",
    "canva_page": {
     "page_id": "PBhTj6P9lqCNqNss",
@@ -932,7 +932,8 @@
     "size": "1654x1654 units"
    },
    "feedback_log": [
-    "v1: Female Model Top 2 as merchant in a handicraft shop, low-angle crouch holding the real EthQR stand (inspo: Pinterest pin 1069464242785540639). Canva export sent to CD on Telegram (msg 257) by URL; download to repo blocked."
+    "v1: Female Model Top 2 as merchant in a handicraft shop, low-angle crouch holding the real EthQR stand (inspo: Pinterest pin 1069464242785540639). Canva export sent to CD on Telegram (msg 257) by URL; download to repo blocked.",
+    "v2 (Bamlak): pose changed to seated on a stool (same shop, ChatGPT edit); same Canva page 91; export sent to CD as reply (msg 258)."
    ]
   }
  },
@@ -1378,7 +1379,7 @@
   },
   "nibtera-qr-merchant": {
    "headline": "top-left stacked brown + honey QR, brown 5% pill",
-   "subject": "low-angle crouching merchant right-centre holding stand to camera, handicraft shop",
+   "subject": "seated on stool right-centre holding stand beside her, handicraft shop",
    "support": "download line + badges in brown pill bottom-left",
    "bg": "full ChatGPT shop photo, cream wall",
    "footer": "floating yellow pill, no outline",
