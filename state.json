@@ -891,6 +891,22 @@
    "canva_file": "0085-2520289953793945086.png",
    "canva_file_size": 2527376,
    "note": "Canva export sent by URL (shell cannot reach export host); render in source/renders/"
+  },
+  "nibtera-online-box": {
+   "status": "awaiting_review",
+   "version": 1,
+   "headline": "ሙሉ ባንክ፣ በኪስዎ!",
+   "source": "source/nibtera-online-box.html",
+   "image": "posts/nibtera-online-box.png",
+   "inspo": "https://www.pinterest.com/pin/657595983068325313/",
+   "canva_page": {
+    "page_id": "PBx6g4pP4R08T7R1",
+    "page_number": 89,
+    "size": "1654x1654 units"
+   },
+   "telegram_message_id": 254,
+   "canva_file_size": 1426729,
+   "note": "Canva pro export sent by URL (download host blocked); posts/ holds the 1654 render"
   }
  },
  "standing_rules": [
@@ -1316,6 +1332,14 @@
    "bg": "full ChatGPT Dubai photo (Burj Khalifa, lake) with light cream wash top-left",
    "footer": "floating brown rounded pill",
    "logos": "Mastercard+NIB white pill top-left, brown Spend Worldwide pill top-right"
+  },
+  "nibtera-online-box": {
+   "headline": "top-centre 2 lines brown + honey",
+   "subject": "no people: gold phone opened like a box with a mini NIB branch inside, lid shows NIBtera Online logo",
+   "support": "download line + badges centred low",
+   "bg": "cream honeycomb",
+   "footer": "full-width brown band, honey rule, brown bee arc",
+   "logos": "NIB pill left, NIBtera Online pill right"
   }
  },
  "feedback_log": [
