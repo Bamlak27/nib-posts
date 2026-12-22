@@ -937,7 +937,7 @@
    ]
   },
   "nib-elite-lounge": {
-   "status": "in_progress",
+   "status": "awaiting_review",
    "version": 1,
    "headline": "ንብ ወርልድ ኢሊት ዴቢት ካርድ",
    "ribbon": "የጉዞዎ ሁነኛ አጋር!",
@@ -950,7 +950,15 @@
    "rejected_inspo": "https://www.pinterest.com/pin/453878468721580910/ (man walking with card as shoulder bag; Bamlak: already used)",
    "feedback_log": [
     "v1: ChatGPT honey studio airport gate (seats, suitcase, plane windows, embossed honeycomb), exact World Elite art placed over the giant card at true 1.586 ratio (work/elite/comp_lounge.py)"
-   ]
+   ],
+   "canva_page": {
+    "page_id": "PBZQzB1bjykJCjPy",
+    "page_number": 92
+   },
+   "telegram_message_id": 259,
+   "canva_file": "0092-574735008809098002.png",
+   "canva_file_size": 2572417,
+   "note": "Canva pro export sent by URL (download host blocked here); source/renders holds the 1654 render"
   }
  },
  "standing_rules": [
