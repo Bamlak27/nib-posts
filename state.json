@@ -910,14 +910,14 @@
   },
   "nibtera-online-shelf": {
    "status": "awaiting_review",
-   "version": 1,
-   "file": "posts/nibtera-online-shelf.png",
+   "version": 2,
+   "file": "posts/nibtera-online-shelf2.png",
    "canva_page": {
     "page_id": "PBxdqwSyKnxl04mR",
     "page_number": 90
    },
-   "telegram_message_id": 255,
-   "canva_file_size": 1482927,
+   "telegram_message_id": 256,
+   "canva_file_size": 948257,
    "inspo": "vending-machine phone concept, Pinterest pin 826058756692994558"
   }
  },
@@ -1355,9 +1355,9 @@
   },
   "nibtera-online-shelf": {
    "headline": "top-centre single line brown+honey, brown pill under",
-   "subject": "no people: front-facing phone with real home screen on honey plinth, 8 service objects on small shelves",
-   "support": "store badges under plinth",
-   "bg": "flat cream, faint honeycomb on side edges",
+   "subject": "no people: large front-facing phone with real home screen on honey plinth, no service objects",
+   "support": "App Store and Google Play badges flanking the phone",
+   "bg": "flat cream, honeycomb on both sides",
    "footer": "cream card with brown border, brown pieces",
    "logos": "NIB pill left, NIBtera Online pill right"
   }
