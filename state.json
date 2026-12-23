@@ -992,7 +992,7 @@
   },
   "nibtera-fayda-lucy": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Saving (Fayda ID)",
    "headline": "አንድ አፍታ!",
    "source": "source/nibtera-fayda-lucy.html",
@@ -1488,7 +1488,7 @@
    "headline": "top-left single line brown + honey, 2-line brown support under",
    "subject": "Lucy woman cut-out centre-right, phone big foreground left, Fayda ID in right hand",
    "support": "yellow download line + badges on her blouse, low centre",
-   "bg": "honey frame with cream honeycomb cut-out window, notched corners",
+   "bg": "full-bleed cream honeycomb (frame removed on feedback)",
    "footer": "full-width honey band merged with the frame, raised tab for the bee arc, brown pieces",
    "logos": "NIB plain left, NIBtera Saving white pill right"
   }
