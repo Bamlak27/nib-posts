@@ -1038,6 +1038,25 @@
    "telegram_message_id": 264,
    "telegram_file_size": 1229672,
    "file_note": "posts/ file is the local render; Telegram got the Canva export (download host blocked here)"
+  },
+  "nibtera-phone-women": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIB By Phone Number",
+   "headline": "ስልክ ቁጥርዎን",
+   "source": "source/nibtera-phone-women.html",
+   "file": "posts/nibtera-phone-women.png",
+   "size": 1654,
+   "inspo": "supplied by Bamlak: approved phone-number post (two hands, birr notes); same tagline",
+   "image_tool": "ChatGPT (NIB Visuals)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2bbad5-f910-83ea-8427-b6a117225a07",
+   "canva_page": {
+    "page_id": "PBxh2FS781VG8y28",
+    "page_number": 98
+   },
+   "telegram_message_id": 266,
+   "telegram_file_size": 2606221,
+   "file_note": "posts/ file is the local render; Telegram got the Canva pro export by URL"
   }
  },
  "standing_rules": [
@@ -1534,6 +1553,14 @@
    "support": "download line + badges in one row under headline",
    "bg": "honey studio with cream starburst",
    "footer": "floating cream pill, brown pieces",
+   "logos": "NIB pill left, NIBtera Online pill right"
+  },
+  "nibtera-phone-women": {
+   "headline": "top-left single wide line white + honey, 2-line white support",
+   "subject": "two women seated on park bench sharing a phone (photo supplied by Bamlak, attire recoloured)",
+   "support": "yellow download line + badges in one row bottom-left",
+   "bg": "full-bleed dark green trees photo",
+   "footer": "full-width honey band, brown pieces, honey bee arc above",
    "logos": "NIB pill left, NIBtera Online pill right"
   }
  },
