@@ -1,0 +1,33 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#2d1606}
+.scene{position:absolute;left:0;top:-90px;width:1254px;height:1254px}
+.top{position:absolute;left:0;top:0;width:1254px;height:440px;background:linear-gradient(rgba(24,14,5,.62),rgba(24,14,5,.44) 62%,rgba(24,14,5,0))}
+.shade{position:absolute;left:0;top:1000px;width:1254px;height:160px;background:linear-gradient(rgba(45,22,6,0),rgba(45,22,6,.86) 62%,rgba(45,22,6,.94))}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;display:flex;align-items:center}.pill img{height:62px;display:block}
+.b{position:relative;width:151px;height:45px;border-radius:8px;background:#000;border:1.3px solid #8f8f8f;color:#fff;text-align:left}.b svg{position:absolute}.b .t1{white-space:nowrap;position:absolute;font-size:8.4px;letter-spacing:.02em;line-height:1}.b .t2{white-space:nowrap;position:absolute;font-size:18.5px;font-weight:600;letter-spacing:-.02em;line-height:1}
+.h{position:absolute;left:58px;top:124px;font-family:NokiaB;font-size:182px;line-height:1.1;color:#fff;-webkit-text-stroke:6px #fff;white-space:nowrap}
+.h i{font-style:normal;color:#fdb913;-webkit-text-stroke:6px #fdb913}
+.sp{position:absolute;left:62px;top:317px;font-family:NokiaB;font-size:41px;line-height:1.28;color:#fff;-webkit-text-stroke:.8px #fff;white-space:nowrap}
+.sp i{font-style:normal;color:#fdb913;-webkit-text-stroke:.8px #fdb913}
+.cta{position:absolute;left:62px;top:1090px;display:flex;align-items:center;gap:26px}
+.cta p{font-family:NokiaB;font-size:33px;line-height:1;color:#fdb913;-webkit-text-stroke:.9px #fdb913;white-space:nowrap}
+.bd{display:flex;gap:10px}
+.foot{position:absolute;left:0;right:0;bottom:0;height:104px;background:#fdb913}.foot img{position:absolute;display:block}
+</style>
+<img class="scene" src="photo_phone_women.png"><div class="top"></div><div class="shade"></div>
+<div class="lg"><img src="logo3.png"></div><div class="pill"><img src="nt_online_logo.png"></div>
+<div class="h">ስልክ <i>ቁጥርዎን</i></div>
+<div class="sp">በመጠቀም ብቻ ገንዘብ መላክ እና<br>መቀበል <i>በንብተራ ኦንላይን</i> ይቻላል!</div>
+<div class="cta"><p>ንብተራ ኦንላይንን አሁኑኑ ይጠቀሙ!</p><div class="bd"><div class="b"><svg style="left:10px;top:8px" width="24" height="29" viewBox="0 0 384 512"><path fill="#fff" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="t1" style="left:41px;top:8px">Download on the</span><span class="t2" style="left:40px;top:19px">App Store</span></div>
+<div class="b"><svg style="left:10px;top:8px" width="27" height="29" viewBox="0 0 34 40"><polygon fill="#00c3ff" points="0,0 0,40 21,20"/><polygon fill="#00f076" points="0,0 28.9,17 21,20"/><polygon fill="#ff3a44" points="0,40 28.9,23 21,20"/><polygon fill="#ffd400" points="28.9,17 34,20 28.9,23 21,20"/></svg><span class="t1" style="left:43px;top:8px">GET IT ON</span><span class="t2" style="left:42px;top:21px;font-size:16px">Google Play</span></div></div></div>
+<div class="foot" id="ft"></div>
+<script>const F=document.getElementById('ft'),W=1254,H=104,M=58;
+const it=[['b_soc',1776/580,68],['b_qr',1972/609,60],['b_hot',1873/503,55],['b_sig',1352/761,140]];
+const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
+const add=(n,l,t,w,h,c)=>{const e=new Image();e.src=n+'.png';e.style.cssText=`left:${l}px;height:${h}px;width:${w}px;top:${t}px;${c||''}`;F.appendChild(e)};
+it.forEach((i,k)=>{const t=k==3?-60:(H-i[2])/2;
+ if(k==3){add('b_sig',x,t,ws[k],i[2],`clip-path:inset(${-t}px 0 0 0)`);add('c_sig',x,t,ws[k],i[2],`clip-path:inset(0 0 ${i[2]+t}px 0)`)}
+ else add(i[0],x,t,ws[k],i[2]);x+=ws[k]+gap});</script>
