@@ -1026,7 +1026,7 @@
    "file_note": "posts/ file is the local render; Telegram got the Canva export (download host blocked here)"
   },
   "nibtera-online-top": {
-   "version": 1,
+   "version": 2,
    "file": "posts/nibtera-online-top.png",
    "canva_page": {
     "page_id": "PBHxKQXQ4PgR3KfM",
@@ -1035,8 +1035,8 @@
    "image_chat_url": "https://gemini.google.com/app/b15e4e0fc46887b5",
    "image_tool": "Gemini",
    "inspo": "https://www.pinterest.com/pin/1140607043161968935/",
-   "telegram_message_id": 264,
-   "telegram_file_size": 1229672,
+   "telegram_message_id": 267,
+   "telegram_file_size": 886585,
    "file_note": "posts/ file is the local render; Telegram got the Canva export (download host blocked here)"
   },
   "nibtera-phone-women": {
@@ -1550,9 +1550,9 @@
   "nibtera-online-top": {
    "headline": "bottom-centre single line brown",
    "subject": "woman seen from above, phone to camera with real home screen",
-   "support": "download line + badges in one row under headline",
-   "bg": "honey studio with cream starburst",
-   "footer": "floating cream pill, brown pieces",
+   "support": "small download line + badges tight under a larger headline",
+   "bg": "white/pale-yellow honeycomb, woman cut out",
+   "footer": "floating yellow pill, brown pieces",
    "logos": "NIB pill left, NIBtera Online pill right"
   },
   "nibtera-phone-women": {
