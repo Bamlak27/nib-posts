@@ -32,10 +32,15 @@ html=head(x)+'<img class="scene" src="photo_cardless_man.png"><div class="wash">
 <div class="cta">'''+badges+'</div>\n'+footer('c',104,58,'','-61')
 open('nibtera-cardless-man.html','w').write(html)
 
-# ---- NIBtera Online (top-down) ----
-x='''.foot{position:absolute;left:40px;width:1174px;bottom:22px;height:92px;background:#fff6ed;border-radius:999px;box-shadow:0 10px 26px rgba(80,44,10,.28)}
-.h{position:absolute;left:0;width:1254px;top:874px;text-align:center;font-family:NokiaB;font-size:112px;line-height:1.2;color:#81481d;-webkit-text-stroke:5px #81481d;white-space:nowrap}
-.row{position:absolute;left:0;width:1254px;top:1026px;height:45px;display:flex;justify-content:center;align-items:center;gap:22px}
-.row>span{font-family:NokiaB;font-size:32px;color:#81481d;-webkit-text-stroke:.8px #81481d;white-space:nowrap;margin-right:6px}'''
-html=head(x)+'<img class="scene" src="photo_online_top.png">\n'+logos+'<div class="h">ባንክዎ በእጅዎ ነው!</div>\n<div class="row"><span>ንብተራ ኦንላይንን አውርደው ይጠቀሙ!</span>'+badges+'</div>\n'+footer('b',92,62,'','-60')
+# ---- NIBtera Online (top-down) v2: honeycomb ----
+x='''.foot{position:absolute;left:40px;width:1174px;bottom:22px;height:92px;background:#fdb913;border-radius:999px;box-shadow:0 10px 26px rgba(80,44,10,.20)}
+.sh{position:absolute;left:560px;top:862px;width:220px;height:34px;border-radius:50%;background:radial-gradient(closest-side,rgba(95,55,15,.42),rgba(95,55,15,0))}
+.h{position:absolute;left:0;width:1254px;top:905px;text-align:center;font-family:NokiaB;font-size:142px;line-height:1.15;color:#81481d;-webkit-text-stroke:6px #81481d;white-space:nowrap}
+.row{position:absolute;left:0;width:1254px;top:1083px;height:34px;display:flex;justify-content:center;align-items:center}
+.row>span{font-family:NokiaB;font-size:23px;color:#81481d;-webkit-text-stroke:.5px #81481d;white-space:nowrap}
+.bx{width:114px;height:34px;margin-left:10px}.bx .b{transform:scale(.755);transform-origin:0 0}'''
+import re
+parts=['<div class="b">'+t for t in badges.split('<div class="b">')[1:]]
+bx=''.join('<div class="bx">'+t.strip()+'</div>' for t in parts)
+html=head(x)+'<img class="scene" src="hex_cream_bg.svg"><div class="sh"></div><img class="scene" src="online_woman_cut.png">\n'+logos+'<div class="h">ባንክዎ በእጅዎ ነው!</div>\n<div class="row"><span>ንብተራ ኦንላይንን አውርደው ይጠቀሙ!</span>'+bx+'</div>\n'+footer('b',92,62,'','-60')
 open('nibtera-online-top.html','w').write(html)
