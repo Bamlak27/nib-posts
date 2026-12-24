@@ -1231,6 +1231,30 @@
    ],
    "telegram_message_id": 293,
    "note": "v6: second tagline ከተፍ እያልን ነው! (brown pill under headline)"
+  },
+  "nibtera-remit-1day-rope": {
+   "status": "awaiting_review",
+   "version": 2,
+   "service": "NIBtera Remit",
+   "headline": "ከተፍ እያልን ነው! / 1 ቀን ቀረው!",
+   "source": "source/gen_remit_1day_rope.py",
+   "file": "source/renders/nibtera-remit-1day-rope.png",
+   "base": "Bamlak-supplied approved rope design (እየመጣ ነው!) + base photo, attached in chat Dec 24",
+   "image_tool": "none (text replaced in code on the approved design)",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PBTXmVMPCN6v9vSc",
+    "page_number": 7
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 294,
+    "sent": "Canva export v2, 2.59 MB"
+   },
+   "feedback_log": [
+    "Dec 24 v1: taglines swapped to ከተፍ እያልን ነው! (yellow) and 1 ቀን ቀረው! (brown), AZ Alkmar like the original.",
+    "Dec 24 v2 (Bamlak): top tagline bigger; 1 ቀን ቀረው! in Nokia on one line in a pill (brown pill, white text)."
+   ]
   }
  },
  "standing_rules": [
@@ -1781,6 +1805,13 @@
    "support": "badges bottom-left; rays and confetti",
    "bg": "Dubai golden hour",
    "footer": "cream card with brown border, brown pieces"
+  },
+  "nibtera-remit-1day-rope": {
+   "headline": "top-left, 3 stacked yellow AZ Alkmar lines",
+   "subject": "man pulling giant gold phone with rope (approved design)",
+   "support": "Nokia brown pill under headline; badges on yellow wave",
+   "bg": "pale world map",
+   "footer": "open footer on yellow wave (approved design)"
   }
  },
  "feedback_log": [
