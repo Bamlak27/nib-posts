@@ -1164,7 +1164,7 @@
   },
   "nibtera-vcard-window": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIB Virtual Card",
    "headline": "ካርድዎ በእጅዎ! / ዓለም አቀፍ ግብይት በቀላሉ!",
    "source": "source/nibtera-vcard-window.html",
@@ -1180,7 +1180,7 @@
     "page_id": "PB6BPM6N4PKhyh1T",
     "page_number": 4
    },
-   "telegram_message_id": 285,
+   "telegram_message_id": 287,
    "telegram_file_size": 1940018
   }
  },
