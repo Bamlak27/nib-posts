@@ -35,7 +35,7 @@ def piece(cx,cy,w,h):
     sc=prem[b0-y0:b1-y0,a0-x0:a1-x0]; sa=al[b0-y0:b1-y0,a0-x0:a1-x0]
     d=L[b0:b1,a0:a1]; d[...,:3]=sc+d[...,:3]*(1-sa); d[...,3:]=sa+d[...,3:]*(1-sa)
 # logos, headline and phone stay clear (1254 grid)
-keep=[(40,25,345,120),(950,25,1215,125),(50,190,330,640),(320,280,715,610),(725,200,1050,1000)]
+keep=[(50,190,330,640),(320,280,715,610),(725,200,1050,1000)]
 def free(x,y,m): return not any(a-m<x<c+m and b-m<y<d+m for a,b,c,d in keep)
 def scatter(n,pos,smin,smax):
     k=0
@@ -44,10 +44,9 @@ def scatter(n,pos,smin,smax):
         if not(-10<x<1264 and -10<y<930) or not free(x,y,12): continue
         k+=1; w=random.uniform(smin,smax)
         piece(x,y,w,w*random.uniform(.42,.68))
-# dense mass in the top-right corner, thinning down and left
-scatter(520,lambda:(1254-abs(random.gauss(0,210)),abs(random.gauss(0,150))),9,23)
-scatter(260,lambda:(1254-random.expovariate(1/330),random.expovariate(1/240)),8,21)
-scatter(120,lambda:(random.uniform(330,1254),random.uniform(0,760)),7,17)
-scatter(22,lambda:(random.uniform(30,720),random.uniform(0,230)),7,13)
+# light scatter; runs freely behind the logo pills
+scatter(95,lambda:(1254-abs(random.gauss(0,230)),abs(random.gauss(0,170))),11,23)
+scatter(45,lambda:(1254-random.expovariate(1/350),random.expovariate(1/260)),9,20)
+scatter(30,lambda:(random.uniform(20,1254),random.uniform(0,620)),9,17)
 rgb=L[...,:3]/np.maximum(L[...,3:],1e-3)
 cv2.imwrite('confetti_layer.png',np.round(np.dstack([np.clip(rgb,0,1),L[...,3]])*255).astype(np.uint8))
