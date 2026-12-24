@@ -1087,7 +1087,7 @@
   },
   "nibtera-remit-launch": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Remit",
    "headline": "NIBtera Remit መጥቷል!",
    "source": "source/nibtera-remit-launch.html",
@@ -1110,8 +1110,10 @@
      "date": "2026-12-24",
      "from": "Bamlak",
      "note": "casual attire, leaning and using phone, tourist place clearly outside Addis, app name on off-white screen, download text with badges, one-colour bee line, footer fix"
-    }
-   ]
+    },
+    "Dec 24 v3: no France backgrounds ever; confetti in the air only; መጥቷል! in the design, not on the phone; lighter different font for app name; rounded footer, not a boxy band. Done: London Tower Bridge, Poppins Light, yellow pill footer."
+   ],
+   "telegram_message_id": null
   }
  },
  "standing_rules": [
@@ -1627,12 +1629,11 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nibtera-remit-launch": {
-   "headline": "on the giant phone screen with app icon",
-   "subject": "man centre leaning on phone right, using his phone",
-   "support": "download line + stacked badges bottom-left",
-   "bg": "Paris, Eiffel Tower",
-   "footer": "full-width brown band, all-yellow sign-off",
-   "logos": "NIB pill top-left, Remit pill top-right"
+   "headline": "large brown, top-left sky",
+   "subject": "man right-of-centre leaning on giant phone",
+   "support": "app icon, loading line and name on phone; download line + badges bottom-left",
+   "bg": "London Tower Bridge photo, confetti in air",
+   "footer": "yellow rounded pill, brown pieces, brown bee arc"
   }
  },
  "feedback_log": [
