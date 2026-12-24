@@ -1060,13 +1060,13 @@
   },
   "nibtera-qr-juice": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera QR",
    "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
-   "source": "source/nibtera-qr-juice2.html",
-   "file": "posts/nibtera-qr-juice2.png",
+   "source": "source/nibtera-qr-juice3.html",
+   "file": "posts/nibtera-qr-juice3.png",
    "size": 1654,
-   "model": "NIB Female Model 7",
+   "model": "NIB Female Model 8",
    "inspo": "https://www.pinterest.com/pin/4606197377224128128/",
    "image_tool": "ChatGPT (NIB Visuals, 6 High)",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2cc55a-4600-83ea-9514-15be234e3dce",
@@ -1075,12 +1075,13 @@
     "page_number": 99,
     "size": "1654x1654 units"
    },
-   "telegram_message_id": 270,
-   "telegram_file_size": 3180037,
+   "telegram_message_id": 271,
+   "telegram_file_size": 3041894,
    "file_note": "posts/ file is the local render; Telegram got the Canva pro export by URL",
    "feedback_log": [
     "v1 (Bamlak): merchant in a juice shop, non-brand attire at his request (royal blue shirt, white apron); stand made smaller in ChatGPT, exact stand art overlaid",
-    "2026-12-24 Bamlak: brand-colour wall and fruit, fix resting hand (in ChatGPT), remove download CTA (QR default from now), yellow footer. v2 done; jewellery restored in a second pass."
+    "2026-12-24 Bamlak: brand-colour wall and fruit, fix resting hand (in ChatGPT), remove download CTA (QR default from now), yellow footer. v2 done; jewellery restored in a second pass.",
+    "2026-12-24 requester: redo with Female Model 8 -> v3 sent (msg 271)"
    ]
   }
  },
