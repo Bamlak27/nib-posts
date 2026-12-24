@@ -1209,7 +1209,7 @@
   },
   "nibtera-remit-1day-dubai": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Remit",
    "headline": "1 ቀን ቀረው!",
    "source": "source/gen_remit_1day_dubai.py",
@@ -1228,7 +1228,9 @@
    },
    "feedback_log": [
     "Dec 24: new exciting version with new image, fonts and placement."
-   ]
+   ],
+   "telegram_message_id": 290,
+   "note": "v2: photographic foil confetti (source/confetti_layer.py)"
   }
  },
  "standing_rules": [
