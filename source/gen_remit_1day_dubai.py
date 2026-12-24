@@ -54,7 +54,7 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
 <img class="full" src="photo_remit_1day_dubai.png" style="filter:blur(2.6px) brightness(1.05) saturate(.85);-webkit-mask-image:linear-gradient(#000 76%,transparent 88%)">
 <div class="full" style="background:linear-gradient(rgba(255,238,212,.14),rgba(255,238,212,.14) 70%,transparent 86%)"></div>
 <svg class="full" viewBox="0 0 1254 1254" style="-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)"><defs><radialGradient id="rg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="780"><stop offset="0" stop-color="#ffd45a" stop-opacity=".95"/><stop offset=".45" stop-color="#fdb913" stop-opacity=".5"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs><g transform="translate(890 500)" fill="url(#rg)">{rays}</g></svg>
-<div class="full" style="background:radial-gradient(ellipse 470px 360px at 355px 455px,rgba(255,246,228,.82),rgba(255,246,228,.5) 45%,rgba(255,246,228,0) 100%)"></div>
+<div class="full" style="background:radial-gradient(ellipse 480px 450px at 355px 510px,rgba(255,246,228,.82),rgba(255,246,228,.5) 45%,rgba(255,246,228,0) 100%)"></div>
 <svg class="full" viewBox="0 0 1254 1254" style="filter:drop-shadow(0 0 26px rgba(255,196,50,.95))"><defs><clipPath id="ph"><path d="{phone}"/></clipPath></defs><image href="photo_remit_1day_dubai.png" width="1254" height="1254" clip-path="url(#ph)"/></svg>
 <div class="scr">
  <svg width="500" height="1150" viewBox="0 0 500 1150"><g transform="translate(250 450)" fill="#ffe29a">{''.join(f'<polygon points="0,0 800,-48 800,48" transform="rotate({a})"/>' for a in range(0,360,24))}</g><circle cx="250" cy="450" r="215" fill="#fff" opacity=".75"/></svg>
@@ -73,12 +73,13 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
   <text x="196" y="610" fill="url(#hg)" stroke="url(#hg)" stroke-width="12" stroke-linejoin="round">1</text>
  </g>
  <g transform="rotate(-6 555 450)" font-family="Alk" font-weight="700" text-anchor="middle" fill="#81481d" stroke="#81481d" stroke-linejoin="round">
-  <text x="517" y="428" font-size="112" stroke-width="3" id="w1">ቀን ብቻ</text>
-  <text x="485" y="568" font-size="112" stroke-width="3" id="w2">ቀረው!</text>
+  <text x="528" y="410" font-size="148" stroke-width="3" id="w1">ቀን</text>
+  <text x="506" y="562" font-size="148" stroke-width="3" id="w2">ብቻ!</text>
   
  </g>
 </svg>
-<div id="t2" style="position:absolute;left:355px;top:712px;transform:translate(-50%,-50%) rotate(-6deg);white-space:nowrap;font-family:Alk;font-weight:700;font-size:62px;line-height:1;color:#fff6ed;background:#81481d;border-radius:999px;padding:16px 40px 20px;box-shadow:0 14px 26px rgba(70,35,10,.38)">ከተፍ እያልን ነው!</div>
+<div id="t3" style="position:absolute;left:350px;top:694px;transform:translate(-50%,-50%) rotate(-6deg);white-space:nowrap;font-family:NokiaB;font-size:80px;line-height:1;color:#81481d;-webkit-text-stroke:1.5px #81481d;filter:drop-shadow(0 0 14px rgba(255,248,232,.95)) drop-shadow(0 8px 10px rgba(70,35,10,.28))">NIBtera Remit</div>
+<div id="t2" style="position:absolute;left:358px;top:800px;transform:translate(-50%,-50%) rotate(-6deg);white-space:nowrap;font-family:Alk;font-weight:700;font-size:62px;line-height:1;color:#fff6ed;background:#81481d;border-radius:999px;padding:16px 40px 20px;box-shadow:0 14px 26px rgba(70,35,10,.38)">ከተፍ እያልን ነው!</div>
 <div class="cta">{badge('a')}{badge('g')}</div>
 <div class="foot" id="ft"></div>
 <script>const F=document.getElementById('ft'),W=1180,H=98,m=34;
