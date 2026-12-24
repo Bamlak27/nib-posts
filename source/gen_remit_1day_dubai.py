@@ -78,6 +78,7 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
   
  </g>
 </svg>
+<div id="t2" style="position:absolute;left:355px;top:712px;transform:translate(-50%,-50%) rotate(-6deg);white-space:nowrap;font-family:Alk;font-weight:700;font-size:62px;line-height:1;color:#fff6ed;background:#81481d;border-radius:999px;padding:16px 40px 20px;box-shadow:0 14px 26px rgba(70,35,10,.38)">ከተፍ እያልን ነው!</div>
 <div class="cta">{badge('a')}{badge('g')}</div>
 <div class="foot" id="ft"></div>
 <script>const F=document.getElementById('ft'),W=1180,H=98,m=34;
