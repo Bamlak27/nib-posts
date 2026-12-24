@@ -1182,6 +1182,30 @@
    },
    "telegram_message_id": 287,
    "telegram_file_size": 1918114
+  },
+  "nibtera-remit-1day": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit",
+   "headline": "NIBtera Remit / 1 ቀን ቀረው!",
+   "source": "source/nibtera-remit-1day.html",
+   "file": "source/renders/nibtera-remit-1day.png",
+   "base": "NIB Past Approved posts/23.jpg75.jpg (approved coming-soon post, በጣም በቅርቡ!)",
+   "image_tool": "none (edited the approved post; no new image generation)",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBsVTQ3qyTljcSSQ",
+    "page_number": 5
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 288,
+    "sent": "Canva export v1 (1654px, 2.76 MB, pro/lossless); download host blocked so not committed"
+   },
+   "feedback_log": [
+    "Dec 24 v1 (Bamlak): countdown version of the approved coming-soon post; pill text በጣም በቅርቡ! -> 1 ቀን ቀረው!, loading bar nearly full."
+   ]
   }
  },
  "standing_rules": [
@@ -1718,6 +1742,13 @@
    "bg": "blurred brown-shaded Brooklyn Bridge photo, sharp inside the card",
    "footer": "full-width brown band, honey pieces",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-remit-1day": {
+   "headline": "right, white NIBtera Remit + yellow pill (same as approved coming-soon post, campaign consistency)",
+   "subject": "hand holding phone left, loading screen",
+   "support": "badges under pill",
+   "bg": "San Miguel church plaza photo",
+   "footer": "yellow/brown floating pill"
   }
  },
  "feedback_log": [
