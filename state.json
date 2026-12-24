@@ -1209,7 +1209,7 @@
   },
   "nibtera-remit-1day-dubai": {
    "status": "awaiting_review",
-   "version": 7,
+   "version": 8,
    "service": "NIBtera Remit",
    "headline": "1 ቀን ቀረው!",
    "source": "source/gen_remit_1day_dubai.py",
@@ -1229,8 +1229,8 @@
    "feedback_log": [
     "Dec 24: new exciting version with new image, fonts and placement."
    ],
-   "telegram_message_id": 295,
-   "note": "v7: headline 1 ቀን ብቻ ቀረው!"
+   "telegram_message_id": 298,
+   "note": "v8: headline 1 ቀን ብቻ! (ቀረው removed); NIBtera Remit tagline above ከተፍ እያልን ነው! pill"
   },
   "nibtera-remit-1day-rope": {
    "status": "awaiting_review",
