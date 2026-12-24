@@ -1084,6 +1084,28 @@
     "2026-12-24 requester: redo with Female Model 8 -> v3 sent (msg 271)",
     "2026-12-24 requester: match real skin tone, more depth, mixed-colour fruit, three-section footer (no scan QR) -> v4 sent (msg 272)"
    ]
+  },
+  "nibtera-remit-launch": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit",
+   "headline": "NIBtera Remit መጥቷል!",
+   "source": "source/nibtera-remit-launch.html",
+   "file": "source/renders/nibtera-remit-launch.png",
+   "model": "NIB Male Model 1",
+   "inspo": "https://www.pinterest.com/pin/1105633777352851218/",
+   "image_tool": "Gemini (Deeper analysis)",
+   "image_chat_url": "https://gemini.google.com/app/e428f0349648ea56",
+   "canva_page": {
+    "page_id": "PBSJVlS2rlcf7YMC",
+    "page_number": 100
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 273,
+    "sent": "Canva export (1654px); not committed to repo, download host blocked"
+   },
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -1597,6 +1619,14 @@
    "bg": "juice shop, cream wall with yellow tile band, yellow/brown fruit",
    "footer": "floating yellow pill, brown pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-remit-launch": {
+   "headline": "top-left stacked (English yellow, Amharic brown)",
+   "subject": "man centre leaning on giant gold phone right, coiled rope",
+   "support": "store badges bottom-left",
+   "bg": "cream honeycomb with honey circle and confetti",
+   "footer": "full-width brown band",
+   "logos": "NIB pill top-left, Remit pill top-right"
   }
  },
  "feedback_log": [
