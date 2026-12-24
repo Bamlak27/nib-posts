@@ -19,7 +19,8 @@ h1 .y{color:#fdb913;-webkit-text-stroke:4px #fdb913;text-shadow:3px 4px 0 #81481
 <div class="foot" id="ft"></div>
 <script>
 const F=document.getElementById('ft'),W=1178,H=106,M=40;
-const it=[['b_soc',1776/580,70],['b_qr',1972/609,62],['b_hot',1873/503,56],['b_sig',1352/761,146]];
-const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
-it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${x}px;height:${i[2]}px;width:${ws[k]}px;top:${k==3?H-i[2]-12:(H-i[2])/2}px`;F.appendChild(e);x+=ws[k]+gap});
+// three sections: hotline dead centre, the other two at equal margins from the ends
+const it=[['b_soc',1776/580,70],['b_hot',1873/503,60],['b_sig',1352/761,146]];
+const ws=it.map(i=>i[1]*i[2]),M2=64,xs=[M2,(W-ws[1])/2,W-M2-ws[2]];
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${xs[k]}px;height:${i[2]}px;width:${ws[k]}px;top:${k==2?H-i[2]-12:(H-i[2])/2}px`;F.appendChild(e)});
 </script>
