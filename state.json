@@ -1102,8 +1102,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 274,
-    "sent": "Canva export v2 (1654px); not committed, download host blocked"
+    "message_id": 275,
+    "sent": "Canva export v3 (1654px); not committed, download host blocked"
    },
    "feedback_log": [
     {
@@ -1112,8 +1112,7 @@
      "note": "casual attire, leaning and using phone, tourist place clearly outside Addis, app name on off-white screen, download text with badges, one-colour bee line, footer fix"
     },
     "Dec 24 v3: no France backgrounds ever; confetti in the air only; መጥቷል! in the design, not on the phone; lighter different font for app name; rounded footer, not a boxy band. Done: London Tower Bridge, Poppins Light, yellow pill footer."
-   ],
-   "telegram_message_id": null
+   ]
   }
  },
  "standing_rules": [
