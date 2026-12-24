@@ -1234,7 +1234,7 @@
   },
   "nibtera-remit-1day-rope": {
    "status": "awaiting_review",
-   "version": 6,
+   "version": 7,
    "service": "NIBtera Remit",
    "headline": "ከተፍ እያልን ነው! / NIBtera Remit / 1 ቀን ብቻ!",
    "source": "source/gen_remit_1day_rope.py (text) + source/comp_remit_rope_ribbon.py (composite)",
@@ -1248,8 +1248,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 300,
-    "sent": "Canva export v6, 2.45 MB"
+    "message_id": 301,
+    "sent": "Canva export v7, 2.44 MB"
    },
    "feedback_log": [
     "Dec 24 v1: taglines swapped to ከተፍ እያልን ነው! (yellow) and 1 ቀን ቀረው! (brown), AZ Alkmar like the original.",
@@ -1257,7 +1257,8 @@
     "Dec 24 v3 (Bamlak): man not struggling (ChatGPT relaxed pose, same face/suit), loose rope end coiled at his side not between legs, rope looped round the phone like the original, pill lowered, text 1 ቀን ብቻ ቀረው! (Nokia 38).",
     "Dec 24 v4 (Bamlak): removed ቀረው (pill 1 ቀን ብቻ!), added NIBtera Remit tagline (Poppins SemiBold, brown) between headline and pill.",
     "Dec 24 v5 (Bamlak): rope changed to ribbon; ChatGPT (same chat) made a brown #81481D satin ribbon on the same path; app badges nudged 22px left to clear the ribbon curl.",
-    "Dec 24 v6 (Bamlak): headline yellow->brown; NIBtera Remit and pill brown->yellow (pill text brown for legibility)."
+    "Dec 24 v6 (Bamlak): headline yellow->brown; NIBtera Remit and pill brown->yellow (pill text brown for legibility).",
+    "Dec 24 v7 (Bamlak): NIBtera Remit tagline brown (headline brown, pill yellow with brown text)."
    ],
    "image_chat_url": "https://chatgpt.com/c/6b2d33f7-96a8-83ea-8d6a-e14f64d17dde",
    "image": "source/photo_remit_ribbon.png"
