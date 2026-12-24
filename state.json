@@ -1087,9 +1087,9 @@
   },
   "nibtera-remit-launch": {
    "status": "awaiting_review",
-   "version": 5,
+   "version": 6,
    "service": "NIBtera Remit",
-   "headline": "NIBtera Remit መጥቷል!",
+   "headline": "(removed)",
    "source": "source/nibtera-remit-launch.html",
    "file": "source/renders/nibtera-remit-launch.png",
    "model": "NIB Male Model 1",
@@ -1097,12 +1097,14 @@
    "image_tool": "Gemini (Deeper analysis)",
    "image_chat_url": "https://gemini.google.com/app/e428f0349648ea56",
    "canva_page": {
-    "page_id": "PBSJVlS2rlcf7YMC",
-    "page_number": 100
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBcnLgmxLDgdyPQd",
+    "page_number": 2
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 277,
+    "message_id": 284,
     "sent": "Canva export v5 (1654px); not committed, download host blocked"
    },
    "feedback_log": [
@@ -1113,8 +1115,13 @@
     },
     "Dec 24 v3: no France backgrounds ever; confetti in the air only; መጥቷል! in the design, not on the phone; lighter different font for app name; rounded footer, not a boxy band. Done: London Tower Bridge, Poppins Light, yellow pill footer.",
     "Dec 24 v4: headline two lines starting with አሁን; rope removed; download badges side by side under one smaller line; single quotes on 'NIBtera Remit'.",
-    "Dec 24 v5: headline too close to the NIB logo; keep clear space under the logo. Lowered and slightly smaller."
-   ]
+    "Dec 24 v5: headline too close to the NIB logo; keep clear space under the logo. Lowered and slightly smaller.",
+    "Dec 24 v6 (Bamlak): remove the top headline."
+   ],
+   "canva_page_v5_old_design": {
+    "page_id": "PBSJVlS2rlcf7YMC",
+    "page_number": 100
+   }
   },
   "nibtera-remit-winter": {
    "status": "awaiting_review",
