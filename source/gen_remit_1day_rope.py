@@ -24,10 +24,10 @@ for t in ['ከተፍ','እያልን','ነው!']:
     w,h=line2(t,HS,X,top,B); top+=h+G
 P='/home/claude/nib-posts/source/Poppins-600.ttf'
 ny=top-G+20
-line2('NIBtera Remit',42,X+1.5,ny+2,(129,72,29,120),font=P,dd=ds)
+line2('NIBtera Remit',42,X+1.5,ny+2,(129,72,29,70),font=P,dd=ds)
 sh=sh.filter(ImageFilter.GaussianBlur(6*SS))
 sh.alpha_composite(lay); lay=sh; d=ImageDraw.Draw(lay)
-w2,h2=line2('NIBtera Remit',42,X,ny,Y,font=P)
+w2,h2=line2('NIBtera Remit',42,X,ny,B,font=P)
 print('nibtera line',X,ny,w2,h2)
 # pill
 f=ImageFont.truetype(N,int(40*S*SS)); bb=f.getbbox('1 ቀን ብቻ!')
