@@ -1087,7 +1087,7 @@
   },
   "nibtera-remit-launch": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Remit",
    "headline": "NIBtera Remit መጥቷል!",
    "source": "source/nibtera-remit-launch.html",
@@ -1102,10 +1102,16 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 273,
-    "sent": "Canva export (1654px); not committed to repo, download host blocked"
+    "message_id": 274,
+    "sent": "Canva export v2 (1654px); not committed, download host blocked"
    },
-   "feedback_log": []
+   "feedback_log": [
+    {
+     "date": "2026-12-24",
+     "from": "Bamlak",
+     "note": "casual attire, leaning and using phone, tourist place clearly outside Addis, app name on off-white screen, download text with badges, one-colour bee line, footer fix"
+    }
+   ]
   }
  },
  "standing_rules": [
@@ -1621,11 +1627,11 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nibtera-remit-launch": {
-   "headline": "top-left stacked (English yellow, Amharic brown)",
-   "subject": "man centre leaning on giant gold phone right, coiled rope",
-   "support": "store badges bottom-left",
-   "bg": "cream honeycomb with honey circle and confetti",
-   "footer": "full-width brown band",
+   "headline": "on the giant phone screen with app icon",
+   "subject": "man centre leaning on phone right, using his phone",
+   "support": "download line + stacked badges bottom-left",
+   "bg": "Paris, Eiffel Tower",
+   "footer": "full-width brown band, all-yellow sign-off",
    "logos": "NIB pill top-left, Remit pill top-right"
   }
  },
