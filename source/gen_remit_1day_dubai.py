@@ -61,7 +61,7 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
  <div style="position:absolute;left:80px;top:945px;width:340px;height:24px;border-radius:99px;background:#e6d3bd"></div>
  <div style="position:absolute;left:80px;top:945px;width:322px;height:24px;border-radius:99px;background:#81481d"></div>
 </div>
-<svg class="full" viewBox="0 0 1254 1254"><defs><filter id="b"><feGaussianBlur stdDeviation="2.4"/></filter></defs>{''.join(conf)}</svg>
+<img class="full" src="confetti_layer.png">
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_remit_logo.png"></div>
 <svg class="full" viewBox="0 0 1254 1254">
  <defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd352"/><stop offset=".55" stop-color="#fdb913"/><stop offset="1" stop-color="#f0a500"/></linearGradient></defs>
@@ -72,7 +72,7 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
  <g transform="rotate(-6 555 450)" font-family="Alk" font-weight="700" text-anchor="middle" fill="#81481d" stroke="#81481d" stroke-linejoin="round">
   <text x="550" y="425" font-size="136" stroke-width="3" id="w1">ቀን</text>
   <text x="518" y="568" font-size="120" stroke-width="3" id="w2">ቀረው!</text>
-  <g transform="translate(8 -36)" stroke="#fdb913" stroke-width="11" stroke-linecap="round" fill="none"><path d="M626 322 l26 -34"/><path d="M652 350 l44 -20"/><path d="M596 302 l6 -38"/></g>
+  
  </g>
 </svg>
 <div class="cta">{badge('a')}{badge('g')}</div>
