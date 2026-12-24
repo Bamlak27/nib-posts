@@ -18,17 +18,22 @@ def line2(t,size,x,top,col,font=F,dd=None,stroke=0):
     f=ImageFont.truetype(font,int(size*S*SS)); bb=f.getbbox(t)
     (dd or d).text((x*S*SS-bb[0],top*S*SS-bb[1]),t,font=f,fill=col,stroke_width=int(stroke*S*SS),stroke_fill=col)
     return (bb[2]-bb[0])/(S*SS),(bb[3]-bb[1])/(S*SS)
-top=186; G=16; HS=160
+top=186; G=14; HS=150
 for t in ['ከተፍ','እያልን','ነው!']:
     line2(t,HS,X+2,top+3,(129,72,29,110),dd=ds)
     w,h=line2(t,HS,X,top,Y); top+=h+G
 sh=sh.filter(ImageFilter.GaussianBlur(6*SS))
 sh.alpha_composite(lay); lay=sh; d=ImageDraw.Draw(lay)
-f=ImageFont.truetype(N,int(38*S*SS)); bb=f.getbbox('1 ቀን ብቻ ቀረው!')
+# NIBtera Remit line
+P='/home/claude/nib-posts/source/Poppins-600.ttf'
+w2,h2=line2('NIBtera Remit',42,X,top-G+20,B,font=P)
+print('nibtera line',X,top-G+20,w2,h2)
+# pill
+f=ImageFont.truetype(N,int(40*S*SS)); bb=f.getbbox('1 ቀን ብቻ!')
 tw=(bb[2]-bb[0])/(S*SS); th=(bb[3]-bb[1])/(S*SS)
-px,py=22,14; pt=top-G+44; ph=th+2*py; pw=tw+2*px
+px,py=24,14; pt=top-G+20+h2+18; ph=th+2*py; pw=tw+2*px
 d.rounded_rectangle([X*S*SS,pt*S*SS,(X+pw)*S*SS,(pt+ph)*S*SS],radius=int(ph/2*S*SS),fill=B)
-d.text(((X+px)*S*SS-bb[0],(pt+py)*S*SS-bb[1]),'1 ቀን ብቻ ቀረው!',font=f,fill=(255,255,255),stroke_width=int(0.6*S*SS),stroke_fill=(255,255,255))
+d.text(((X+px)*S*SS-bb[0],(pt+py)*S*SS-bb[1]),'1 ቀን ብቻ!',font=f,fill=(255,255,255),stroke_width=int(0.6*S*SS),stroke_fill=(255,255,255))
 print('pill',X,pt,pw,ph)
 lay=lay.resize((1654,1654),Image.LANCZOS)
 img=img.convert('RGBA'); img.alpha_composite(lay); img.convert('RGB').save(OUT)
