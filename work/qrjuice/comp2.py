@@ -1,7 +1,7 @@
 import cv2,numpy as np
 S=1654/1254;W=1654;P='/home/claude/nib-posts/'
-sc=cv2.imread(P+'work/qrjuice/scene2.png');ins=cv2.imread(P+'work/qrjuice/insert.png');h,w=ins.shape[:2]
-q=np.float32([[908.4,813.5],[1121,811.3],[1116.6,1097.3],[918.1,1095.2]])
+sc=cv2.imread(P+'work/qrjuice/scene3.png');ins=cv2.imread(P+'work/qrjuice/insert.png');h,w=ins.shape[:2]
+q=np.float32([[912.4000244140625, 819.2000122070312], [1114.9000244140625, 819.2000122070312], [1112.0999755859375, 1100.300048828125], [923.0999755859375, 1098.5999755859375]])
 H=cv2.getPerspectiveTransform(np.float32([[0,0],[w,0],[w,h],[0,h]]),q.astype(np.float32))
 big=cv2.resize(sc,(W,W),interpolation=cv2.INTER_LANCZOS4)
 K=2;M=np.diag([K*S,K*S,1.])@H
