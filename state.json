@@ -1118,7 +1118,7 @@
   },
   "nibtera-remit-winter": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Remit",
    "headline": "ቤተሰብዎን / ከሩቅ ይደግፉ!",
    "source": "source/nibtera-remit-winter.html",
@@ -1128,17 +1128,23 @@
    "image_tool": "Gemini (Auto), ChatGPT out of usage until Dec 27",
    "image_chat_url": "https://gemini.google.com/app/31ff6c2e05982e87",
    "canva_page": {
-    "page_id": "PBH0dp0kFmhmn0wm",
-    "page_number": 101
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBsm9h5TgGRvNfYG",
+    "page_number": 1
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 278,
+    "message_id": 279,
     "sent": "Canva export v1 (1654px, 2.93 MB); not committed, download host blocked"
    },
    "feedback_log": [
     "Dec 24 v1: Bamlak asked for another post of the same service with Female Model 1 inside her house, snow visible through the window, Christmas season mood in the image. Headline reused from nibtera-remit-collage for campaign consistency."
-   ]
+   ],
+   "canva_page_v1_old_design": {
+    "page_id": "PBH0dp0kFmhmn0wm",
+    "page_number": 101
+   }
   }
  },
  "standing_rules": [
@@ -1677,5 +1683,6 @@
   "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
   "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
   "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render"
- ]
+ ],
+ "canva_note": "NIB Graphics (DAHbbv6Wt-E) has 101 pages and Canva refuses edits above 100; new and revised pages go to NIB Graphics 2 (DAHeodMOT5w)."
 }
