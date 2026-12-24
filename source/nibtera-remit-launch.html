@@ -1,39 +1,34 @@
 <!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+@font-face{font-family:PopL;src:url(Poppins-Light.ttf)}
 *{margin:0;box-sizing:border-box}
 body{width:1254px;height:1254px;position:relative;overflow:hidden;background:#fbf2dc;font-family:Helvetica,Arial,sans-serif}
 .scene{position:absolute;left:0;top:0;width:1254px}
 .lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.18);display:flex;align-items:center}.lg img{height:56px;display:block}
 .rl{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.18)}.rl img{display:block;height:68px}
-.t{position:absolute;left:60px;white-space:nowrap;line-height:1;font-family:Montserrat;font-weight:800;color:#fdb913;filter:drop-shadow(0 3px 3px rgba(129,72,29,.35))}
-.h{position:absolute;left:58px;top:402px;font-family:NokiaB;font-size:112px;line-height:1.15;color:#81481d;-webkit-text-stroke:5px #81481d;white-space:nowrap}
-.app{position:absolute;left:839px;top:436px;width:170px}
-.bar{position:absolute;left:829px;top:690px;width:190px;height:14px;border-radius:99px;background:#81481d}
+.h{position:absolute;left:62px;top:158px;font-family:NokiaB;font-size:146px;line-height:1.15;color:#81481d;-webkit-text-stroke:6px #81481d;white-space:nowrap}
+.app{position:absolute;left:821px;top:406px;width:160px}
+.bar{position:absolute;left:811px;top:606px;width:180px;height:12px;border-radius:99px;background:#81481d}
+.name{position:absolute;left:741px;width:320px;text-align:center;font-family:PopL;color:#81481d;line-height:1;white-space:nowrap}
 .b{position:relative;width:151px;height:45px;border-radius:8px;background:#000;border:1.3px solid #8f8f8f;color:#fff;text-align:left}.b svg{position:absolute}.b .t1,.b .t2{white-space:nowrap;position:absolute;line-height:1}.b .t1{font-size:8.4px}.b .t2{font-size:18.5px;font-weight:600}
-.cta{position:absolute;left:58px;top:1036px;display:flex;flex-direction:column;gap:9px}
-.foot{position:absolute;left:0;right:0;bottom:0;height:104px;background:#81481d;border-top:4px solid #fdb913;z-index:4}.scr{position:absolute;left:734px;width:327px;text-align:center}
-.t{left:734px!important}
-.h{left:734px;top:834px;font-size:80px}
-.app{left:824px;top:396px;width:146px}
-.bar{left:807px;top:575px;width:180px}
-.dl{position:absolute;left:40px;top:926px;font-family:NokiaB;font-size:36px;line-height:1.35;color:#fdb913;-webkit-text-stroke:.8px #fdb913;white-space:nowrap;text-shadow:0 2px 8px rgba(40,18,4,.9)}
-.shade{position:absolute;left:0;bottom:104px;width:600px;height:330px;background:radial-gradient(ellipse at 0% 100%,rgba(66,34,10,.82) 0%,rgba(66,34,10,.55) 45%,rgba(66,34,10,0) 72%)}
+.cta{position:absolute;left:58px;top:998px;display:flex;flex-direction:column;gap:9px}
+.dl{position:absolute;left:40px;top:888px;font-family:NokiaB;font-size:36px;line-height:1.35;color:#fdb913;-webkit-text-stroke:.8px #fdb913;white-space:nowrap;text-shadow:0 2px 8px rgba(40,18,4,.9)}
+.shade{position:absolute;left:0;bottom:0;width:640px;height:460px;background:radial-gradient(ellipse at 0% 100%,rgba(66,34,10,.82) 0%,rgba(66,34,10,.55) 45%,rgba(66,34,10,0) 72%)}
+.foot{position:absolute;left:38px;width:1178px;bottom:20px;height:106px;border-radius:999px;background:#fdb913;box-shadow:0 10px 24px rgba(60,32,12,.32);z-index:4}.foot img{position:absolute;display:block}
 </style>
-<img class="scene" src="photo_remit_launch2.png">
+<img class="scene" src="photo_remit_london.png">
 <div class="shade"></div>
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_remit_logo.png"></div>
 <img class="app" src="remit_icon_round.png"><div class="bar"></div>
-<div class="scr t" style="top:620px;font-size:62px">NIBtera</div>
-<div class="scr t" style="top:690px;font-size:94px">Remit</div>
-<div class="scr h">መጥቷል!</div>
+<div class="name" style="top:648px;font-size:56px">NIBtera</div>
+<div class="name" style="top:712px;font-size:80px">Remit</div>
+<div class="h">መጥቷል!</div>
 <div class="dl">NIBtera Remitን<br>አውርደው ይጠቀሙ!</div>
 <div class="cta"><div class="b"><svg style="left:10px;top:8px" width="24" height="29" viewBox="0 0 384 512"><path fill="#fff" d="M318.7 268.7c-.2-36.7 16.4-64.4 50-84.8-18.8-26.9-47.2-41.7-84.7-44.6-35.5-2.8-74.3 20.7-88.5 20.7-15 0-49.4-19.7-76.4-19.7C63.3 141.2 4 184.8 4 273.5q0 39.3 14.4 81.2c12.8 36.7 59 126.7 107.2 125.2 25.2-.6 43-17.9 75.8-17.9 31.8 0 48.3 17.9 76.4 17.9 48.6-.7 90.4-82.5 102.6-119.3-65.2-30.7-61.7-90-61.7-91.9zm-56.6-164.2c27.3-32.4 24.8-61.9 24-72.5-24.1 1.4-52 16.4-67.9 34.9-17.5 19.8-27.8 44.3-25.6 71.9 26.1 2 49.9-11.4 69.5-34.3z"/></svg><span class="t1" style="left:41px;top:8px">Download on the</span><span class="t2" style="left:40px;top:19px">App Store</span></div>
 <div class="b"><svg style="left:10px;top:8px" width="27" height="29" viewBox="0 0 34 40"><polygon fill="#00c3ff" points="0,0 0,40 21,20"/><polygon fill="#00f076" points="0,0 28.9,17 21,20"/><polygon fill="#ff3a44" points="0,40 28.9,23 21,20"/><polygon fill="#ffd400" points="28.9,17 34,20 28.9,23 21,20"/></svg><span class="t1" style="left:43px;top:8px">GET IT ON</span><span class="t2" style="left:42px;top:21px;font-size:16px">Google Play</span></div>
 </div>
 <div class="foot" id="ft"></div>
-<script>const F=document.getElementById('ft'),W=F.clientWidth,H=104,M=58,SW=232,TW=204;
-const it=[['c_soc',1776/580*62,62],['c_qr',1972/609*56,56],['c_hot',1873/503*52,52]];
-const ws=it.map(i=>i[1]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0)-SW)/3;let x=M;
-const add=(n,css)=>{const e=new Image();e.src=n+'.png';e.style.cssText='position:absolute;'+css;F.appendChild(e)};
-it.forEach(i=>{add(i[0],`left:${x}px;top:${(H-i[2])/2}px;width:${i[1]}px;height:${i[2]}px`);x+=i[1]+gap});
-add('c_arc_y',`left:${x+78}px;top:4px;width:112px`);add('c_txt_y',`left:${x+SW-TW}px;bottom:4px;width:${TW}px`);</script>
+<script>const F=document.getElementById('ft'),W=1178,H=106,M=40;
+const it=[['b_soc',1776/580,70],['b_qr',1972/609,62],['b_hot',1873/503,56],['b_sig',1352/761,146]];
+const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${x}px;height:${i[2]}px;width:${ws[k]}px;top:${k==3?H-i[2]-12:(H-i[2])/2}px`;F.appendChild(e);x+=ws[k]+gap});</script>
