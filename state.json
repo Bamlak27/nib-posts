@@ -1118,7 +1118,7 @@
   },
   "nibtera-remit-winter": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Remit",
    "headline": "አሁን / መጥቷል!",
    "source": "source/nibtera-remit-winter.html",
@@ -1135,12 +1135,13 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 279,
-    "sent": "Canva export v2 (1654px, 2.86 MB) from NIB Graphics 2; download host blocked"
+    "message_id": 280,
+    "sent": "Canva export v3 (1654px, 2.92 MB) from NIB Graphics 2; download host blocked"
    },
    "feedback_log": [
     "Dec 24 v1: Bamlak asked for another post of the same service with Female Model 1 inside her house, snow visible through the window, Christmas season mood in the image. Headline reused from nibtera-remit-collage for campaign consistency.",
-    "Dec 24 v2 (Bamlak): she looks at the phone; remove cocoa and photo frame; Christmas patterned trousers and giant socks; headline like the earlier Remit post; yellow bee line."
+    "Dec 24 v2 (Bamlak): she looks at the phone; remove cocoa and photo frame; Christmas patterned trousers and giant socks; headline like the earlier Remit post; yellow bee line.",
+    "Dec 24 v3 (Bamlak): headline placement and colours back to v1 (bottom-left, yellow then white), text stays አሁን መጥቷል!"
    ],
    "canva_page_v1_old_design": {
     "page_id": "PBH0dp0kFmhmn0wm",
