@@ -1060,11 +1060,11 @@
   },
   "nibtera-qr-juice": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera QR",
    "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
-   "source": "source/nibtera-qr-juice.html",
-   "file": "posts/nibtera-qr-juice.png",
+   "source": "source/nibtera-qr-juice2.html",
+   "file": "posts/nibtera-qr-juice2.png",
    "size": 1654,
    "model": "NIB Female Model 7",
    "inspo": "https://www.pinterest.com/pin/4606197377224128128/",
@@ -1075,11 +1075,12 @@
     "page_number": 99,
     "size": "1654x1654 units"
    },
-   "telegram_message_id": 269,
-   "telegram_file_size": 2981332,
+   "telegram_message_id": 270,
+   "telegram_file_size": 3180037,
    "file_note": "posts/ file is the local render; Telegram got the Canva pro export by URL",
    "feedback_log": [
-    "v1 (Bamlak): merchant in a juice shop, non-brand attire at his request (royal blue shirt, white apron); stand made smaller in ChatGPT, exact stand art overlaid"
+    "v1 (Bamlak): merchant in a juice shop, non-brand attire at his request (royal blue shirt, white apron); stand made smaller in ChatGPT, exact stand art overlaid",
+    "2026-12-24 Bamlak: brand-colour wall and fruit, fix resting hand (in ChatGPT), remove download CTA (QR default from now), yellow footer. v2 done; jewellery restored in a second pass."
    ]
   }
  },
@@ -1590,9 +1591,9 @@
   "nibtera-qr-juice": {
    "headline": "top-right 2 lines right-aligned, brown + honey QR, brown 5% pill under",
    "subject": "merchant leaning on marble counter left, open palm to QR stand right",
-   "support": "brown CTA pill with badges, low centre on counter",
-   "bg": "full photo juice shop, mint wall and white tiles",
-   "footer": "floating brown pill, brown bee arc",
+   "support": "no download CTA",
+   "bg": "juice shop, cream wall with yellow tile band, yellow/brown fruit",
+   "footer": "floating yellow pill, brown pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
