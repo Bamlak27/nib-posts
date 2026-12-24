@@ -1115,6 +1115,30 @@
     "Dec 24 v4: headline two lines starting with አሁን; rope removed; download badges side by side under one smaller line; single quotes on 'NIBtera Remit'.",
     "Dec 24 v5: headline too close to the NIB logo; keep clear space under the logo. Lowered and slightly smaller."
    ]
+  },
+  "nibtera-remit-winter": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit",
+   "headline": "ቤተሰብዎን / ከሩቅ ይደግፉ!",
+   "source": "source/nibtera-remit-winter.html",
+   "file": "source/renders/nibtera-remit-winter.png",
+   "model": "NIB Female Model 1",
+   "inspo": "https://www.pinterest.com/pin/1122803750888319820/",
+   "image_tool": "Gemini (Auto), ChatGPT out of usage until Dec 27",
+   "image_chat_url": "https://gemini.google.com/app/31ff6c2e05982e87",
+   "canva_page": {
+    "page_id": "PBH0dp0kFmhmn0wm",
+    "page_number": 101
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 278,
+    "sent": "Canva export v1 (1654px, 2.93 MB); not committed, download host blocked"
+   },
+   "feedback_log": [
+    "Dec 24 v1: Bamlak asked for another post of the same service with Female Model 1 inside her house, snow visible through the window, Christmas season mood in the image. Headline reused from nibtera-remit-collage for campaign consistency."
+   ]
   }
  },
  "standing_rules": [
@@ -1635,6 +1659,14 @@
    "support": "app icon, loading line and name on phone; one-line download text over side-by-side badges bottom-left",
    "bg": "London Tower Bridge photo, confetti in air",
    "footer": "yellow rounded pill, brown pieces, brown bee arc"
+  },
+  "nibtera-remit-winter": {
+   "headline": "bottom-left 2 lines, honey + white on dark shade",
+   "subject": "woman cross-legged on cream sofa right, holding phone",
+   "support": "one-line download text over side-by-side badges, under the headline",
+   "bg": "full photo living room, snow window left, gold/cream Christmas tree",
+   "footer": "floating brown pill, honey pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
