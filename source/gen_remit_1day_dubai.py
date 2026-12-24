@@ -51,7 +51,10 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
 .foot{{position:absolute;left:34px;width:1186px;bottom:22px;height:104px;border-radius:26px;background:#fff6ed;border:3px solid #81481d;box-shadow:0 10px 26px rgba(30,14,4,.35)}}.foot img{{position:absolute;display:block}}
 </style>
 <img class="full" src="photo_remit_1day_dubai.png">
+<img class="full" src="photo_remit_1day_dubai.png" style="filter:blur(2.6px) brightness(1.05) saturate(.85);-webkit-mask-image:linear-gradient(#000 76%,transparent 88%)">
+<div class="full" style="background:linear-gradient(rgba(255,238,212,.14),rgba(255,238,212,.14) 70%,transparent 86%)"></div>
 <svg class="full" viewBox="0 0 1254 1254" style="-webkit-mask-image:linear-gradient(#000 45%,transparent 66%)"><defs><radialGradient id="rg" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="780"><stop offset="0" stop-color="#ffd45a" stop-opacity=".95"/><stop offset=".45" stop-color="#fdb913" stop-opacity=".5"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs><g transform="translate(890 500)" fill="url(#rg)">{rays}</g></svg>
+<div class="full" style="background:radial-gradient(ellipse 470px 360px at 355px 455px,rgba(255,246,228,.82),rgba(255,246,228,.5) 45%,rgba(255,246,228,0) 100%)"></div>
 <svg class="full" viewBox="0 0 1254 1254" style="filter:drop-shadow(0 0 26px rgba(255,196,50,.95))"><defs><clipPath id="ph"><path d="{phone}"/></clipPath></defs><image href="photo_remit_1day_dubai.png" width="1254" height="1254" clip-path="url(#ph)"/></svg>
 <div class="scr">
  <svg width="500" height="1150" viewBox="0 0 500 1150"><g transform="translate(250 450)" fill="#ffe29a">{''.join(f'<polygon points="0,0 800,-48 800,48" transform="rotate({a})"/>' for a in range(0,360,24))}</g><circle cx="250" cy="450" r="215" fill="#fff" opacity=".75"/></svg>
@@ -63,7 +66,7 @@ body{{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:H
 </div>
 <img class="full" src="confetti_layer.png">
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_remit_logo.png"></div>
-<svg class="full" viewBox="0 0 1254 1254">
+<svg class="full" viewBox="0 0 1254 1254" style="filter:drop-shadow(0 18px 16px rgba(70,35,10,.45)) drop-shadow(0 0 22px rgba(255,248,232,.9))">
  <defs><linearGradient id="hg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd352"/><stop offset=".55" stop-color="#fdb913"/><stop offset="1" stop-color="#f0a500"/></linearGradient></defs>
  <g transform="rotate(-6 200 420)" font-family="NokiaB" font-size="560" text-anchor="middle">
   {''.join(f'<text x="{196+i*1.3:.1f}" y="{610+i*1.6:.1f}" fill="#81481d" stroke="#81481d" stroke-width="12" stroke-linejoin="round">1</text>' for i in range(16,0,-1))}
