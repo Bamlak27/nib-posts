@@ -41,7 +41,7 @@ sh=sh.filter(ImageFilter.GaussianBlur(6*SS))
 sh.alpha_composite(lay); lay=sh; d=ImageDraw.Draw(lay)
 f=ImageFont.truetype(N,int(44*S*SS)); bb=f.getbbox('1 ቀን ቀረው!')
 tw=(bb[2]-bb[0])/(S*SS); th=(bb[3]-bb[1])/(S*SS)
-px,py=26,15; pt=top-G+22; ph=th+2*py; pw=tw+2*px
+px,py=26,15; pt=top-G+44; ph=th+2*py; pw=tw+2*px
 d.rounded_rectangle([X*S*SS,pt*S*SS,(X+pw)*S*SS,(pt+ph)*S*SS],radius=int(ph/2*S*SS),fill=B)
 d.text(((X+px)*S*SS-bb[0],(pt+py)*S*SS-bb[1]),'1 ቀን ቀረው!',font=f,fill=(255,255,255),stroke_width=int(0.6*S*SS),stroke_fill=(255,255,255))
 print('pill',X,pt,pw,ph)
