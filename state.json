@@ -778,16 +778,20 @@
   },
   "nib-mastercard-cutout": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "file": "source/renders/nib-mastercard-cutout.png",
    "source": "source/nib-mastercard-cutout.html",
    "canva_page": {
-    "page_id": "PBCjyZQVQd4Fzph4",
-    "page_number": 80
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBbvdBklNdPx7ppk",
+    "page_number": 3
    },
-   "telegram_message_id": 224,
+   "telegram_message_id": 286,
    "model": "NIB Male Model 2",
-   "note": "Telegram got the Canva export at default size (likely 530px); full-size export refused and download host blocked. No export saved in posts/."
+   "note": "v1 (Paris, NIB Graphics p80) retired: no France. v2 uses the existing Dubai plate, mirrored; no new image generated. Telegram got the Canva pro export.",
+   "telegram_file_size": 1913971,
+   "claude_chat_url": "https://claude.ai/chat/66ea32f2-a959-3a46-a4b6-f73eb161952f"
   },
   "nibtera-qr-pharmacy": {
    "status": "awaiting_review",
@@ -1157,6 +1161,27 @@
     "page_id": "PBH0dp0kFmhmn0wm",
     "page_number": 101
    }
+  },
+  "nibtera-vcard-window": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIB Virtual Card",
+   "headline": "ካርድዎ በእጅዎ! / ዓለም አቀፍ ግብይት በቀላሉ!",
+   "source": "source/nibtera-vcard-window.html",
+   "compositor": "source/comp_vcard_nyc.py",
+   "file": "source/renders/nibtera-vcard-window.png",
+   "model": "NIB Female Model 2",
+   "inspo": "supplied by Bamlak: Bank of Abyssinia virtual card ad (person inside card frame)",
+   "image_tool": "Gemini (ChatGPT out of usage until Dec 27)",
+   "image_chat_url": "https://gemini.google.com/app/9334cf4c29db194d",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PB6BPM6N4PKhyh1T",
+    "page_number": 4
+   },
+   "telegram_message_id": 285,
+   "telegram_file_size": 1940018
   }
  },
  "standing_rules": [
@@ -1555,7 +1580,7 @@
    "headline": "top-centre single line",
    "subject": "cut-out traveller breaking out of a Mastercard-shaped window, right",
    "support": "phone + World Elite card left, English cream pill, prizes box, store badges",
-   "bg": "blurred brown-shaded Paris photo",
+   "bg": "blurred brown-shaded Dubai photo",
    "footer": "cream card, honey border",
    "logos": "Mastercard+NIB white pill top-left, honey tagline pill top-right"
   },
@@ -1685,6 +1710,14 @@
    "bg": "full photo living room, snow window left, gold/cream Christmas tree",
    "footer": "floating brown pill, honey pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera Remit white pill right"
+  },
+  "nibtera-vcard-window": {
+   "headline": "top-left single line honey + white, white support line",
+   "subject": "woman inside a card-shaped window, phone and arms breaking out",
+   "support": "download line + badges in one row bottom-left",
+   "bg": "blurred brown-shaded Brooklyn Bridge photo, sharp inside the card",
+   "footer": "full-width brown band, honey pieces",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
