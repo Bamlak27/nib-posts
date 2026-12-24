@@ -1234,9 +1234,9 @@
   },
   "nibtera-remit-1day-rope": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "NIBtera Remit",
-   "headline": "ከተፍ እያልን ነው! / 1 ቀን ቀረው!",
+   "headline": "ከተፍ እያልን ነው! / NIBtera Remit / 1 ቀን ብቻ!",
    "source": "source/gen_remit_1day_rope.py (text) + source/comp_remit_rope_relaxed.py (composite)",
    "file": "source/renders/nibtera-remit-1day-rope.png",
    "base": "Bamlak-supplied approved rope design (እየመጣ ነው!) + base photo, attached in chat Dec 24",
@@ -1248,13 +1248,14 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 296,
-    "sent": "Canva export v3, 2.42 MB"
+    "message_id": 297,
+    "sent": "Canva export v4, 2.44 MB"
    },
    "feedback_log": [
     "Dec 24 v1: taglines swapped to ከተፍ እያልን ነው! (yellow) and 1 ቀን ቀረው! (brown), AZ Alkmar like the original.",
     "Dec 24 v2 (Bamlak): top tagline bigger; 1 ቀን ቀረው! in Nokia on one line in a pill (brown pill, white text).",
-    "Dec 24 v3 (Bamlak): man not struggling (ChatGPT relaxed pose, same face/suit), loose rope end coiled at his side not between legs, rope looped round the phone like the original, pill lowered, text 1 ቀን ብቻ ቀረው! (Nokia 38)."
+    "Dec 24 v3 (Bamlak): man not struggling (ChatGPT relaxed pose, same face/suit), loose rope end coiled at his side not between legs, rope looped round the phone like the original, pill lowered, text 1 ቀን ብቻ ቀረው! (Nokia 38).",
+    "Dec 24 v4 (Bamlak): removed ቀረው (pill 1 ቀን ብቻ!), added NIBtera Remit tagline (Poppins SemiBold, brown) between headline and pill."
    ],
    "image_chat_url": "https://chatgpt.com/c/6b2d33f7-96a8-83ea-8d6a-e14f64d17dde",
    "image": "source/photo_remit_rope_relaxed.png"
