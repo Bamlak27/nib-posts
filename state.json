@@ -1087,7 +1087,7 @@
   },
   "nibtera-remit-launch": {
    "status": "awaiting_review",
-   "version": 4,
+   "version": 5,
    "service": "NIBtera Remit",
    "headline": "NIBtera Remit መጥቷል!",
    "source": "source/nibtera-remit-launch.html",
@@ -1102,8 +1102,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 276,
-    "sent": "Canva export v4 (1654px); not committed, download host blocked"
+    "message_id": 277,
+    "sent": "Canva export v5 (1654px); not committed, download host blocked"
    },
    "feedback_log": [
     {
@@ -1112,7 +1112,8 @@
      "note": "casual attire, leaning and using phone, tourist place clearly outside Addis, app name on off-white screen, download text with badges, one-colour bee line, footer fix"
     },
     "Dec 24 v3: no France backgrounds ever; confetti in the air only; መጥቷል! in the design, not on the phone; lighter different font for app name; rounded footer, not a boxy band. Done: London Tower Bridge, Poppins Light, yellow pill footer.",
-    "Dec 24 v4: headline two lines starting with አሁን; rope removed; download badges side by side under one smaller line; single quotes on 'NIBtera Remit'."
+    "Dec 24 v4: headline two lines starting with አሁን; rope removed; download badges side by side under one smaller line; single quotes on 'NIBtera Remit'.",
+    "Dec 24 v5: headline too close to the NIB logo; keep clear space under the logo. Lowered and slightly smaller."
    ]
   }
  },
