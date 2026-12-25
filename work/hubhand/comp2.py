@@ -25,7 +25,7 @@ a=np.clip((d-14)/110,0,1);a=(a*a*(3-2*a))[...,None]
 s=cv2.resize(big,(S//3,S//3),interpolation=cv2.INTER_AREA)
 # subject-free blur, so hand colour does not smear into the background
 fm=cv2.dilate(cv2.resize(F,(S//3,S//3)),np.ones((5,5),np.uint8));wt=(1-fm).astype(np.float32)
-num=cv2.GaussianBlur(s.astype(np.float32)*wt[...,None],(0,0),6);den=cv2.GaussianBlur(wt,(0,0),6)[...,None]
+num=cv2.GaussianBlur(s.astype(np.float32)*wt[...,None],(0,0),1.8);den=cv2.GaussianBlur(wt,(0,0),1.8)[...,None]
 sb=np.clip(num/np.maximum(den,.02),0,255);sb=cv2.resize(sb,(S,S),interpolation=cv2.INTER_CUBIC)
 scene=big*(1-a)+sb*a
 # --- key: UI goes exactly where the screen is green; cutout + bezel stay the real photo ---
