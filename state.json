@@ -1360,15 +1360,15 @@
   },
   "nibtera-online-hub-hand": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Online",
    "headline": "One Hub / for All Solutions",
-   "source": "source/nibtera-online-hub-hand.html + work/hubhand/comp.py (exact NIBtera Homepage UI keyed onto green screen, graduated extra bg blur)",
+   "source": "source/nibtera-online-hub-hand.html (built by work/hubhand/build_v2.py) + work/hubhand/comp2.py + icons.py",
    "file": "source/renders/nibtera-online-hub-hand.png",
    "inspo": "Lusso Saigon MYBOS app poster (supplied by Bamlak Dec 25)",
    "image_tool": "Gemini (ChatGPT GPT-6 High out of usage until Dec 27; Bamlak chose Gemini)",
    "image_chat_url": "https://gemini.google.com/app/5965da1d7522b204",
-   "image": "work/hubhand/scene_raw.png",
+   "image": "work/hubhand/scene_raw_f.png (project woman's hand, same Gemini chat)",
    "canva_page": {
     "design_id": "DAHeodMOT5w",
     "page_id": "PB5qNplJVGQdddfC",
@@ -1376,8 +1376,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 311,
-    "sent": "Canva export v1, 2.02 MB (by Canva URL; sandbox could not download Canva host)"
+    "message_id": 315,
+    "sent": "Canva export v2, 2.02 MB (by Canva URL)"
    }
   }
  },
@@ -1963,8 +1963,8 @@
   },
   "nibtera-online-hub-hand": {
    "headline": "bottom-right, right-aligned: honey 'One Hub' + cream 'for All Solutions' on brown radial scrim",
-   "subject": "hand + champagne phone centre-left (inspo angle), real home UI, frosted cream service tiles floating around",
-   "support": "download line + badges right-aligned under headline, above footer",
+   "subject": "woman's hand + champagne phone centre-left, real home UI, transparent glass cards tilted with the phone, exact app icons",
+   "support": "small download line + badges low right, clear gap under tagline",
    "bg": "full photo, blurred Addis living room with skyline window",
    "footer": "cream card with brown border, brown pieces",
    "logos": "NIB white pill left, NIBtera Online white pill right"
@@ -1978,7 +1978,13 @@
   "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
   "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
   "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render",
-  "Bamlak Dec 25: QR posts must be from the merchant point of view (the 5% bonus and campaign tagline are for merchants); café QR post redone with Model 3 as merchant"
+  "Bamlak Dec 25: QR posts must be from the merchant point of view (the 5% bonus and campaign tagline are for merchants); café QR post redone with Model 3 as merchant",
+  {
+   "post": "nibtera-online-hub-hand",
+   "date": "2026-12-25",
+   "by": "Bamlak (chat)",
+   "notes": "female project hand; glass cards like inspo; exact app icons; Airtime->TeleBirr; Send to NIB Bank->NIBSend; smaller download row; tagline higher"
+  }
  ],
  "canva_note": "NIB Graphics (DAHbbv6Wt-E) has 101 pages and Canva refuses edits above 100; new and revised pages go to NIB Graphics 2 (DAHeodMOT5w)."
 }
