@@ -1331,7 +1331,7 @@
   },
   "nibtera-pos-rush": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera POS",
    "headline": "ፈጣን ክፍያ (giant) + ንብ ፖስ pill",
    "size": "1654x2481 (2:3)",
@@ -1347,12 +1347,13 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 310,
-    "sent": "Canva export v2 (pro), 1.68 MB, by Canva URL"
+    "message_id": 312,
+    "sent": "Canva export v3 (pro), 1.61 MB, by Canva URL"
    },
    "feedback_log": [
     "v1: ChatGPT top-down NIBtera POS shot (Remove BG in ChatGPT), exact NIB TERMINAL screen overlaid in code; Bamlak mid-build: subtle small-hex bg like the Christmas post, drop አስተማማኝ, POS floats off the type with a deep shadow.",
-    "v2 (Bamlak, Dec 25): first tagline unreadable behind POS; changed to ፈጣን ክፍያ, POS smaller and lower, pill moved up."
+    "v2 (Bamlak, Dec 25): first tagline unreadable behind POS; changed to ፈጣን ክፍያ, POS smaller and lower, pill moved up.",
+    "v3 (Bamlak, Dec 25): POS moved between ፈጣን and ክፍያ; ንብ ፖስ pill placed at its side."
    ]
   },
   "nibtera-online-hub-hand": {
@@ -1951,7 +1952,7 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nibtera-pos-rush": {
-   "headline": "giant stacked ፈጣን / ክፍያ behind the POS",
+   "headline": "ፈጣን top, ክፍያ bottom, POS between them with ንብ ፖስ pill at its right",
    "subject": "top-down POS floating centre over the type, tilted, deep shadow",
    "support": "yellow ንብ ፖስ pill bottom-centre",
    "bg": "subtle small pointy hexes fading to white centre (Christmas post style)",
