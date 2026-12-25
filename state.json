@@ -1313,11 +1313,20 @@
    }
   },
   "nibtera-qr-cafe-f3": {
-   "status": "in_progress",
+   "status": "awaiting_review",
    "version": 1,
    "model": "NIB Female Model 3",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2e19b7-3814-83ea-bb46-662738d7fad9",
-   "claude_chat": "this chat (Dec 25 2026, QR design with Female Model 3)"
+   "claude_chat": "this chat (Dec 25 2026, QR design with Female Model 3)",
+   "file": "source/renders/nibtera-qr-cafe-f3.png",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBg2GhslZt64YdND",
+    "page_number": 10
+   },
+   "telegram_message_id": 307,
+   "telegram_file": "0010-e080e02e26394f139900b224cdeadbee.png (3,191,959 bytes, Canva pro export)",
+   "note": "Canva export download blocked here (proxy 403); Telegram fetched it from the Canva URL."
   }
  },
  "standing_rules": [
