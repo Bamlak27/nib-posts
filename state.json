@@ -1328,6 +1328,31 @@
    "telegram_file": "0010-a874d398bfd94c37aba4b7fa8c046042.png (3,094,108 bytes, Canva pro export, v2)",
    "note": "Canva export download blocked here (proxy 403); Telegram fetched it from the Canva URL.",
    "html": "source/nibtera-qr-cafe-f3m.html"
+  },
+  "nibtera-pos-rush": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera POS",
+   "headline": "ቀላል ምቹ (giant, behind POS) + ንብ ፖስ pill",
+   "size": "1654x2481 (2:3)",
+   "inspo": "PAYS 'RUSH READY' POS poster supplied by Bamlak (Dec 25)",
+   "service_source": "Bamlak supplied service, taglines and inspo (Miro/Pinterest steps replaced)",
+   "source": "source/nibtera-pos-rush.html",
+   "file": "source/renders/nibtera-pos-rush.png",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2e1b8d-9268-83ea-b0cd-a52e1af2b646",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PBHj9yv5zgMfW2ZV",
+    "page_number": 11
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 309,
+    "sent": "Canva export v1 (pro), 1.89 MB, by Canva URL; download host blocked in sandbox"
+   },
+   "feedback_log": [
+    "v1: ChatGPT top-down NIBtera POS shot (Remove BG in ChatGPT), exact NIB TERMINAL screen overlaid in code; Bamlak mid-build: subtle small-hex bg like the Christmas post, drop አስተማማኝ, POS floats off the type with a deep shadow."
+   ]
   }
  },
  "standing_rules": [
@@ -1901,6 +1926,14 @@
    "bg": "full photo warm wood café",
    "footer": "full-width brown band with honey top line, honey pieces",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-pos-rush": {
+   "headline": "giant 2-line ቀላል / ምቹ filling full width BEHIND the subject",
+   "subject": "top-down POS floating centre over the type, tilted, deep shadow",
+   "support": "yellow ንብ ፖስ pill bottom-centre",
+   "bg": "subtle small pointy hexes fading to white centre (Christmas post style)",
+   "footer": "full-width brown band, honey pieces, brown/yellow bee arc",
+   "logos": "NIB white pill left, NIBtera POS white pill right"
   }
  },
  "feedback_log": [
