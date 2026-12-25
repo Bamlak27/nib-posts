@@ -1360,10 +1360,10 @@
   },
   "nibtera-online-hub-hand": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Online",
    "headline": "One Hub / for All Solutions",
-   "source": "source/nibtera-online-hub-hand.html (built by work/hubhand/build_v2.py) + work/hubhand/comp2.py + icons.py",
+   "source": "source/nibtera-online-hub-hand.html (edit directly) + work/hubhand/comp2.py + icons.py",
    "file": "source/renders/nibtera-online-hub-hand.png",
    "inspo": "Lusso Saigon MYBOS app poster (supplied by Bamlak Dec 25)",
    "image_tool": "Gemini (ChatGPT GPT-6 High out of usage until Dec 27; Bamlak chose Gemini)",
@@ -1376,8 +1376,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 315,
-    "sent": "Canva export v2, 2.02 MB (by Canva URL)"
+    "message_id": 316,
+    "sent": "Canva export v3, 2.09 MB (by Canva URL)"
    }
   }
  },
@@ -1984,6 +1984,12 @@
    "date": "2026-12-25",
    "by": "Bamlak (chat)",
    "notes": "female project hand; glass cards like inspo; exact app icons; Airtime->TeleBirr; Send to NIB Bank->NIBSend; smaller download row; tagline higher"
+  },
+  {
+   "post": "nibtera-online-hub-hand",
+   "date": "2026-12-25",
+   "by": "Bamlak (chat)",
+   "notes": "less background blur; NIBTap as full card, not thin pill"
   }
  ],
  "canva_note": "NIB Graphics (DAHbbv6Wt-E) has 101 pages and Canva refuses edits above 100; new and revised pages go to NIB Graphics 2 (DAHeodMOT5w)."
