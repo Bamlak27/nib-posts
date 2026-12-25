@@ -31,7 +31,7 @@ body>*{position:absolute}
 </div>
 <script>
 // fit each line to the text block width using real ink bounds
-const L=56,R=1254-56,BW=R-L;
+const L=147,R=1254-147,BW=R-L;
 const c=document.createElement('canvas').getContext('2d');
 function ink(t,fs){c.font=fs+'px NokiaB';const m=c.measureText(t);return {l:-m.actualBoundingBoxLeft,r:m.actualBoundingBoxRight,a:m.actualBoundingBoxAscent,d:m.actualBoundingBoxDescent}}
 window.layout=function(top,gap,sy){
