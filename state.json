@@ -1331,7 +1331,7 @@
   },
   "nibtera-pos-rush": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "NIBtera POS",
    "headline": "ፈጣን ክፍያ (giant) + ንብ ፖስ pill",
    "size": "1654x2481 (2:3)",
@@ -1347,13 +1347,14 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 312,
-    "sent": "Canva export v3 (pro), 1.61 MB, by Canva URL"
+    "message_id": 313,
+    "sent": "Canva export v4 (pro), 1.81 MB, by Canva URL"
    },
    "feedback_log": [
     "v1: ChatGPT top-down NIBtera POS shot (Remove BG in ChatGPT), exact NIB TERMINAL screen overlaid in code; Bamlak mid-build: subtle small-hex bg like the Christmas post, drop አስተማማኝ, POS floats off the type with a deep shadow.",
     "v2 (Bamlak, Dec 25): first tagline unreadable behind POS; changed to ፈጣን ክፍያ, POS smaller and lower, pill moved up.",
-    "v3 (Bamlak, Dec 25): POS moved between ፈጣን and ክፍያ; ንብ ፖስ pill placed at its side."
+    "v3 (Bamlak, Dec 25): POS moved between ፈጣን and ክፍያ; ንብ ፖስ pill placed at its side.",
+    "v4 (Bamlak, Dec 25): smaller headline, bigger POS covering the top word a little."
    ]
   },
   "nibtera-online-hub-hand": {
