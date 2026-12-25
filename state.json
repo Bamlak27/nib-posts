@@ -1262,6 +1262,29 @@
    ],
    "image_chat_url": "https://chatgpt.com/c/6b2d33f7-96a8-83ea-8d6a-e14f64d17dde",
    "image": "source/photo_remit_ribbon.png"
+  },
+  "nibtera-xmas-tree": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Online (Christmas)",
+   "headline": "Merry Christmas! / One Hub for All Solutions",
+   "source": "source/nibtera-xmas-tree.html + source/comp_xmas_tree.py (exact NIBtera home/mini-app UIs keyed onto magenta screens)",
+   "file": "source/renders/nibtera-xmas-tree.png",
+   "inspo": "Nova Post box Christmas tree (supplied by Bamlak Dec 25)",
+   "image_tool": "ChatGPT 6 High, NIB Visuals project",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2e0689-ac7c-83e8-96a7-697c466c3da0",
+   "image": "source/xmas_tree_raw.png",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PBkZZDlF76MxGj5j",
+    "page_number": 8
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 302,
+    "sent": "Canva export v1, 1.96 MB (sent by Canva URL; download blocked here)"
+   },
+   "claude_chat": "Dec 25 2026 NIB project chat"
   }
  },
  "standing_rules": [
@@ -1819,6 +1842,14 @@
    "support": "Nokia brown pill under headline; badges on yellow wave",
    "bg": "pale world map",
    "footer": "open footer on yellow wave (approved design)"
+  },
+  "nibtera-xmas-tree": {
+   "headline": "top-centre single line, cream + honey, honey pill tagline under it",
+   "subject": "centred tree of 15 gold phones with NIBtera screens, fairy lights, gifts",
+   "support": "download line + badges in one row low above footer",
+   "bg": "dark brown bokeh with faint honeycomb, sparkles",
+   "footer": "full-width yellow band, brown pieces, yellow/brown bee arc",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
