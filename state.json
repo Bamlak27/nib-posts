@@ -1354,6 +1354,28 @@
     "v1: ChatGPT top-down NIBtera POS shot (Remove BG in ChatGPT), exact NIB TERMINAL screen overlaid in code; Bamlak mid-build: subtle small-hex bg like the Christmas post, drop አስተማማኝ, POS floats off the type with a deep shadow.",
     "v2 (Bamlak, Dec 25): first tagline unreadable behind POS; changed to ፈጣን ክፍያ, POS smaller and lower, pill moved up."
    ]
+  },
+  "nibtera-online-hub-hand": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Online",
+   "headline": "One Hub / for All Solutions",
+   "source": "source/nibtera-online-hub-hand.html + work/hubhand/comp.py (exact NIBtera Homepage UI keyed onto green screen, graduated extra bg blur)",
+   "file": "source/renders/nibtera-online-hub-hand.png",
+   "inspo": "Lusso Saigon MYBOS app poster (supplied by Bamlak Dec 25)",
+   "image_tool": "Gemini (ChatGPT GPT-6 High out of usage until Dec 27; Bamlak chose Gemini)",
+   "image_chat_url": "https://gemini.google.com/app/5965da1d7522b204",
+   "image": "work/hubhand/scene_raw.png",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PB5qNplJVGQdddfC",
+    "page_number": 12
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 311,
+    "sent": "Canva export v1, 2.02 MB (by Canva URL; sandbox could not download Canva host)"
+   }
   }
  },
  "standing_rules": [
@@ -1935,6 +1957,14 @@
    "bg": "subtle small pointy hexes fading to white centre (Christmas post style)",
    "footer": "full-width brown band, honey pieces, brown/yellow bee arc",
    "logos": "NIB white pill left, NIBtera POS white pill right"
+  },
+  "nibtera-online-hub-hand": {
+   "headline": "bottom-right, right-aligned: honey 'One Hub' + cream 'for All Solutions' on brown radial scrim",
+   "subject": "hand + champagne phone centre-left (inspo angle), real home UI, frosted cream service tiles floating around",
+   "support": "download line + badges right-aligned under headline, above footer",
+   "bg": "full photo, blurred Addis living room with skyline window",
+   "footer": "cream card with brown border, brown pieces",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
