@@ -1357,18 +1357,19 @@
     "v4 (Bamlak, Dec 25): smaller headline, bigger POS covering the top word a little.",
     "v5 (Bamlak, Dec 25): bigger POS covering both words a little; sharper honeycomb (hex_sharp_tall.svg).",
     "Bamlak Dec 25: make it 1:1 and more appealing. New square layout: words left, POS right with tap rings, pill below; 2:3 kept on page 11.",
-    "Square v2 (Bamlak, Dec 25): headline in Az Alkmar; bg like the Nibtera Online money-stack design (source/hex_beige_bg.svg)."
+    "Square v2 (Bamlak, Dec 25): headline in Az Alkmar; bg like the Nibtera Online money-stack design (source/hex_beige_bg.svg).",
+    "Square v3 (Bamlak, Dec 25): footer as in the Nibtera Online money-stack design (yellow pill, brown left cap, sign-off outside right); headline back to Nokia; tagline በንብ ፖስ!"
    ],
    "square": {
-    "version": 2,
+    "version": 3,
     "file": "source/renders/nibtera-pos-rush-square.png",
     "canva_page": {
      "design": "DAHeodMOT5w",
      "page_id": "PBG71LJSMQw8JqXW",
      "page_number": 13
     },
-    "telegram_message_id": 319,
-    "sent": "Canva export v2 (pro), 1.03 MB, by Canva URL"
+    "telegram_message_id": 320,
+    "sent": "Canva export v3 (pro), 1.04 MB, by Canva URL"
    }
   },
   "nibtera-online-hub-hand": {
