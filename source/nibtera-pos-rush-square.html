@@ -1,22 +1,22 @@
 <!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:Alk;src:url(AZALKMAR.ttf)}
 @font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
 @font-face{font-family:Pop;src:url(Poppins-700.ttf);font-weight:700}
 @font-face{font-family:Pop;src:url(Poppins-600.ttf);font-weight:600}
 *{margin:0;box-sizing:border-box}
 body{width:1254px;height:1254px;position:relative;overflow:hidden;background:#fff8e6;font-family:Pop,Helvetica,Arial,sans-serif}
 body>*{position:absolute}
-.bg{left:0;top:-300px;width:1254px;height:1881px}
+.bg{left:0;top:0;width:1254px;height:1254px}
 .lg{left:56px;top:50px;padding:10px 30px 10px 18px;background:#fff;border-radius:999px;display:flex;box-shadow:0 6px 18px rgba(129,72,29,.12)}.lg img{height:58px;display:block}
 .pl{right:56px;top:50px;padding:10px 28px;background:#fff;border-radius:999px;display:flex;height:78px;align-items:center;box-shadow:0 6px 18px rgba(129,72,29,.12)}.pl img{height:58px;display:block}
-.w{font-family:NokiaB;font-weight:400;line-height:1;white-space:nowrap;color:#81481d;left:0;transform-origin:0 0}
+.w{font-family:Alk;font-weight:400;line-height:1;white-space:nowrap;color:#81481d;left:0;transform-origin:0 0}
 .wash{left:0;top:0;width:1254px;height:1881px;background:radial-gradient(ellipse at 50% 45%,rgba(255,250,238,.62),rgba(255,247,228,.38))}
 .pos{z-index:5;filter:drop-shadow(34px 58px 46px rgba(70,34,8,.42)) drop-shadow(10px 16px 14px rgba(70,34,8,.30))}
 .tg{left:0;width:1254px;top:1020px;display:flex;justify-content:center;z-index:6}
 .tg span{font-family:NokiaB;background:#fdb913;color:#81481d;font-size:76px;line-height:1;padding:18px 58px 24px;border-radius:999px;white-space:nowrap;-webkit-text-stroke:1.2px #81481d}
 .foot{left:0;right:0;bottom:0;height:104px;background:#81481d;z-index:7}.foot img{position:absolute;display:block}
 </style>
-<img class="bg" src="hex_sharp_tall.svg">
-<svg style="left:0;top:0;width:1254px;height:1150px" viewBox="0 0 1254 1150" fill="none" stroke="#fdb913"><circle cx="945" cy="560" r="300" stroke-width="30" opacity=".55"/><circle cx="945" cy="560" r="380" stroke-width="18" opacity=".36"/><circle cx="945" cy="560" r="450" stroke-width="10" opacity=".22"/></svg>
+<img class="bg" src="hex_beige_bg.svg">
 <div class="lg"><img src="logo3.png"></div><div class="pl"><img src="nt_pos_logo.png"></div>
 <div class="w" id="l1">ፈጣን</div>
 <div class="w" id="l2">ክፍያ</div>
@@ -34,7 +34,7 @@ body>*{position:absolute}
 // fit each line to the text block width using real ink bounds
 const L=60,R=712,BW=R-L;
 const c=document.createElement('canvas').getContext('2d');
-function ink(t,fs){c.font=fs+'px NokiaB';const m=c.measureText(t);return {l:-m.actualBoundingBoxLeft,r:m.actualBoundingBoxRight,a:m.actualBoundingBoxAscent,d:m.actualBoundingBoxDescent}}
+function ink(t,fs){c.font=fs+'px Alk';const m=c.measureText(t);return {l:-m.actualBoundingBoxLeft,r:m.actualBoundingBoxRight,a:m.actualBoundingBoxAscent,d:m.actualBoundingBoxDescent}}
 window.layout=function(top,gap,sy){
  let y=top;const res=[];
  for(const id of ['l1','l2']){const el=document.getElementById(id);const t=el.textContent;
