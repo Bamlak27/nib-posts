@@ -1287,7 +1287,13 @@
    "claude_chat": "Dec 25 2026 NIB project chat",
    "feedback_log": [
     "Dec 25 v2 (Bamlak): NIBtera homepage on all 15 phones; slight tone-on-tone honeycomb added behind the tree."
-   ]
+   ],
+   "animation": {
+    "file": "posts/nibtera-xmas-tree-anim.mp4",
+    "source": "source/nibtera-xmas-tree-anim.html + source/anim/render.py",
+    "spec": "10s 1080x1080 30fps, NIB Audio first 10s",
+    "telegram_message_id": 304
+   }
   }
  },
  "standing_rules": [
