@@ -1372,7 +1372,7 @@
   },
   "nibtera-online-hub-hand": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "NIBtera Online",
    "headline": "One Hub / for All Solutions",
    "source": "source/nibtera-online-hub-hand.html (edit directly) + work/hubhand/comp2.py + icons.py",
@@ -1388,7 +1388,7 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 316,
+    "message_id": 318,
     "sent": "Canva export v3, 2.09 MB (by Canva URL)"
    }
   }
