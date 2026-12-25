@@ -1294,6 +1294,23 @@
     "spec": "10s 1080x1080 30fps, NIB Audio first 10s",
     "telegram_message_id": 304
    }
+  },
+  "nib-jumuah-brown-chairs": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Online / Nib Halal (Jumuah Mubarak)",
+   "source": "Bamlak's existing Jumuah design; base scene swapped to his brown-chairs image via work/jumuah_brown_chairs_swap.py",
+   "file": "source/renders/nib-jumuah-brown-chairs.png",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PBLWRr90vZPQ9Y4f",
+    "page_number": 9
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 306,
+    "sent": "Canva export v1, 1.85 MB (by Canva URL; download host blocked in sandbox)"
+   }
   }
  },
  "standing_rules": [
