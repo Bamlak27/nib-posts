@@ -1314,11 +1314,11 @@
   },
   "nibtera-qr-cafe-f3": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "model": "NIB Female Model 3",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2e19b7-3814-83ea-bb46-662738d7fad9",
    "claude_chat": "this chat (Dec 25 2026, QR design with Female Model 3)",
-   "file": "source/renders/nibtera-qr-cafe-f3.png",
+   "file": "source/renders/nibtera-qr-cafe-f3m.png",
    "canva_page": {
     "design": "DAHeodMOT5w",
     "page_id": "PBg2GhslZt64YdND",
@@ -1326,7 +1326,8 @@
    },
    "telegram_message_id": 307,
    "telegram_file": "0010-e080e02e26394f139900b224cdeadbee.png (3,191,959 bytes, Canva pro export)",
-   "note": "Canva export download blocked here (proxy 403); Telegram fetched it from the Canva URL."
+   "note": "Canva export download blocked here (proxy 403); Telegram fetched it from the Canva URL.",
+   "html": "source/nibtera-qr-cafe-f3m.html"
   }
  },
  "standing_rules": [
@@ -1895,7 +1896,7 @@
   },
   "nibtera-qr-cafe-f3": {
    "headline": "upper-left 2 stacked lines white + honey QR on soft brown scrim, brown 5% pill under",
-   "subject": "customer seated right at café table scanning exact NIB EthQR stand lower-left with phone",
+   "subject": "merchant (Female Model 3) behind café counter in brown apron presenting exact NIB EthQR stand; customer man hand bottom-left scanning with phone",
    "support": "no download badges (QR first draft rule)",
    "bg": "full photo warm wood café",
    "footer": "full-width brown band with honey top line, honey pieces",
@@ -1909,7 +1910,8 @@
   "Nov 26: taxi v1 liked; remove honeycomb seat pattern, headline -> \"በሰልክ ቁጥር ገንዘቦን የላኩ\" (typed exactly)",
   "nibtera-qr-boutique v6: space after QR, no pill stroke, lighter scrim off customer's head",
   "nibtera-vcard-sunday v4: more space between headline and pill; download line + badges moved lower",
-  "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render"
+  "nibtera-vcard-sunday v5: app screen rebuilt as vector text/icons (card photo raster), 3x supersampled render",
+  "Bamlak Dec 25: QR posts must be from the merchant point of view (the 5% bonus and campaign tagline are for merchants); café QR post redone with Model 3 as merchant"
  ],
  "canva_note": "NIB Graphics (DAHbbv6Wt-E) has 101 pages and Canva refuses edits above 100; new and revised pages go to NIB Graphics 2 (DAHeodMOT5w)."
 }
