@@ -1265,7 +1265,7 @@
   },
   "nibtera-xmas-tree": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Online (Christmas)",
    "headline": "Merry Christmas! / One Hub for All Solutions",
    "source": "source/nibtera-xmas-tree.html + source/comp_xmas_tree.py (exact NIBtera home/mini-app UIs keyed onto magenta screens)",
@@ -1281,10 +1281,13 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 302,
-    "sent": "Canva export v1, 1.96 MB (sent by Canva URL; download blocked here)"
+    "message_id": 303,
+    "sent": "Canva export v2, 2.05 MB (by Canva URL)"
    },
-   "claude_chat": "Dec 25 2026 NIB project chat"
+   "claude_chat": "Dec 25 2026 NIB project chat",
+   "feedback_log": [
+    "Dec 25 v2 (Bamlak): NIBtera homepage on all 15 phones; slight tone-on-tone honeycomb added behind the tree."
+   ]
   }
  },
  "standing_rules": [
