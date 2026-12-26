@@ -5,8 +5,8 @@
 *{margin:0;box-sizing:border-box}
 body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#fbf3e3}
 .scene{position:absolute;left:0;top:0;width:1254px;height:1254px}
-.lg{position:absolute;left:62px;top:40px}.lg img{height:66px;display:block}
-.tr{position:absolute;right:66px;top:34px}.tr img{height:82px;display:block}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.16)}.lg img{height:56px;display:block}
+.tr{position:absolute;right:62px;top:28px;padding:6px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.16)}.tr img{height:60px;display:block}
 .hd{position:absolute;left:58px;font-family:AZALK;font-weight:400;line-height:1;white-space:nowrap}
 .l1{top:170px;font-size:204px;color:#81481d;-webkit-text-stroke:2px #81481d;text-shadow:0 6px 0 rgba(253,185,19,.35)}
 .l2{top:362px;font-size:204px;color:#fdb913;-webkit-text-stroke:2px #fdb913;text-shadow:0 6px 0 rgba(129,72,29,.40)}
@@ -18,12 +18,12 @@ body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:He
 .app{position:absolute}
 .bar{position:absolute;border-radius:99px;background:#81481d}
 .name{position:absolute;left:0;width:100%;text-align:center;font-family:PopL;color:#81481d;line-height:1;white-space:nowrap}
-.dl{position:absolute;left:64px;top:1008px;font-family:NokiaB;font-size:25px;line-height:1.2;color:#fdb913;white-space:nowrap;text-shadow:0 2px 0 rgba(129,72,29,.55)}
+.dl{position:absolute;left:64px;top:1008px;font-family:NokiaB;font-size:25px;line-height:1.2;color:#81481d;white-space:nowrap}
 .cta{position:absolute;left:64px;top:1048px;display:flex;gap:10px}
 .b{position:relative;width:151px;height:45px;border-radius:8px;background:#000;border:1.3px solid #8f8f8f;color:#fff;text-align:left}.b svg{position:absolute}.b .t1,.b .t2{white-space:nowrap;position:absolute;line-height:1}.b .t1{font-size:8.4px}.b .t2{font-size:18.5px;font-weight:600}
 .foot{position:absolute;left:0;right:0;bottom:0;height:104px;background:#81481d;border-top:4px solid #fdb913;overflow:visible}.foot img{position:absolute;display:block}
 </style>
-<img class="scene" src="photo_remit_sunday.png">
+<img class="scene" src="photo_remit_sunday_v2.png">
 <div class="scr" id="scr"><img class="app" id="app" src="remit_icon_round.png"><div class="bar" id="bar"></div><div class="name" id="n1">NIBtera</div><div class="name" id="n2">Remit</div></div>
 <div class="lg"><img src="logo3.png"></div><div class="tr"><img src="nt_remit_logo.png"></div>
 <div class="hd l1">መልካም</div><div class="hd l2">ዕለተ</div><div class="hd l3">ሰንበት<span class="ex">!</span></div>
@@ -34,12 +34,12 @@ body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:He
 </div>
 <div class="foot" id="ft"></div>
 <script>
-// splash on the photo's own cream screen (screen x 711-1045, y 300-1072)
-const sc=document.getElementById('scr');sc.style.cssText='left:711px;top:300px;width:334px;height:772px;background:transparent';
-const a=document.getElementById('app');a.style.cssText='width:168px;left:83px;top:150px';
-const b=document.getElementById('bar');b.style.cssText='width:186px;height:12px;left:74px;top:356px';
-document.getElementById('n1').style.cssText='top:392px;font-size:56px';
-document.getElementById('n2').style.cssText='top:456px;font-size:82px';
+// splash on the photo's own cream screen (screen x 647-1000, y 247-1070)
+const sc=document.getElementById('scr');sc.style.cssText='left:647px;top:247px;width:354px;height:824px;background:transparent';
+const a=document.getElementById('app');a.style.cssText='width:168px;left:93px;top:175px';
+const b=document.getElementById('bar');b.style.cssText='width:186px;height:12px;left:84px;top:381px';
+document.getElementById('n1').style.cssText='top:417px;font-size:56px';
+document.getElementById('n2').style.cssText='top:481px;font-size:82px';
 const F=document.getElementById('ft'),W=1254,H=100,M=60;
 const it=[['c_soc',1776/580,62],['c_qr',1972/609,56],['c_hot',1873/503,54],['c_sig_brownarc',1352/761,150]];
 const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((x,y)=>x+y,0))/3;let x=M;

@@ -1421,7 +1421,7 @@
   },
   "nibtera-remit-sunday": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Remit (Sunday greeting)",
    "source": "source/nibtera-remit-sunday.html",
    "render": "source/renders/nibtera-remit-sunday.png",
@@ -1430,7 +1430,8 @@
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode)",
    "image_chat_url": "https://chatgpt.com/c/6b2f7690-6c50-83ea-90dd-784962d0f0cf",
    "feedback_log": [
-    "v1: giant gold phone under copper pendant spotlight on dotted world-map wall (ChatGPT), exact Remit splash in code on the screen; headline መልካም/ዕለተ/ሰንበት! left, ንብተራ ሬሚት italic tagline, CTA + badges low left, brown band footer with brown bee arc"
+    "v1: giant gold phone under copper pendant spotlight on dotted world-map wall (ChatGPT), exact Remit splash in code on the screen; headline መልካም/ዕለተ/ሰንበት! left, ንብተራ ሬሚት italic tagline, CTA + badges low left, brown band footer with brown bee arc",
+    "v2 (Bamlak): pendant lamp removed (ChatGPT, same chat; its re-render made the phone slimmer and the map smaller), download line brown, logos on white pills since the map now runs behind them"
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -2052,7 +2053,7 @@
   },
   "nibtera-remit-sunday": {
    "headline": "left stacked 3 lines brown/yellow/yellow + italic brown/yellow ንብተራ ሬሚት",
-   "subject": "giant gold phone right under pendant spotlight, Remit splash on screen",
+   "subject": "giant gold phone centre-right on world-map wall, no lamp, Remit splash on screen",
    "support": "download line + badges low left",
    "bg": "cream wall with dotted world map, warm floor",
    "footer": "full-width brown band, honey pieces, brown bee arc",
