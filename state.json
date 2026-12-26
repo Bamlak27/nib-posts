@@ -1420,7 +1420,7 @@
    "note": "v7: base is the FIRST draft photo (photo_remit_coffee_call.png); man must stay unchanged, no phone in his hand. v2-v6 scenes rejected."
   },
   "nibtera-remit-sunday": {
-   "status": "in_progress",
+   "status": "awaiting_review",
    "version": 1,
    "service": "NIBtera Remit (Sunday greeting)",
    "source": "source/nibtera-remit-sunday.html",
@@ -1431,7 +1431,19 @@
    "image_chat_url": "https://chatgpt.com/c/6b2f7690-6c50-83ea-90dd-784962d0f0cf",
    "feedback_log": [
     "v1: giant gold phone under copper pendant spotlight on dotted world-map wall (ChatGPT), exact Remit splash in code on the screen; headline መልካም/ዕለተ/ሰንበት! left, ንብተራ ሬሚት italic tagline, CTA + badges low left, brown band footer with brown bee arc"
-   ]
+   ],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBX14vqCzwpNs6fT",
+    "page_number": 16
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 336,
+    "file_size": 1724921,
+    "sent": "Canva export v1 (pro, 1654px) via export URL; download host blocked here"
+   }
   }
  },
  "standing_rules": [
