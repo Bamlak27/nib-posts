@@ -1447,10 +1447,10 @@
    }
   },
   "nibtera-remit-giantphone": {
-   "version": 1,
+   "version": 2,
    "status": "awaiting_review",
-   "source": "source/nibtera-remit-giantphone.html",
-   "file": "source/renders/nibtera-remit-giantphone.png",
+   "source": "source/nibtera-remit-giantphone2.html",
+   "file": "source/renders/nibtera-remit-giantphone2.png",
    "canva_page": {
     "design_id": "DAHeodMOT5w",
     "design_title": "NIB Graphics 2",
@@ -1465,11 +1465,12 @@
    ],
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 340,
-    "sent": "Canva export v1, 2.78 MB"
+    "message_id": 342,
+    "sent": "Canva export v2, 2.88 MB"
    },
    "feedback_log": [
-    "2026-12-26 v1 from Bamlak inspo (Awash Remit): two people two places, giant phone, USD-only trail, no flags"
+    "2026-12-26 v1 from Bamlak inspo (Awash Remit): two people two places, giant phone, USD-only trail, no flags",
+    "2026-12-26 v2 (Bamlak): snowy abroad side, comfy joggers + socks, full legs, lighter trail on her side, one-line download text, bar removed, icon lower"
    ]
   }
  },
