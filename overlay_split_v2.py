@@ -35,19 +35,19 @@ def band(mask,off,w,val):
 taper=(1-ts)**1.15                      # thick at the son's phone, trailing off at mum's
 ease=np.clip(ts/0.16,0,1)**0.8               # grows out of the phone instead of a blunt end
 tip=np.clip((1-ts)/0.012,0,1)
-wid=(2.5+62*taper**1.25)*(0.22+0.78*ease)
+wid=(3.5+45*taper**1.2)*(0.22+0.78*ease)
 zero=np.zeros_like(ts)
 band(body,zero,wid,(95+120*taper)*(0.4+0.6*tip))
 band(halo,zero,wid*1.6,(120+135*taper)*tip)
-band(core,zero,1.2+13*taper**1.3,(170+85*taper)*(0.4+0.6*tip))
+band(core,zero,2.4+9*taper**1.3,(215+40*taper)*(0.5+0.5*tip))
 # flowing strands that fan out on his side and merge before reaching her
-for amp,ph,freq,th in ((40,0.0,1.4,5.0),(-36,1.3,1.8,4.0),(26,2.6,2.4,2.8),(-18,4.0,3.0,2.0)):
+for amp,ph,freq,th in ((17,0.0,1.1,3.2),(-15,0.5,1.1,2.4)):
     off=amp*np.sin(np.pi*freq*ts+ph)*taper*ease
     band(core,off,0.6+th*taper,(110+120*taper)*tip)
 rng=np.random.default_rng(5)
-for t in rng.random(230)**1.7:
-    q=pt(t)[0]+rng.normal(0,3+17*(1-t),2)
-    cv2.circle(core,(int(q[0]*K),int(q[1]*K)),int(rng.integers(2,5)),int(rng.integers(90,225)),-1,cv2.LINE_AA)
+for t in rng.random(55)**1.7:
+    q=pt(t)[0]+rng.normal(0,3+9*(1-t),2)
+    cv2.circle(core,(int(q[0]*K),int(q[1]*K)),int(rng.integers(2,4)),int(rng.integers(90,225)),-1,cv2.LINE_AA)
 def screen(img,layers):
     lay=np.zeros((1254,1254,3),np.float32)
     for mk,sig,col,k in layers:
