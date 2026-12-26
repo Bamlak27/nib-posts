@@ -1445,6 +1445,32 @@
     "file_size": 1756439,
     "sent": "Canva export v2 (pro, 1654px) via export URL, reply to 336"
    }
+  },
+  "nibtera-remit-giantphone": {
+   "version": 1,
+   "status": "awaiting_review",
+   "source": "source/nibtera-remit-giantphone.html",
+   "file": "source/renders/nibtera-remit-giantphone.png",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBfShGTMdN193Pqw",
+    "page_number": 17,
+    "locator": "PBfShGTMdN193Pqw-LB2nnjtKcSzdDT4w"
+   },
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2f7d0c-0108-83ea-97b8-19d3270bc47d",
+   "models": [
+    "NIB Male Model 1",
+    "NIB Female Model 8 (darker tone, ref work/qrjuice/scene6.png)"
+   ],
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 340,
+    "sent": "Canva export v1, 2.78 MB"
+   },
+   "feedback_log": [
+    "2026-12-26 v1 from Bamlak inspo (Awash Remit): two people two places, giant phone, USD-only trail, no flags"
+   ]
   }
  },
  "standing_rules": [
@@ -2058,6 +2084,14 @@
    "bg": "cream wall with dotted world map, warm floor",
    "footer": "full-width brown band, honey pieces, brown bee arc",
    "logos": "plain NIB logo left, plain NIBtera Remit logo right"
+  },
+  "nibtera-remit-giantphone": {
+   "headline": "top-centre single line ንብተራ(brown) ሬሚት(yellow) + brown pill tagline under",
+   "subject": "Male Model 1 abroad left (NY golden hour), Female Model 8 in Addis right, giant gold phone centre with Remit splash, USD trail",
+   "support": "download line + badges low centre on brown scrim",
+   "bg": "full photo, two places blended",
+   "footer": "floating brown rounded pill, honey pieces",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
