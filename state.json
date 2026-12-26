@@ -1393,6 +1393,16 @@
     "message_id": 318,
     "sent": "Canva export v3, 2.09 MB (by Canva URL)"
    }
+  },
+  "nibtera-remit-split": {
+   "version": 1,
+   "file": "source/renders/nibtera-remit-split.png",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2f57a4-2214-83ea-988c-bd6fb05861e0"
+  },
+  "nibtera-remit-coffee-call": {
+   "version": 1,
+   "file": "source/renders/nibtera-remit-coffee-call.png",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2f582f-bec4-83e8-b651-bc2108daea64"
   }
  },
  "standing_rules": [
@@ -1982,6 +1992,22 @@
    "bg": "full photo, blurred Addis living room with skyline window",
    "footer": "cream card with brown border, brown pieces",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-remit-split": {
+   "headline": "top-right, right-aligned 2 brown lines + honey pill tagline under",
+   "subject": "diagonal split: man abroad (Male Model 2) in snowy city left, Elder Female 3 + Kid Female 1 on Addis balcony right, golden light ribbon phone to phone",
+   "support": "download line + badges low centre-left on brown scrim",
+   "bg": "full photo split scene",
+   "footer": "floating brown rounded pill, honey pieces",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
+  },
+  "nibtera-remit-coffee-call": {
+   "headline": "top-left stacked brown + honey, brown rounded 2-line ribbon under",
+   "subject": "Addis coffee ceremony, Elder Female 1 + Kid Model 2 on sofa toasting/waving at tablet video call of Male Model 1 abroad (snowy window)",
+   "support": "download line + badges low centre-left on brown scrim",
+   "bg": "full photo warm living room",
+   "footer": "full-width yellow band, brown pieces, yellow/brown bee arc",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
