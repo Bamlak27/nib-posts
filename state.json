@@ -1475,7 +1475,7 @@
   },
   "nibtera-tickets-vendor": {
    "version": 1,
-   "status": "in_progress",
+   "status": "awaiting_review",
    "headline": "ደንበኞችዎም ይደሰቱ፣ እርስዎም ይዘምኑ!",
    "source": "source/nibtera-tickets-vendor.html",
    "file": "source/renders/nibtera-tickets-vendor.png",
@@ -1493,7 +1493,19 @@
    ],
    "feedback_log": [
     "2026-12-26 v1 (Bamlak): NIBtera Tickets from the vendor's side, Female Model 2, phone with Tickets UI, tagline reused from a past post"
-   ]
+   ],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBvxGD9fK9p3Rgjc",
+    "page_number": 18,
+    "locator": "PBvxGD9fK9p3Rgjc-LBy07MPFNy43Wd07"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 343,
+    "sent": "Canva export v1, 3.13 MB"
+   }
   }
  },
  "standing_rules": [
