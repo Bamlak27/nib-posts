@@ -1472,6 +1472,28 @@
     "2026-12-26 v1 from Bamlak inspo (Awash Remit): two people two places, giant phone, USD-only trail, no flags",
     "2026-12-26 v2 (Bamlak): snowy abroad side, comfy joggers + socks, full legs, lighter trail on her side, one-line download text, bar removed, icon lower"
    ]
+  },
+  "nibtera-tickets-vendor": {
+   "version": 1,
+   "status": "in_progress",
+   "headline": "ደንበኞችዎም ይደሰቱ፣ እርስዎም ይዘምኑ!",
+   "source": "source/nibtera-tickets-vendor.html",
+   "file": "source/renders/nibtera-tickets-vendor.png",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2fb178-c234-83e8-97a6-3a5aedddf420",
+   "scene": "work/tickets/scene3.png (green screen) + work/tickets/comp.py",
+   "inspo": "https://www.pinterest.com/pin/1145955067715911400/",
+   "models": [
+    "NIB Female Model 2"
+   ],
+   "past_ticket_posts": [
+    "instagram.com/p/DddodaXFgwb (Sep 19)",
+    "instagram.com/p/DcsucapjVmP (Aug 31, tagline source)",
+    "instagram.com/p/Dbxf_P0DK4_ (Aug 8)",
+    "instagram.com/p/Da7amChjU6Y (Jul 18)"
+   ],
+   "feedback_log": [
+    "2026-12-26 v1 (Bamlak): NIBtera Tickets from the vendor's side, Female Model 2, phone with Tickets UI, tagline reused from a past post"
+   ]
   }
  },
  "standing_rules": [
@@ -2093,6 +2115,14 @@
    "bg": "full photo, two places blended",
    "footer": "floating brown rounded pill, honey pieces",
    "logos": "NIB white pill left, NIBtera Remit white pill right"
+  },
+  "nibtera-tickets-vendor": {
+   "headline": "bottom-left on the dark wooden counter: cream line, huge yellow word, yellow pill",
+   "subject": "Female Model 2 as box-office vendor right, holding phone to camera; happy queue behind the counter left",
+   "support": "one-line download text + badges low left",
+   "bg": "full photo, cinema/concert lobby with marquee-lit doors, shot from the seller's side",
+   "footer": "floating yellow pill, brown pieces, small yellow bee arc",
+   "logos": "NIB white pill left, NIBtera Tickets white pill right"
   }
  },
  "feedback_log": [
