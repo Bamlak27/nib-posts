@@ -1474,11 +1474,11 @@
    ]
   },
   "nibtera-tickets-vendor": {
-   "version": 2,
+   "version": 3,
    "status": "awaiting_review",
-   "headline": "ደንበኞችዎም ይደሰቱ፣ እርስዎም ይዘምኑ!",
-   "source": "source/nibtera-tickets-vendor2.html",
-   "file": "source/renders/nibtera-tickets-vendor2.png",
+   "headline": "ዝግጅትዎን ወደ 'NIBtera' ያምጡ፤ ታዳሚዎን ወደ ዝግጅትዎ ያቅርቡ!",
+   "source": "source/nibtera-tickets-vendor3.html",
+   "file": "source/renders/nibtera-tickets-vendor3.png",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2fb178-c234-83e8-97a6-3a5aedddf420",
    "scene": "work/tickets/scene4.png + prep4.py, comp.py, tickets_text.py",
    "inspo": "https://www.pinterest.com/pin/1145955067715911400/",
@@ -1493,7 +1493,8 @@
    ],
    "feedback_log": [
     "2026-12-26 v1 (Bamlak): NIBtera Tickets from the vendor's side, Female Model 2, phone with Tickets UI, tagline reused from a past post",
-    "2026-12-26 v2 (Bamlak): model stands naturally at hip-height desk (no longer cut at the ribs); nobody in the crowd shows a face, all turned to the posters (only official models may face camera); NIBtera Tickets on the three desk tickets in Amharic, logo and English"
+    "2026-12-26 v2 (Bamlak): model stands naturally at hip-height desk (no longer cut at the ribs); nobody in the crowd shows a face, all turned to the posters (only official models may face camera); NIBtera Tickets on the three desk tickets in Amharic, logo and English",
+    "2026-12-26 v3 (Bamlak): tagline changed to the new event-organiser line"
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -1504,8 +1505,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 344,
-    "sent": "Canva export v2, 2.91 MB"
+    "message_id": 345,
+    "sent": "Canva export v3, 2.90 MB"
    }
   }
  },
