@@ -1421,7 +1421,7 @@
   },
   "nibtera-remit-sunday": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Remit (Sunday greeting)",
    "source": "source/nibtera-remit-sunday.html",
    "render": "source/renders/nibtera-remit-sunday.png",
@@ -1441,8 +1441,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 337,
-    "file_size": 1756439,
+    "message_id": 341,
+    "file_size": 1758309,
     "sent": "Canva export v2 (pro, 1654px) via export URL, reply to 336"
    }
   },
