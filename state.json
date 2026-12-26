@@ -1407,7 +1407,7 @@
    "status": "sent"
   },
   "nibtera-remit-coffee-call": {
-   "version": 5,
+   "version": 6,
    "file": "source/renders/nibtera-remit-coffee-call.png",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2f582f-bec4-83e8-b651-bc2108daea64",
    "canva_page": {
@@ -1415,7 +1415,7 @@
     "page_id": "PBMhXSW8yQZJR3N7",
     "page_number": 15
    },
-   "telegram_message_id": 330,
+   "telegram_message_id": 334,
    "status": "sent"
   }
  },
