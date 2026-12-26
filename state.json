@@ -1475,7 +1475,7 @@
   },
   "nibtera-tickets-vendor": {
    "version": 2,
-   "status": "in_progress",
+   "status": "awaiting_review",
    "headline": "ደንበኞችዎም ይደሰቱ፣ እርስዎም ይዘምኑ!",
    "source": "source/nibtera-tickets-vendor2.html",
    "file": "source/renders/nibtera-tickets-vendor2.png",
@@ -1504,8 +1504,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 343,
-    "sent": "Canva export v1, 3.13 MB"
+    "message_id": 344,
+    "sent": "Canva export v2, 2.91 MB"
    }
   }
  },
