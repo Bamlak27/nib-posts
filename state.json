@@ -1395,7 +1395,7 @@
    }
   },
   "nibtera-remit-split": {
-   "version": 3,
+   "version": 4,
    "file": "source/renders/nibtera-remit-split.png",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b2f57a4-2214-83ea-988c-bd6fb05861e0",
    "canva_page": {
@@ -1403,7 +1403,7 @@
     "page_id": "PBNz1xNs7FlSnRrb",
     "page_number": 14
    },
-   "telegram_message_id": 332,
+   "telegram_message_id": 333,
    "status": "sent"
   },
   "nibtera-remit-coffee-call": {
