@@ -1553,6 +1553,24 @@
     "v1 (Bamlak Dec 28): merchant in a natural environment, off-brand attire at his request (plum shirt, grey apron): honey seller at an outdoor stone table in the Ethiopian highlands; exact stand art overlaid",
     "v2 (Bamlak Dec 28): background changed to a honey shop; stone table became a wooden counter; ChatGPT edit in original chat"
    ]
+  },
+  "nibtera-remit-windows": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit",
+   "headline": "ልባዊ ፍቅርዎን / በንብተራ ሬሚት!",
+   "source": "source/nibtera-remit-windows.html",
+   "file": "source/renders/nibtera-remit-windows.png",
+   "models": [
+    "NIB Male Model 2",
+    "NIB Female Model 1"
+   ],
+   "service_source": "Bamlak (Dec 28): Remit design like the earlier ones, different visual, same message",
+   "inspo": "https://www.pinterest.com/pin/927389748294535528/",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3209ee-6bbc-83e8-9385-34683e4ae358",
+   "note": "people + windows are ChatGPT image 1 untouched (its zoom-out re-render changed her face); wall lightened/extended in code (work/remitwin/a,b,c,d.py)",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2190,6 +2208,14 @@
    "bg": "honey shop interior, shelves of jars left, plain cream wall right",
    "footer": "cream rounded card, brown pieces, brown bee line",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-remit-windows": {
+   "headline": "lower-left 2 stacked brown lines, honey pill under",
+   "subject": "two open windows on a wall, diagonal: Male Model 2 upper-left (snowy city) hands dollar bills to Female Model 1 lower-right (Addis), Remit received screen on her phone",
+   "support": "one-line brown download text + badges low left",
+   "bg": "cream plaster wall with honey world-map relief",
+   "footer": "full-width yellow band, brown pieces, small brown bee arc",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
