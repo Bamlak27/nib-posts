@@ -1,7 +1,7 @@
 import cv2,numpy as np,glob
-D='/tmp/claude-tool-results/5777d5c2-a6d8-5092-9ba0-d33531837972/mcp-claude-in-chrome-blob-1798440564'
+D='/tmp/claude-tool-results/5777d5c2-a6d8-5092-9ba0-d33531837972/mcp-claude-in-chrome-blob-1798441389'
 f=lambda k:cv2.imread(glob.glob(D+'*'+k+'*.png')[0])
-a,b,c,d=f('gnlozt'),f('ngthy8'),f('zcoytn'),f('37owny')
+a,b,c,d=f('eei04c'),f('inru4k'),f('756hdu'),f('j4a4ws')
 sc=np.vstack([np.hstack([a,b]),np.hstack([d,c])]);print(sc.shape);cv2.imwrite('scene.png',sc)
 ins=cv2.imread('insert.png')
 x0,y0,x1,y1=640,690,900,1060
@@ -14,7 +14,7 @@ m=cv2.BFMatcher().knnMatch(d1,d2,k=2);g=[p for p,q in m if p.distance<0.75*q.dis
 p1=np.float32([k1[p.queryIdx].pt for p in g])*2;p2=np.float32([k2[p.trainIdx].pt for p in g])/2+np.float32([x0,y0])
 H,mask=cv2.findHomography(p1,p2,cv2.RANSAC,1.5);print(len(g),mask.sum())
 print(cv2.perspectiveTransform(np.float32([[[0,0],[744,0],[744,1034],[0,1034]]]),H)[0]);np.save('H.npy',H)
-# skin tone check
+raise SystemExit
 def tone(im,box):
     x,y,X,Y=box;p=im[y:Y,x:X].reshape(-1,3).astype(np.float32)[None];return np.median(cv2.cvtColor(p/255,cv2.COLOR_BGR2LAB)[0],0)
 t=cv2.imread('f2top.png');cv2.imwrite('/tmp/fc.png',np.hstack([cv2.resize(t[100:760,320:980],(600,600)),cv2.resize(sc[230:530,220:520],(600,600))]))
