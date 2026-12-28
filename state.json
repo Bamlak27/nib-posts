@@ -1508,6 +1508,24 @@
     "message_id": 345,
     "sent": "Canva export v3, 2.90 MB"
    }
+  },
+  "nibtera-monday-market": {
+   "version": 1,
+   "status": "awaiting_review",
+   "file": "source/renders/nibtera-monday-market.png",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBTlM8BlZrHpbSJF",
+    "page_number": 19
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 346,
+    "file_size": 3235179,
+    "sent": "Canva export v1 via export URL"
+   },
+   "note": "Outside design (Monday greeting): ETH QR stand composited beside the merchant; stand QR is not scannable."
   }
  },
  "standing_rules": [
