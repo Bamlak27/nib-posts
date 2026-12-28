@@ -1526,6 +1526,32 @@
     "sent": "Canva export v1 via export URL"
    },
    "note": "Outside design (Monday greeting): ETH QR stand composited beside the merchant; stand QR is not scannable."
+  },
+  "nibtera-qr-honey": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera QR",
+   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-honey.html",
+   "image": "source/renders/nibtera-qr-honey.png",
+   "size": 1654,
+   "model": "NIB Female Model 2",
+   "inspo": "https://www.pinterest.com/pin/625789310769182705/",
+   "image_tool": "ChatGPT (NIB Visuals, 6 High)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b320540-78cc-83ea-a015-f1b7aff9ab8d",
+   "claude_chat": "Dec 28 2026, QR design with Female Model 2 outdoors",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBd9dKVTK3Tg2kGT",
+    "page_number": 20,
+    "image_locator": "PBd9dKVTK3Tg2kGT-LBxkwFBBHqLT90bP"
+   },
+   "telegram_message_id": 347,
+   "telegram_file_size": 3273422,
+   "file_note": "Telegram got the Canva pro export by URL (export host blocked in the sandbox); repo holds the 1654 render",
+   "feedback_log": [
+    "v1 (Bamlak Dec 28): merchant in a natural environment, off-brand attire at his request (plum shirt, grey apron): honey seller at an outdoor stone table in the Ethiopian highlands; exact stand art overlaid"
+   ]
   }
  },
  "standing_rules": [
@@ -2155,6 +2181,14 @@
    "bg": "full photo, cinema/concert lobby with marquee-lit doors, shot from the seller's side",
    "footer": "floating yellow pill, brown pieces, small yellow bee arc",
    "logos": "NIB white pill left, NIBtera Tickets white pill right"
+  },
+  "nibtera-qr-honey": {
+   "headline": "upper-right, left-aligned 2 brown lines + honey QR on open sky, honey 5% pill stepped right under it",
+   "subject": "Female Model 2 seated left behind outdoor stone table holding a honey jar, QR stand centre-right",
+   "support": "none (QR first draft rule)",
+   "bg": "full photo, misty green Ethiopian highlands",
+   "footer": "cream rounded card, brown pieces, brown bee line",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
