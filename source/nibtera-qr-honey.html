@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#fff6ed}
+.bg{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.22);display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.22);display:flex;align-items:center}.pill img{height:68px;display:block}
+h1{position:absolute;left:622px;top:160px;word-spacing:-22px;font-family:NokiaB;font-weight:400;font-size:138px;line-height:1.06;color:#81481d;-webkit-text-stroke:5px #81481d;white-space:nowrap}
+h1 .y{color:#fdb913;-webkit-text-stroke:5px #fdb913;text-shadow:3px 4px 0 #81481d}
+.rib{position:absolute;left:752px;top:486px;display:flex;align-items:center;background:#fdb913;color:#81481d;font-family:NokiaB;font-size:48px;line-height:1;-webkit-text-stroke:1.2px #81481d;padding:4px 36px 9px 34px;border-radius:999px;box-shadow:0 8px 22px rgba(60,30,8,.28);white-space:nowrap}.rib .big{font-size:76px;-webkit-text-stroke:2px #81481d;line-height:1}
+.foot{position:absolute;left:34px;width:1186px;bottom:22px;height:104px;border-radius:26px;background:#fff6ed;box-shadow:0 10px 26px rgba(30,14,4,.3)}
+.foot img{position:absolute;display:block}</style>
+<img class="bg" src="photo_qr_honey.png">
+<div class="lg"><img src="logo3.png"></div>
+<div class="pill"><img src="nt_qr.png"></div>
+<h1>በንብ <span class="y">'QR'</span><br>ያገበያዩ!</h1>
+<div class="rib"><span>የ</span><span class="big">5%</span><span style="margin-left:18px">ጉርሻ ያግኙ!</span></div>
+<div class="foot" id="ft"></div>
+<script>
+const F=document.getElementById('ft'),W=1186,H=104,m=37;
+const it=[['b_soc',1776/580,66],['b_qr',1972/609,58],['b_hot',1873/503,52],['b_sig',1352/761,96]];
+const ws=it.map(i=>i[1]*i[2]),gap=(W-2*m-ws.reduce((a,b)=>a+b,0))/3;let x=m;
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${x}px;height:${i[2]}px;width:${ws[k]}px;top:${k==3?H-i[2]-7:(H-i[2])/2}px`;F.appendChild(e);x+=ws[k]+gap});
+</script>
