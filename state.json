@@ -1637,6 +1637,32 @@
     "message_id": 351,
     "sent": "Canva export v1 (pro), 2.54 MB"
    }
+  },
+  "nibtera-qr-leather": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera QR",
+   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-leather.html",
+   "image": "source/renders/nibtera-qr-leather.png",
+   "size": 1654,
+   "model": "NIB Female Model 6",
+   "inspo": "Pinterest search 'leather shop owner behind counter portrait', first pin (vudileather.com, maker behind wide counter)",
+   "image_tool": "ChatGPT (NIB Visuals, 6 High)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3366f7-5ca0-83ea-8948-74c173d8b7ad",
+   "claude_chat": "Dec 29 2026, QR design with Female Model 6",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBB4X4kxydhm8kRT",
+    "page_number": 24,
+    "image_locator": "PBB4X4kxydhm8kRT-LBjxTtw45XQqjJCR"
+   },
+   "telegram_message_id": 352,
+   "telegram_file_size": 2877327,
+   "file_note": "Telegram got the Canva pro export by URL; repo holds the 1654 render",
+   "feedback_log": [
+    "v1 (Bamlak Dec 29): merchant view, leather goods shop, off-brand attire (dusty-rose hijab, navy top, cream apron), three-section footer, exact stand art overlaid"
+   ]
   }
  },
  "standing_rules": [
@@ -2297,6 +2323,14 @@
    "bg": "full photo, empty Addis cafe, jebena left, street window right",
    "footer": "floating brown pill with yellow follow-us cap",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-qr-leather": {
+   "headline": "single centred line on the counter front below the scene, brown + honey QR, brown 5% pill under",
+   "subject": "Female Model 6 behind a wide counter, centre-left, open palm to small QR stand right",
+   "support": "none (QR first draft rule)",
+   "bg": "leather goods shop, cream walls, blurred shelves",
+   "footer": "floating yellow pill, three sections, brown bee arc",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
