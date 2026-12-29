@@ -1,0 +1,21 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="remit2_common.css"><style>
+.scene{left:0;top:-44px;width:1254px;height:1254px}
+.scrim{left:0;top:0;width:1254px;height:1254px;background:linear-gradient(180deg,rgba(58,26,6,0) 65%,rgba(58,26,6,.66) 75%,rgba(58,26,6,.86) 82%,rgba(58,26,6,.92) 100%)}
+.h{left:0;width:1254px;text-align:center;font-family:NokiaB;line-height:1;white-space:nowrap}
+.h1{top:920px;font-size:100px;color:#fff6ed;-webkit-text-stroke:3px #fff6ed;text-shadow:0 6px 18px rgba(40,16,0,.55)}
+.h1 span{color:#fdb913;-webkit-text-stroke:3px #fdb913}
+.tw{left:0;width:1254px;top:1042px;text-align:center}
+.tg{display:inline-block;background:#fdb913;border-radius:999px;padding:13px 40px 9px;font-family:NokiaB;color:#81481d;font-size:43px;line-height:1.1;-webkit-text-stroke:1.1px #81481d;white-space:nowrap}
+.ft{left:0;right:0;bottom:0;height:108px;background:#81481d}.ft>*{position:absolute}
+</style>
+<img class="scene" src="photo_elite_boutique.png"><div class="scrim"></div>
+<div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo.png"></div>
+<div class="h h1">ንብ ወርልድ ኢሊት <span>ዴቢት ካርድ</span></div>
+<div class="tw"><div class="tg">ምቾትን በልዩነት የሚያገኙበት!</div></div>
+<div class="ft" id="ft"></div>
+<script>
+const F=document.getElementById('ft'),W=1254,H=108,M=62;
+const it=[['c_soc',1776/580,66],['c_qr',1972/609,60],['c_hot',1873/503,56],['c_sig',1352/761,150]];
+const ws=it.map(i=>i[1]*i[2]),gap=(W-2*M-ws.reduce((a,b)=>a+b,0))/3;let x=M;
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${x}px;height:${i[2]}px;width:${ws[k]}px;top:${k==3?H-i[2]-14:(H-i[2])/2}px`;F.appendChild(e);x+=ws[k]+gap});
+</script>
