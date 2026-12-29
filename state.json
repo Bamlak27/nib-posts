@@ -1699,8 +1699,8 @@
    }
   },
   "nib-gena": {
-   "status": "awaiting_review",
-   "version": 2,
+   "status": "in_design",
+   "version": 3,
    "service": "Ethiopian Christmas (Gena) greeting + NIBtera Online",
    "headline": "መልካም / የገና በዓል / ይሁንላችሁ!",
    "source": "source/nib-gena.html",
@@ -1713,9 +1713,10 @@
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b336b4b-43e0-83e8-bf13-e2170c29087c",
    "claude_chat": "Dec 29 2026, Ethiopian Christmas holiday post",
    "font": "Nokia (መልካም, ይሁንላችሁ!) white + AZ Alkmar (የገና በዓል) honey, tilted -4deg",
-   "note": "Homepage UI overlaid in code (work/gena/build2.py). No year on the design.",
+   "note": "Homepage UI overlaid in code (work/gena/build3.py). No year on the design.",
    "feedback_log": [
-    "v2 (Bamlak Dec 29): standing and about to play, normal hands, lived-in hat, all sticks same colour, players scattered in action, new tagline in Nokia + AZ; keep natural environment and Sony 30mm look"
+    "v2 (Bamlak Dec 29): standing and about to play, normal hands, lived-in hat, all sticks same colour, players scattered in action, new tagline in Nokia + AZ; keep natural environment and Sony 30mm look",
+    "v3 (Bamlak Dec 29): man upright, off to the side, distracted by phone with stick hanging; players closer and playing the ball in the middle; hat softer/more lived in; keep natural look, tagline, phone"
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -2409,8 +2410,8 @@
    "logos": "NIB white pill left, NIBtera Remit white pill right"
   },
   "nib-gena": {
-   "headline": "mid-left 3 stacked staggered lines tilted -4deg, white Nokia + large honey AZ",
-   "subject": "standing player from behind, right, bent toward the ball with stick, phone raised; four players scattered in action at the top, no faces",
+   "headline": "lower-left 3 stacked staggered lines tilted -4deg, white Nokia + large honey AZ",
+   "subject": "man standing upright from behind, right, looking at phone, stick at his side; four players fighting for the ball upper left/middle, no faces",
    "support": "small one-line yellow download text over badges, low left",
    "bg": "full photo, rural Addis dry mud and grass",
    "footer": "full-width cream band, brown pieces, bee arc inside the band",

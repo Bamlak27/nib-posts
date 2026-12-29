@@ -1,6 +1,6 @@
 import cv2,numpy as np,glob
 D='/tmp/claude-tool-results/7199812c-2f65-5ace-9f74-a04ca4a4676a/'
-ids="xsbp38 y90e4g 5auo2f 6705ph fl7sib gdm8n7 j29dgw ft62bx 77ae0m brf7bm 357sbp lrm8x4 m0wn9w cn4ft8 es7hwe a1s4bh n5dy0b uacvzn".split()
+ids="fxm3nt 5u3ljt on1opz p18dvv i64qo3 65fpk2 h4vzvf 26d50r txgliu 4tv7cj netyh7 hzohg7 ennt4w iuo778 x6mtid q013jz ga4jb1 bpjrjt".split()
 T=[cv2.imread(glob.glob(D+f'*-{i}-*')[0]) for i in ids]
 print([t.shape[:2] for t in T])
 base=[(0,0),(960,0),(0,455),(960,455),(1554,0),(1554,455)]
@@ -16,5 +16,5 @@ for k,(x,y) in enumerate(exp):
 bad=(w<=0);print('gaps rows',np.unique(np.nonzero(bad[:S,:2490])[0])[:20],'cols',np.unique(np.nonzero(bad[:2490,:S])[1])[:20])
 im=(acc/np.maximum(w,1e-6)[...,None]).clip(0,255).astype(np.uint8)
 im=cv2.inpaint(im,bad.astype(np.uint8),2,cv2.INPAINT_TELEA) if bad[:2500,:2500].sum()<9000 else im
-im=im[:2500,:2500];cv2.imwrite('gena2_raw.png',im)
+im=im[:2500,:2500];cv2.imwrite('gena3_raw.png',im)
 cv2.imwrite('/tmp/v.jpg',cv2.resize(im,(1254,1254),interpolation=cv2.INTER_AREA));cv2.imwrite('/tmp/ph.png',im[760:1140,1280:1640])
