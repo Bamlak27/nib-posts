@@ -1760,9 +1760,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 359,
-    "file_size": 3063333,
-    "sent": "Canva export v1 (pro, 1654px) via export URL"
+    "message_id": 361,
+    "file_size": 1270700
    },
    "v2_changes": "Bamlak: centre is only NIB disc + crossed sticks; removed wheat, sefed, fendisha, tibeb strip, lights; footer restyled like the fraud-warning post. Built in code (work/genabonus/build_clean.py), no new image generation."
   }
