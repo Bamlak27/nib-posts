@@ -1590,13 +1590,13 @@
   },
   "nib-elite-boutique": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIB World Elite Debit Card",
    "headline": "ንብ ወርልድ ኢሊት ዴቢት ካርድ / ምቾትን በልዩነት የሚያገኙበት!",
    "source": "source/nib-elite-boutique.html",
    "image": "source/renders/nib-elite-boutique.png",
-   "card_script": "work/eliteshop/comp_card.py",
-   "model": "NIB Female Model 7",
+   "card_script": "work/eliteshop/comp_card_v2.py",
+   "model": "NIB Female Model 1",
    "hand_reference": "Project files: Pretty woman hand (back and Inside)",
    "inspo": "https://www.pinterest.com/pin/957577939540857827/",
    "image_tool": "ChatGPT (NIB Visuals, 6 High)",
@@ -1609,11 +1609,16 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 350,
-    "file_size": 2205890,
-    "sent": "Canva export v1 via export URL"
+    "message_id": 360,
+    "reply_to": 350,
+    "file_size": 2326852,
+    "sent": "Canva export v2 (pro, 1654px) via export URL"
    },
-   "note": "Bamlak fixed: card-holding hand must show all five digits."
+   "grip_reference": "https://i.pinimg.com/736x/5e/95/04/5e950481fe14dd032d6be4f39386dcc3.jpg",
+   "note": "Card-holding hand must show all five digits.",
+   "feedback_log": [
+    "v2 (Bamlak Dec 29): Female Model 7 replaced by Female Model 1; natural card grip (fingertips on top edge, thumb on bottom edge, palm behind); everything else kept; edited in the original ChatGPT chat"
+   ]
   },
   "nib-caution-cafe": {
    "version": 1,
@@ -2407,7 +2412,7 @@
   },
   "nib-elite-boutique": {
    "headline": "bottom single line, white + honey on brown scrim",
-   "subject": "Female Model 7 reaching card toward camera, bags right",
+   "subject": "Female Model 1 reaching card toward camera, bags right",
    "support": "none",
    "bg": "full photo luxury boutique",
    "footer": "full-width brown band"
