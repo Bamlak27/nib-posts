@@ -1696,22 +1696,24 @@
    }
   },
   "nib-gena": {
-   "status": "awaiting_review",
-   "version": 1,
+   "status": "in_design",
+   "version": 2,
    "service": "Ethiopian Christmas (Gena) greeting + NIBtera Online",
-   "headline": "መልካም / ገና",
+   "headline": "መልካም / የገና በዓል / ይሁንላችሁ!",
    "source": "source/nib-gena.html",
    "file": "source/renders/nib-gena.png",
    "models": [
     "NIB Male Model (back view supplied by Bamlak, Dec 29)"
    ],
    "inspo": "Bamlak supplied: NIBtera Saving Fayda couch post (camera angle) + Gena illustration (attire, lettering)",
-   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 3 in chat",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), last image in chat",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b336b4b-43e0-83e8-bf13-e2170c29087c",
    "claude_chat": "Dec 29 2026, Ethiopian Christmas holiday post",
-   "font": "Abba Garima (source/AbbaGarima.ttf); fallback if disliked: NokiaB",
-   "note": "Homepage UI overlaid in code (work/gena/build.py). No year on the design.",
-   "feedback_log": [],
+   "font": "Nokia (መልካም, ይሁንላችሁ!) white + AZ Alkmar (የገና በዓል) honey, tilted -4deg",
+   "note": "Homepage UI overlaid in code (work/gena/build2.py). No year on the design.",
+   "feedback_log": [
+    "v2 (Bamlak Dec 29): standing and about to play, normal hands, lived-in hat, all sticks same colour, players scattered in action, new tagline in Nokia + AZ; keep natural environment and Sony 30mm look"
+   ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
     "design_title": "NIB Graphics 2",
@@ -2403,9 +2405,9 @@
    "logos": "NIB white pill left, NIBtera Remit white pill right"
   },
   "nib-gena": {
-   "headline": "mid-left 2 stacked lines, white + honey, Abba Garima manuscript lettering, wrapped around the stick",
-   "subject": "over-the-shoulder seated man right, phone + Gena stick, ball lower left, friends chest-down top left",
-   "support": "one-line yellow download text + badges right, above footer",
+   "headline": "mid-left 3 stacked staggered lines tilted -4deg, white Nokia + large honey AZ",
+   "subject": "standing player from behind, right, bent toward the ball with stick, phone raised; four players scattered in action at the top, no faces",
+   "support": "small one-line yellow download text over badges, low left",
    "bg": "full photo, rural Addis dry mud and grass",
    "footer": "full-width cream band, brown pieces, bee arc inside the band",
    "logos": "NIB white pill left, NIBtera Online white pill right"
