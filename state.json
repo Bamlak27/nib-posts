@@ -1611,6 +1611,20 @@
     "sent": "Canva export v1 via export URL"
    },
    "note": "Bamlak fixed: card-holding hand must show all five digits."
+  },
+  "nib-caution-cafe": {
+   "version": 1,
+   "status": "awaiting_review",
+   "source": "source/nib-caution-cafe.html",
+   "file": "source/renders/nib-caution-cafe.png",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3365cd-c5f0-83ea-958c-613bae8ef1af",
+   "models": [
+    "NIB Male Model 1"
+   ],
+   "copy_source": "Miro caution sticky 3458764673113012644",
+   "feedback_log": [
+    "2026-12-29 v1 from Bamlak inspo (thief/iPhone alert): Male Model 1, no hood, empty Addis cafe, brand-colour danger sign on phone; no download line/badges on a caution post"
+   ]
   }
  },
  "standing_rules": [
@@ -2263,6 +2277,14 @@
    "support": "none",
    "bg": "full photo luxury boutique",
    "footer": "full-width brown band"
+  },
+  "nib-caution-cafe": {
+   "headline": "upper-left 2 stacked lines, cream + big honey, honey pill under",
+   "subject": "Male Model 1 shocked, right, holding gold phone with danger sign to camera centre",
+   "support": "9698 report line above footer, no badges",
+   "bg": "full photo, empty Addis cafe, jebena left, street window right",
+   "footer": "floating brown pill with yellow follow-us cap",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
