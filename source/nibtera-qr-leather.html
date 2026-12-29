@@ -1,0 +1,25 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#e3d2ba}
+.bg{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.26);display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.26);display:flex;align-items:center}.pill img{height:68px;display:block}
+h1{position:absolute;left:0;width:1254px;top:926px;text-align:center;font-family:NokiaB;font-weight:400;font-size:120px;line-height:1;color:#81481d;-webkit-text-stroke:5px #81481d;white-space:nowrap}
+h1 span{margin-right:32px}h1 span:last-child{margin:0}h1 .y{color:#fdb913;-webkit-text-stroke:5px #fdb913;text-shadow:3px 4px 0 #81481d}
+.rib{position:absolute;left:50%;transform:translateX(-50%);top:1061px;display:flex;align-items:center;background:#81481d;color:#fff;font-family:NokiaB;font-size:40px;line-height:1;-webkit-text-stroke:1px #fff;padding:1px 34px 6px 32px;border-radius:999px;box-shadow:0 6px 16px rgba(60,30,8,.24);white-space:nowrap}.rib .big{font-size:60px;color:#fdb913;-webkit-text-stroke:1.6px #fdb913;line-height:1}
+.foot{position:absolute;left:38px;width:1178px;bottom:14px;height:92px;border-radius:999px;background:#fdb913;box-shadow:0 8px 22px rgba(40,18,4,.26)}
+.foot img{position:absolute;display:block}</style>
+<img class="bg" src="photo_qr_leather.png">
+<div class="lg"><img src="logo3.png"></div>
+<div class="pill"><img src="nt_qr.png"></div>
+<h1><span>በንብ</span><span class="y">'QR'</span><span>ያገበያዩ!</span></h1>
+<div class="rib"><span>የ</span><span class="big">5%</span><span style="margin-left:16px">ጉርሻ ያግኙ!</span></div>
+<div class="foot" id="ft"></div>
+<script>
+const F=document.getElementById('ft'),W=1178,H=92;
+// three sections: hotline dead centre, the other two at equal margins from the ends
+const it=[['b_soc',1776/580,66],['b_hot',1873/503,56],['b_sig',1352/761,132]];
+const ws=it.map(i=>i[1]*i[2]),M2=64,xs=[M2,(W-ws[1])/2,W-M2-ws[2]];
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${xs[k]}px;height:${i[2]}px;width:${ws[k]}px;top:${k==2?H-i[2]-11:(H-i[2])/2}px`;F.appendChild(e)});
+</script>
