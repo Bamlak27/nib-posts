@@ -1694,6 +1694,24 @@
     "file_size": 2638923,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
    }
+  },
+  "nib-gena": {
+   "status": "in_design",
+   "version": 1,
+   "service": "Ethiopian Christmas (Gena) greeting + NIBtera Online",
+   "headline": "መልካም / ገና",
+   "source": "source/nib-gena.html",
+   "file": "source/renders/nib-gena.png",
+   "models": [
+    "NIB Male Model (back view supplied by Bamlak, Dec 29)"
+   ],
+   "inspo": "Bamlak supplied: NIBtera Saving Fayda couch post (camera angle) + Gena illustration (attire, lettering)",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 3 in chat",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b336b4b-43e0-83e8-bf13-e2170c29087c",
+   "claude_chat": "Dec 29 2026, Ethiopian Christmas holiday post",
+   "font": "Abba Garima (source/AbbaGarima.ttf); fallback if disliked: NokiaB",
+   "note": "Homepage UI overlaid in code (work/gena/build.py). No year on the design.",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2370,6 +2388,14 @@
    "bg": "cream sky with faint honeycomb, two mini skylines",
    "footer": "cream rounded card, brown pieces, brown bee arc",
    "logos": "NIB white pill left, NIBtera Remit white pill right"
+  },
+  "nib-gena": {
+   "headline": "mid-left 2 stacked lines, white + honey, Abba Garima manuscript lettering, wrapped around the stick",
+   "subject": "over-the-shoulder seated man right, phone + Gena stick, ball lower left, friends chest-down top left",
+   "support": "one-line yellow download text + badges right, above footer",
+   "bg": "full photo, rural Addis dry mud and grass",
+   "footer": "full-width cream band, brown pieces, bee arc inside the band",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
