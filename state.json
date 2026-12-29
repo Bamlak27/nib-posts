@@ -1663,6 +1663,24 @@
    "feedback_log": [
     "v1 (Bamlak Dec 29): merchant view, leather goods shop, off-brand attire (dusty-rose hijab, navy top, cream apron), three-section footer, exact stand art overlaid"
    ]
+  },
+  "nibtera-remit-globe": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit",
+   "headline": "ልባዊ ፍቅርዎን / በንብተራ ሬሚት!",
+   "source": "source/nibtera-remit-globe.html",
+   "file": "source/renders/nibtera-remit-globe.png",
+   "models": [
+    "NIB Female Model 4 (abroad, sender)",
+    "NIB Male Model 1 (Addis, receiver)"
+   ],
+   "service_source": "Bamlak (Dec 29): new Remit design, send-money-home message, must not repeat earlier designs or images",
+   "inspo": "https://www.pinterest.com/pin/870954015452432747/",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3367f8-6ee0-83ea-867c-4665040dd4f6",
+   "note": "image 2 in the chat (skin tones deepened to match the model photos); Remit splash overlaid in code (work/remitglobe/build.py)",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2331,6 +2349,14 @@
    "bg": "leather goods shop, cream walls, blurred shelves",
    "footer": "floating yellow pill, three sections, brown bee arc",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-remit-globe": {
+   "headline": "lower-centre single line on the globe, brown + white, brown pill with yellow text under",
+   "subject": "giant honey globe horizon; Female Model 4 left (snowy New York) sends dollar-bill paper planes from her phone, Male Model 1 right (Addis) catches them",
+   "support": "2-line brown download text + badges centred low",
+   "bg": "cream sky with faint honeycomb, two mini skylines",
+   "footer": "floating brown rounded pill on honey, honey pieces, brown bee arc",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
