@@ -8,40 +8,29 @@ body{background:#81481d}
 .pill{display:inline-block;font-family:NokiaB;font-size:44px;line-height:1;white-space:nowrap;color:#81481d;-webkit-text-stroke:1px #81481d;background:#fdb913;border-radius:999px;padding:11px 34px 13px;box-shadow:0 8px 20px rgba(50,22,4,.35)}
 .arc{left:0;top:0}
 .hx{width:162px;filter:drop-shadow(0 10px 12px rgba(40,16,2,.55))}
-.ft{left:0;right:0;bottom:0;height:124px;background:#fdb913}
+.ft{left:0;right:0;top:1138px;height:88px;background:#fdb913;border-top:3px solid #ffdc6f;border-bottom:3px solid #ffdc6f;box-shadow:0 0 0 3px #5d3104,0 -6px 16px rgba(45,18,0,.25)}
 .ft img{position:absolute;display:block}
-.tb{left:0;bottom:124px;display:block}
+.blob{position:absolute;left:0;top:0;width:302px;height:82px;border-radius:0 41px 41px 0;background:linear-gradient(#8a4c1e 25%,#4f2805);box-shadow:3px 0 0 #e9a50c}
+.bee{right:50px;top:1086px;width:150px;filter:brightness(0) invert(1)}
 </style>
-<img class="scene" src="photo_genabonus.png">
-<svg class="arc" width="1254" height="1254" id="arc"></svg>
+<img class="scene" src="photo_genabonus2.png">
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo.png"></div>
 <div class="hd h1">ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ</div>
 <div class="hd h2">እስከ<span style="margin-left:-11px"> 10%</span> ጉርሻ</div>
 <div class="pw"><span class="pill">ጨምረን በክብር እንሸኝዎታል!</span></div>
 <div id="hexes" style="left:0;top:0"></div>
-<svg class="tb" width="1254" height="24" id="tb"></svg>
-<div class="ft" id="ft"></div>
+<img class="bee" src="sig_arc_yellow.png">
+<div class="ft" id="ft"><div class="blob"></div></div>
 <script>
-// partner tiles on one garland of small lights per side
+// partner tiles
 const H=[['kacha',168,476],['dahabshiil',143,728],['western',168,980],['swift',1086,434],['moneygram',1111,624],['ria',1111,814],['mastercard',1086,1004]];
 const hx=document.getElementById('hexes');
 H.forEach(([k,x,y])=>{const e=new Image();e.className='hx';e.src='gb_'+k+'.png';e.style.cssText=`position:absolute;left:${x-81}px;top:${y-73}px`;hx.appendChild(e)});
-const S='http://www.w3.org/2000/svg',A=document.getElementById('arc');
-A.innerHTML='<defs><radialGradient id="g"><stop offset="0" stop-color="#ffe9a8"/><stop offset=".3" stop-color="#fdb913" stop-opacity=".75"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs>';
-function garland(d){const p=document.createElementNS(S,'path');p.setAttribute('d',d);p.setAttribute('fill','none');p.setAttribute('stroke','#fdb913');p.setAttribute('stroke-opacity','.55');p.setAttribute('stroke-width','2');A.appendChild(p);
- const L=p.getTotalLength(),n=Math.round(L/27);for(let i=0;i<=n;i++){const q=p.getPointAtLength(L*i/n);A.insertAdjacentHTML('beforeend',`<circle cx="${q.x}" cy="${q.y}" r="12" fill="url(#g)"/><circle cx="${q.x}" cy="${q.y}" r="3.6" fill="#ffefc2"/>`)}}
-garland('M330 380 C240 386 182 420 168 476 C150 560 143 645 143 728 C143 811 150 896 168 980');
-garland('M924 380 C1010 380 1070 394 1086 434 C1103 500 1111 560 1111 624 L1111 814 C1111 880 1103 940 1086 1004');
-// tibeb woven border
-const T=document.getElementById('tb');let t='<rect width="1254" height="24" fill="#5f3212"/><rect y="0" width="1254" height="3" fill="#fdb913"/>';
-t=t.replace('#5f3212','#81481d');
-for(let x=0;x<1254;x+=33){t+=`<path d="M${x} 13.5 l8.25 -8.25 8.25 8.25 -8.25 8.25z" fill="#fff6ed"/><path d="M${x+4.2} 13.5 l4.05 -4.05 4.05 4.05 -4.05 4.05z" fill="#81481d"/><path d="M${x+16.5} 13.5 l8.25 -8.25 8.25 8.25 -8.25 8.25z" fill="#fdb913"/><path d="M${x+20.7} 13.5 l4.05 -4.05 4.05 4.05 -4.05 4.05z" fill="#81481d"/>`}
-T.innerHTML=t;
-// footer: yellow band, brown pieces, equal gaps
-const F=document.getElementById('ft'),W=1254,HH=124,M=62;
-const it=['b_soc','b_qr','b_hot','sig_text_brown'],h=[66,60,58,58];
-Promise.all(it.map(n=>{const e=new Image();e.src=n+'.png';return e.decode().then(()=>e)})).then(E=>{
- const ws=E.map((e,i)=>e.naturalWidth/e.naturalHeight*h[i]),gap=(W-2*M-ws.reduce((a,b)=>a+b))/3;let x=M;
- E.forEach((e,i)=>{e.style.cssText=`left:${x}px;top:${i==3?47:(HH-h[i])/2}px;height:${h[i]}px`;F.appendChild(e);x+=ws[i]+gap});
- const a=new Image();a.src='sig_arc_brown.png';a.style.cssText='position:absolute;right:62px;top:5px;width:122px';F.appendChild(a)});
+// footer: gold band, brown rounded blob for the socials, equal gaps for the rest
+const F=document.getElementById('ft'),W=1254,HH=82,BL=302,MR=50;
+const load=n=>{const e=new Image();e.src=n+'.png';return e.decode().then(()=>e)};
+Promise.all(['b_soc_gold','b_qr','b_hot','sig_text_brown'].map(load)).then(([s,...E])=>{
+ s.style.cssText='left:62px;top:11px;height:60px';F.appendChild(s);
+ const h=[56,56,62],ws=E.map((e,i)=>e.naturalWidth/e.naturalHeight*h[i]),gap=(W-BL-MR-ws.reduce((a,b)=>a+b))/3;let x=BL+gap;
+ E.forEach((e,i)=>{e.style.cssText=`left:${x}px;top:${(HH-h[i])/2}px;height:${h[i]}px`;F.appendChild(e);x+=ws[i]+gap});});
 </script>
