@@ -1734,7 +1734,7 @@
    }
   },
   "nib-gena-bonus": {
-   "status": "in_progress",
+   "status": "awaiting_review",
    "version": 1,
    "service": "Up to 10% bonus on money received/exchanged (remittance partners), Ethiopian Christmas edition",
    "headline": "ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ / እስከ 10% ጉርሻ / ጨምረን በክብር እንሸኝዎታል!",
@@ -1745,7 +1745,20 @@
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b337e06-b88c-83ea-b9e4-4c1821e67c90",
    "claude_chat": "Dec 29 2026, Genna version of the New Year 10% bonus post",
    "note": "Partner tiles cut from the New Year post (work/genabonus/cut_logos.py); scene built by work/genabonus/build_scene.py .785 750. Keep the two sticks mirrored: a ring of sticks bending one way reads as a swastika.",
-   "feedback_log": []
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PB6zBBR3Xf0GFLfb",
+    "page_number": 27,
+    "locator": "PB6zBBR3Xf0GFLfb-LB9cxW3ctJ3FH96T"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 359,
+    "file_size": 3063333,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
