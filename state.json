@@ -1680,7 +1680,20 @@
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode)",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3367f8-6ee0-83ea-867c-4665040dd4f6",
    "note": "image 2 in the chat (skin tones deepened to match the model photos); Remit splash overlaid in code (work/remitglobe/build.py)",
-   "feedback_log": []
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBJvMCSYb4zzqHVV",
+    "page_number": 25,
+    "locator": "PBJvMCSYb4zzqHVV-LBDrwgvF2Q2hvYtw"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 353,
+    "file_size": 2758840,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
