@@ -1825,7 +1825,7 @@
   },
   "nibtera-remit-gena": {
    "status": "awaiting_review",
-   "version": 5,
+   "version": 6,
    "service": "NIBtera Remit (Ethiopian Christmas)",
    "headline": "ለበዓል ለወዳጅ ዘመድዎ / ከልዩ ማበረታቻ ጋር / በንብተራ ሬሚት ገንዘብዎን ይላኩ!",
    "source": "source/nibtera-remit-gena.html",
@@ -1850,14 +1850,15 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 402,
-    "file_size": 3094547,
+    "message_id": 403,
+    "file_size": 3116648,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
    },
    "v2_changes": "real jebena and plain tree balls (composited from a ChatGPT edit in the original chat); headline moved right, colour split after first word",
    "v3_changes": "headline and pill dead centre; headline colour splits exactly on the image centre line",
    "v4_changes": "habesha kemis, one-colour gifts, faces from original model photos, full-size bee line",
-   "v5_changes": "new tagline: ቤተሰባዊ ፍቅርዎን (small) / በንብተራ ሬሚት! (big); banner removed"
+   "v5_changes": "new tagline: ቤተሰባዊ ፍቅርዎን (small) / በንብተራ ሬሚት! (big); banner removed",
+   "v6_changes": "በንብተራ ሬሚት! as 3D yellow title (work/remitgena/title3d.py, same recipe as the 10%)"
   },
   "nibtera-genna-shopping": {
    "status": "awaiting_review",
