@@ -1,8 +1,9 @@
-# stitches the six 940x519 captures of the 1254 ChatGPT image; args: capture dir, out
+# stitches the six 940x519 captures of the 1254 ChatGPT image; args: capture dir, out, six capture keys in order
 import sys,numpy as np
 from PIL import Image
 d,out=sys.argv[1:3]
-t=[('bnycjm',0,0),('mc6xpc',314,0),('68gwh0',0,480),('nq8c7m',314,480),('g47c4g',0,735),('miu141',314,735)]
+keys=sys.argv[3].split(',')
+t=[(k,x,y) for k,(x,y) in zip(keys,[(0,0),(314,0),(0,480),(314,480),(0,735),(314,735)])]
 import glob
 W=np.zeros((1254,1254,3),np.uint8);m=np.zeros((1254,1254),bool)
 for k,x,y in t:
