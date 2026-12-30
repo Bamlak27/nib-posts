@@ -1,7 +1,7 @@
 # Tree phone scene: stitch 6 lossless browser captures (1:1 px) into 1254x1254
 import cv2,numpy as np,glob,os
 D='/tmp/claude-tool-results/c31945a5-9073-5401-8070-8e7e4947886b/'
-ids="fapd6q 8kfw0p rosv6s cdjdok 546d1b wpvmd8".split()
+ids="uns0tf wlq5lp 0r3l5y r88y0r zxy9eb fatxhe".split()
 pos=[(0,0),(314,0),(0,362),(314,362),(0,724),(314,724)]
 S=1254;acc=np.zeros((S,S,3),np.float32);w=np.zeros((S,S,1),np.float32);T=[]
 for i in ids:
