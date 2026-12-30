@@ -1,15 +1,14 @@
 <!doctype html><meta charset="utf-8"><style>
 @font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
 *{margin:0;box-sizing:border-box}
-body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Montserrat,Helvetica,Arial,sans-serif;background:#4a2a10;
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Montserrat,Helvetica,Arial,sans-serif;background:#fdb913;
  --cx:52px;--cy:286px;--cw:1150px;--ch:768px;--r:-4deg; --px:-318px;--py:112px;--ps:1610px; --wx:107px;--wy:30px;--ws:1030px}
 body>*{position:absolute}
 /* outside the card: same city, blurred and in NIB brown */
 .out{left:0;top:0;width:1254px;height:1254px;overflow:hidden}
 .out img{position:absolute;left:calc(var(--px) - 40px);top:calc(var(--py) - 30px);width:calc(var(--ps) + 80px);filter:blur(9px) saturate(.85)}
-.top{left:0;top:0;width:1254px;height:140px;background:#7b4a1f}
-.bg{left:0;top:0;width:1254px;height:1254px}.milk{inset:0;background:radial-gradient(ellipse 60% 85% at 56% 55%,rgba(255,250,232,.80),rgba(255,247,222,.55) 60%,rgba(255,244,210,.34))}
-.shade{inset:0;background:linear-gradient(180deg,rgba(78,40,10,.93),rgba(88,46,14,.8) 26%,rgba(80,41,11,.68) 60%,rgba(60,30,6,.9) 88%)}
+.hex{left:0;top:0;width:1254px;height:1254px}
+.shade{inset:0;background:linear-gradient(180deg,#fdbb17 0,#fdbb17 7.5%,rgba(253,188,24,.78) 17%,rgba(253,185,19,.58) 30%,rgba(250,176,10,.46) 65%,rgba(240,164,0,.72))}
 .card{left:var(--cx);top:var(--cy);width:var(--cw);height:var(--ch);transform:rotate(var(--r));border-radius:50px}
 .halo{box-shadow:0 0 70px 10px rgba(255,240,190,.55),0 34px 50px rgba(120,66,10,.45)}
 .edge{transform:rotate(var(--r)) translate(5px,8px);background:linear-gradient(120deg,#fff3cf,#e09a06 30%,#a8650c 60%,#ffd566)}
@@ -20,7 +19,7 @@ body>*{position:absolute}
 .lady{left:var(--wx);top:var(--wy);width:var(--ws)}
 .dim{filter:brightness(.55) saturate(.9);-webkit-mask-image:linear-gradient(180deg,#000 95.5%,transparent 99.5%);mask-image:linear-gradient(180deg,#000 95.5%,transparent 99.5%)}
 .glass{overflow:hidden}.glass>*{position:absolute}
-.tint{inset:0;background:linear-gradient(118deg,rgba(255,255,255,.34) 0,rgba(255,255,255,.18) 24%,rgba(255,255,255,.10) 33.9%,rgba(255,240,205,.10) 34.1%,rgba(255,240,205,.05) 62%,rgba(253,200,80,.26) 100%)}
+.tint{inset:0;background:linear-gradient(118deg,rgba(253,185,19,.80) 0,rgba(253,190,40,.5) 24%,rgba(253,196,60,.32) 33.9%,rgba(255,240,205,.10) 34.1%,rgba(255,240,205,.05) 62%,rgba(253,200,80,.26) 100%)}
 .win>*{position:absolute}.wash{inset:0;background:radial-gradient(ellipse 150px 62px at 88% 42%,rgba(255,246,228,.86),rgba(255,246,228,.55) 55%,transparent),radial-gradient(ellipse 120px 40px at 31.8% 75.6%,rgba(255,226,140,.6),transparent)}
 .map{inset:0;width:100%;height:100%;opacity:.26;mix-blend-mode:soft-light}
 .map2{inset:0;width:100%;height:100%;opacity:.2}
@@ -30,21 +29,21 @@ body>*{position:absolute}
 .hand{filter:drop-shadow(0 9px 12px rgba(60,26,0,.45))}
 .low{left:0;top:1000px;width:1254px;height:254px;background:linear-gradient(180deg,rgba(66,33,7,0),rgba(66,33,7,.85) 60%,#42210a)}
 .sp{border-radius:50%;filter:blur(.3px)}
-/* logos: Nib Mastercard rule = Mastercard + NIB left, tagline right */
 .logos{left:62px;top:28px;height:84px;padding:0 30px 0 18px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(110,60,10,.28);display:flex;align-items:center}.logos img{height:56px;display:block}
 .tp{right:62px;top:28px;height:84px;padding:0 28px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(110,60,10,.28);display:flex;align-items:center}.tp img{height:68px;display:block}
 .hd{left:62px;top:124px;font-family:NokiaB;font-size:92px;line-height:1.1;white-space:nowrap;color:#81481d;-webkit-text-stroke:4px #81481d}
 .sb{left:62px;top:236px;padding:6px 30px 8px;border-radius:999px;background:#81481d;font-family:NokiaB;font-size:40px;line-height:1.1;white-space:nowrap;color:#fff6ed;-webkit-text-stroke:1px #fff6ed}
 /* footer: yellow band + brown rounded cap, stitched edges (Bamlak's "beware of fraudsters" post) */
-.base{left:0;top:1138px;width:1254px;height:116px;background:#4f270a}
-.st{left:0;width:1254px;height:3px;background:repeating-linear-gradient(90deg,#94552a 0 5px,transparent 5px 8px)}
-.band{left:0;top:1142px;width:1254px;height:90px;background:#fdb913;border-top:4px solid #ffe9b4;border-bottom:4px solid #ffe9b4}
-.cap{left:0;top:1142px;width:303px;height:90px;border-radius:0 45px 45px 0;background:linear-gradient(180deg,#894c1f 0,#894c1f 48%,#4d2702 100%);border-top:2px solid #f0b04a;border-bottom:2px solid #f0b04a}
+.base{left:0;top:1138px;width:1254px;height:116px;background:#81481d}
+.st{left:0;width:1254px;height:3px;background:repeating-linear-gradient(90deg,#fdb913 0 5px,transparent 5px 8px)}
+.band{left:0;top:1142px;width:1254px;height:90px;background:#81481d;border-top:4px solid #fdb913;border-bottom:4px solid #fdb913}
+.cap{left:0;top:1142px;width:303px;height:90px;border-radius:0 45px 45px 0;background:linear-gradient(180deg,#ffc83d,#fdb913 48%,#eea400);border-top:2px solid #fdb913;border-bottom:2px solid #fdb913}
 .f{display:block}
 </style>
-<img class="bg" src="hex_honey_light_bg.svg">
+<div class="out"><img src="photo_mc_glass_city.jpg"></div><div class="shade"></div><img class="hex" src="hex_outline_light.svg">
+
 <div class="card halo"></div><div class="card edge"></div>
-<div class="card win"><div class="lvl"><img class="bg" src="hex_honey_light_bg.svg"></div><div class="milk"></div><img class="map" src="mc_glass_map.png"><img class="map2" src="mc_glass_map.png"><div class="wash"></div><div class="lvl"><img class="lady" src="mc_glass_woman.png"></div></div>
+<div class="card win"><div class="lvl"><img class="city" src="photo_mc_glass_city.jpg"></div><img class="map" src="mc_glass_map.png"><img class="map2" src="mc_glass_map.png"><div class="wash"></div><div class="lvl"><img class="lady" src="mc_glass_woman.png"></div></div>
 <div class="card glass"><div class="tint"></div><div class="shine"></div></div>
 <div class="card rim"></div>
 
@@ -56,8 +55,8 @@ body>*{position:absolute}
 <div class="hd">ለጉዞዎ ሁነኛ አጋር!</div><div class="sb">ንብ ማስተር ካርድ</div>
 <div class="base"></div><div class="st" style="top:1138px"></div><div class="st" style="top:1233px"></div>
 <div class="band"></div><div class="cap"></div>
-<img class="f" src="c_soc.png" style="left:62px;top:1158px;height:58px">
-<img class="f" src="br_qr.png" style="left:383px;top:1161px;height:52px">
-<img class="f" src="br_hot.png" style="left:631px;top:1160px;height:54px">
-<img class="f" src="mc_sig_txt_brown.png" style="right:62px;top:1155px;height:64px">
+<img class="f" src="br_soc.png" style="left:62px;top:1158px;height:58px">
+<img class="f" src="c_qr.png" style="left:383px;top:1161px;height:52px">
+<img class="f" src="c_hot.png" style="left:631px;top:1160px;height:54px">
+<img class="f" src="sig_text_yellow.png" style="right:62px;top:1155px;height:64px">
 <img class="f" src="beeline_brown.png" style="right:62px;top:1036px;width:264px;filter:none">
