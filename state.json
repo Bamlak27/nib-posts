@@ -1794,6 +1794,33 @@
    },
    "v2_changes": "Light-background variant of nib-gena-bonus v3 (source/nib-gena-bonus-light.html, build_clean.py light).",
    "design_note": "Christmas tree centre (no sticks/logo), branches and hanging baubles, greeting above footer. Art: source/gena_tree.png, gena_branch.png from ChatGPT chat 6b337e06-b88c-83ea-b9e4-4c1821e67c90."
+  },
+  "nib-gena-balls": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "Up to 10% bonus on money received/exchanged (remittance partners), Christmas-ball edition",
+   "headline": "ለበዓሉ በባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ እስከ / 10% / ጉርሻ ጨምረን / በክብር እንሸኝዎታል! / እንኳን ለብርሃነ ልደቱ በሰላም አደረሳችሁ!",
+   "source": "source/nib-gena-balls.html",
+   "file": "source/renders/nib-gena-balls.png",
+   "inspo": "Bamlak's New Year adey abeba 10% post (attached Dec 30), same layout on his request",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b337e06-b88c-83ea-b9e4-4c1821e67c90",
+   "claude_chat": "Dec 30 2026, Christmas-ball 10% post",
+   "note": "Art: source/gena_balls_10.png, gena_branch_rg.png (work/genaballs/assemble.py). Bamlak said 20% in the message, the reference shows 10%; built as 10%.",
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBS0Wfs7f7dYBCkd",
+    "page_number": 29,
+    "locator": "PBS0Wfs7f7dYBCkd-LBlJCrDQqZlPQ2Km"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 384,
+    "file_size": 2281499,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
@@ -2486,6 +2513,14 @@
    "bg": "solid NIB brown with tone-on-tone honeycomb",
    "footer": "full-width yellow band with a tibeb woven strip on top, brown pieces, bee arc inside",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nib-gena-balls": {
+   "headline": "top-centre yellow pill, giant ball-ornament 10%, two brown lines under, greeting above footer",
+   "subject": "no people: 10% built of red/green/gold Christmas balls",
+   "support": "7 partner hex tiles in a U ring",
+   "bg": "cool white with faint world map and snow, pine corners bottom",
+   "footer": "full-width yellow band, brown pieces",
+   "logos": "plain, no pills"
   }
  },
  "feedback_log": [
