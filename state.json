@@ -1710,7 +1710,7 @@
   },
   "nib-gena": {
    "status": "awaiting_review",
-   "version": 4,
+   "version": 5,
    "service": "Ethiopian Christmas (Gena) greeting + NIBtera Online",
    "headline": "የበዓል ድባብን / ከንብተራ ኦንላይን / ጋር!",
    "source": "source/nib-gena.html",
@@ -1727,7 +1727,8 @@
    "feedback_log": [
     "v2 (Bamlak Dec 29): standing and about to play, normal hands, lived-in hat, all sticks same colour, players scattered in action, new tagline in Nokia + AZ; keep natural environment and Sony 30mm look",
     "v3 (Bamlak Dec 29): man upright, off to the side, distracted by phone with stick hanging; players closer and playing the ball in the middle; hat softer/more lived in; keep natural look, tagline, phone",
-    "v4 (Bamlak Dec 30): tagline changed to የበዓል ድባብን ከንብተራ ኦንላይን ጋር!; image unchanged"
+    "v4 (Bamlak Dec 30): tagline changed to የበዓል ድባብን ከንብተራ ኦንላይን ጋር!; image unchanged",
+    "v5 (Bamlak Dec 30): ጋር! aligned left with the other two lines"
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -1738,10 +1739,10 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 392,
-    "reply_to": 358,
-    "file_size": 3212770,
-    "sent": "Canva export v4 (pro, 1654px) via export URL"
+    "message_id": 393,
+    "reply_to": 392,
+    "file_size": 3212527,
+    "sent": "Canva export v5 (pro, 1654px) via export URL"
    }
   },
   "nib-gena-bonus": {
