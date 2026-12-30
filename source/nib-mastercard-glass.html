@@ -1,0 +1,65 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Montserrat,Helvetica,Arial,sans-serif;background:#4a2a10;
+ --cx:52px;--cy:286px;--cw:1150px;--ch:768px;--r:-4deg; --px:-318px;--py:112px;--ps:1610px; --wx:107px;--wy:30px;--ws:1030px}
+body>*{position:absolute}
+/* outside the card: same city, blurred and in NIB brown */
+.out{left:0;top:0;width:1254px;height:1254px;overflow:hidden}
+.out img{position:absolute;left:calc(var(--px) - 40px);top:calc(var(--py) - 30px);width:calc(var(--ps) + 80px);filter:blur(9px) saturate(.85)}
+.top{left:0;top:0;width:1254px;height:140px;background:#7b4a1f}
+.shade{inset:0;background:linear-gradient(180deg,rgba(78,40,10,.93),rgba(88,46,14,.8) 26%,rgba(80,41,11,.68) 60%,rgba(60,30,6,.9) 88%)}
+.card{left:var(--cx);top:var(--cy);width:var(--cw);height:var(--ch);transform:rotate(var(--r));border-radius:50px}
+.halo{box-shadow:0 0 90px 8px rgba(253,176,30,.42),0 46px 70px rgba(20,8,0,.62)}
+.edge{transform:rotate(var(--r)) translate(5px,8px);background:linear-gradient(120deg,#fff3cf,#e09a06 30%,#a8650c 60%,#ffd566)}
+.win{overflow:hidden;background:#f2d9a8}
+.lvl{position:absolute;left:calc(-1*var(--cx));top:calc(-1*var(--cy));width:1254px;height:1254px;transform-origin:calc(var(--cx) + var(--cw)/2) calc(var(--cy) + var(--ch)/2);transform:rotate(calc(-1*var(--r)))}
+.lvl img{position:absolute}
+.city{left:var(--px);top:var(--py);width:var(--ps);filter:saturate(1.08) contrast(1.03) brightness(1.03)}
+.lady{left:var(--wx);top:var(--wy);width:var(--ws)}
+.dim{filter:brightness(.55) saturate(.9);-webkit-mask-image:linear-gradient(180deg,#000 95.5%,transparent 99.5%);mask-image:linear-gradient(180deg,#000 95.5%,transparent 99.5%)}
+.glass{overflow:hidden}.glass>*{position:absolute}
+.tint{inset:0;background:linear-gradient(118deg,rgba(253,185,19,.80) 0,rgba(253,190,40,.5) 24%,rgba(253,196,60,.32) 33.9%,rgba(255,240,205,.10) 34.1%,rgba(255,240,205,.05) 62%,rgba(253,200,80,.26) 100%)}
+.win>*{position:absolute}.wash{inset:0;background:radial-gradient(ellipse 150px 62px at 88% 42%,rgba(255,246,228,.86),rgba(255,246,228,.55) 55%,transparent),radial-gradient(ellipse 120px 40px at 31.8% 75.6%,rgba(255,226,140,.6),transparent)}
+.map{inset:0;width:100%;height:100%;opacity:.26;mix-blend-mode:soft-light}
+.map2{inset:0;width:100%;height:100%;opacity:.2}
+.shine{inset:0;background:linear-gradient(118deg,rgba(255,255,255,0) 35.2%,rgba(255,255,255,.34) 35.4%,rgba(255,255,255,.10) 41%,rgba(255,255,255,0) 41.2%,rgba(255,255,255,0) 43%,rgba(255,255,255,.20) 43.2%,rgba(255,255,255,.05) 45.4%,rgba(255,255,255,0) 45.6%,rgba(255,255,255,0) 80%,rgba(255,255,255,.12) 80.2%,rgba(255,255,255,0) 92%,rgba(255,255,255,0) 92.2%)}
+.print{left:0;top:0;width:100%;height:100%}
+.rim{border:3px solid rgba(255,250,235,.95);box-shadow:inset 0 0 0 4px rgba(253,185,19,.95),inset 0 0 26px 6px rgba(255,236,180,.55),inset 14px 14px 40px rgba(255,255,255,.28)}
+.hand{filter:drop-shadow(0 9px 12px rgba(60,26,0,.45))}
+.low{left:0;top:1000px;width:1254px;height:254px;background:linear-gradient(180deg,rgba(66,33,7,0),rgba(66,33,7,.85) 60%,#42210a)}
+.sp{border-radius:50%;filter:blur(.3px)}
+/* logos: Nib Mastercard rule = Mastercard + NIB left, tagline right */
+.logos{left:62px;top:28px;height:76px;padding:0 28px 0 20px;background:#fff;border-radius:999px;display:flex;align-items:center;gap:18px}
+.logos img{height:52px;display:block}.div{width:3px;height:48px;background:#81481d;opacity:.5;border-radius:2px}
+.tp{right:62px;top:28px;height:76px;padding:0 30px;background:#fdb913;border-radius:999px;display:flex;flex-direction:column;justify-content:center;align-items:center;font-weight:900;color:#81481d}
+.tp .a{font-size:19px;line-height:1.05;-webkit-text-stroke:.6px #81481d}.tp .b{font-size:29px;line-height:1.05;-webkit-text-stroke:.8px #81481d}
+.hd{left:62px;top:122px;font-family:NokiaB;font-size:98px;line-height:1.1;white-space:nowrap;color:#fdb913;-webkit-text-stroke:4px #fdb913}.hd b{font-weight:400;color:#fff6ed;-webkit-text-stroke:4px #fff6ed}
+.sb{left:64px;top:236px;font-family:NokiaB;font-size:42px;line-height:1.1;white-space:nowrap;color:#fff6ed;-webkit-text-stroke:1px #fff6ed}
+/* footer: yellow band + brown rounded cap, stitched edges (Bamlak's "beware of fraudsters" post) */
+.base{left:0;top:1138px;width:1254px;height:116px;background:#4f270a}
+.st{left:0;width:1254px;height:3px;background:repeating-linear-gradient(90deg,#94552a 0 5px,transparent 5px 8px)}
+.band{left:0;top:1142px;width:1254px;height:90px;background:#fdb913;border-top:4px solid #ffe9b4;border-bottom:4px solid #ffe9b4}
+.cap{left:0;top:1142px;width:303px;height:90px;border-radius:0 45px 45px 0;background:linear-gradient(180deg,#894c1f 0,#894c1f 48%,#4d2702 100%);border-top:2px solid #f0b04a;border-bottom:2px solid #f0b04a}
+.f{display:block}
+</style>
+<div class="out"><img src="photo_mc_glass_city.jpg"></div><div class="shade"></div>
+<img class="lady dim" src="mc_glass_woman.png"><div class="low"></div>
+<div class="card halo"></div><div class="card edge"></div>
+<div class="card win"><div class="lvl"><img class="city" src="photo_mc_glass_city.jpg"></div><img class="map" src="mc_glass_map.png"><img class="map2" src="mc_glass_map.png"><div class="wash"></div><div class="lvl"><img class="lady" src="mc_glass_woman.png"></div></div>
+<div class="card glass"><div class="tint"></div><div class="shine"></div></div>
+<div class="card rim"></div>
+
+<div class="card glass" style="overflow:visible"><img class="print" src="mc_glass_print.png"></div>
+<img class="lady front" src="mc_glass_woman_front.png"><img class="lady front hand" src="mc_glass_woman_hand.png">
+<svg style="left:1134px;top:236px;opacity:1" width="68" height="68" viewBox="-50 -50 100 100"><defs><radialGradient id="g1168"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs><circle r="30" fill="url(#g1168)"/><path d="M0-50Q2-3 50 0Q2 3 0 50Q-2 3-50 0Q-2-3 0-50Z" fill="#fff"/></svg><svg style="left:58px;top:1050px;opacity:0.95" width="60" height="60" viewBox="-50 -50 100 100"><defs><radialGradient id="g88"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs><circle r="30" fill="url(#g88)"/><path d="M0-50Q2-3 50 0Q2 3 0 50Q-2 3-50 0Q-2-3 0-50Z" fill="#fff"/></svg><svg style="left:606px;top:277px;opacity:0.9" width="32" height="32" viewBox="-50 -50 100 100"><defs><radialGradient id="g640"><stop offset="0" stop-color="#fff"/><stop offset=".25" stop-color="#ffe9a8" stop-opacity=".75"/><stop offset="1" stop-color="#fdb913" stop-opacity="0"/></radialGradient></defs><circle r="30" fill="url(#g640)"/><path d="M0-50Q2-3 50 0Q2 3 0 50Q-2 3-50 0Q-2-3 0-50Z" fill="#fff"/></svg><div class="sp" style="left:28px;top:776px;width:4px;height:4px;background:#ffd35c;opacity:0.35;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:1170px;top:183px;width:6px;height:6px;background:#ffd35c;opacity:0.35;box-shadow:0 0 12px 3px rgba(253,185,19,.5)"></div><div class="sp" style="left:1188px;top:166px;width:4px;height:4px;background:#ffd35c;opacity:0.35;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:12px;top:301px;width:6px;height:6px;background:#ffd35c;opacity:0.35;box-shadow:0 0 12px 3px rgba(253,185,19,.5)"></div><div class="sp" style="left:1065px;top:200px;width:6px;height:6px;background:#ffd35c;opacity:0.8;box-shadow:0 0 12px 3px rgba(253,185,19,.5)"></div><div class="sp" style="left:1222px;top:366px;width:8px;height:8px;background:#ffd35c;opacity:0.8;box-shadow:0 0 16px 4px rgba(253,185,19,.5)"></div><div class="sp" style="left:1222px;top:323px;width:12px;height:12px;background:#ffd35c;opacity:0.35;box-shadow:0 0 24px 6px rgba(253,185,19,.5)"></div><div class="sp" style="left:1194px;top:216px;width:12px;height:12px;background:#ffd35c;opacity:0.35;box-shadow:0 0 24px 6px rgba(253,185,19,.5)"></div><div class="sp" style="left:370px;top:1114px;width:8px;height:8px;background:#ffd35c;opacity:0.8;box-shadow:0 0 16px 4px rgba(253,185,19,.5)"></div><div class="sp" style="left:1222px;top:903px;width:8px;height:8px;background:#ffd35c;opacity:0.35;box-shadow:0 0 16px 4px rgba(253,185,19,.5)"></div><div class="sp" style="left:1027px;top:201px;width:4px;height:4px;background:#ffd35c;opacity:0.8;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:12px;top:465px;width:4px;height:4px;background:#ffd35c;opacity:0.8;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:1213px;top:157px;width:12px;height:12px;background:#ffd35c;opacity:0.55;box-shadow:0 0 24px 6px rgba(253,185,19,.5)"></div><div class="sp" style="left:1240px;top:945px;width:4px;height:4px;background:#ffd35c;opacity:0.35;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:28px;top:713px;width:4px;height:4px;background:#ffd35c;opacity:0.55;box-shadow:0 0 8px 2px rgba(253,185,19,.5)"></div><div class="sp" style="left:1071px;top:206px;width:12px;height:12px;background:#ffd35c;opacity:0.55;box-shadow:0 0 24px 6px rgba(253,185,19,.5)"></div><div class="sp" style="left:1237px;top:136px;width:8px;height:8px;background:#ffd35c;opacity:0.55;box-shadow:0 0 16px 4px rgba(253,185,19,.5)"></div><div class="sp" style="left:1222px;top:571px;width:8px;height:8px;background:#ffd35c;opacity:0.8;box-shadow:0 0 16px 4px rgba(253,185,19,.5)"></div>
+<div class="logos"><svg width="87" height="53" viewBox="0 0 92 56"><circle cx="28" cy="28" r="28" fill="#eb001b"/><circle cx="64" cy="28" r="28" fill="#f79e1b"/><path fill="#ff5f00" d="M46 6.55A28 28 0 0 1 46 49.45A28 28 0 0 1 46 6.55Z"/></svg><div class="div"></div><img src="logo3.png"></div>
+<div class="tp"><div class="a">Spend Worldwide.</div><div class="b">Get Rewarded!</div></div>
+<div class="hd">ካርድዎ <b>በእጅዎ!</b></div><div class="sb">ዓለም አቀፍ ግብይት በቀላሉ!</div>
+<div class="base"></div><div class="st" style="top:1138px"></div><div class="st" style="top:1233px"></div>
+<div class="band"></div><div class="cap"></div>
+<img class="f" src="c_soc.png" style="left:62px;top:1158px;height:58px">
+<img class="f" src="br_qr.png" style="left:383px;top:1161px;height:52px">
+<img class="f" src="br_hot.png" style="left:631px;top:1160px;height:54px">
+<img class="f" src="mc_sig_txt_brown.png" style="right:62px;top:1155px;height:64px">
+<img class="f" src="beeline_cream.png" style="right:62px;top:1036px;width:264px;filter:drop-shadow(0 1px 3px rgba(60,30,6,.9))">

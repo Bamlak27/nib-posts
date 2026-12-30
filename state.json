@@ -1947,6 +1947,19 @@
     "sent": "Canva pro export v1 via export URL"
    },
    "file_note": "Telegram got the Canva pro export by URL; repo holds the 1654 render"
+  },
+  "nib-mastercard-glass": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "Nib Mastercard",
+   "headline": "ካርድዎ በእጅዎ! / ዓለም አቀፍ ግብይት በቀላሉ!",
+   "source": "source/nib-mastercard-glass.html",
+   "compositor": "work/mc_glass_card.py, work/mc_glass_woman.py, work/mc_glass_layers.py",
+   "file": "source/renders/nib-mastercard-glass.png",
+   "model": "NIB Female Model 3",
+   "service_source": "Bamlak (Dec 30): Mastercard version of nibtera-vcard-window: giant see-through card, no phone, no download line/badges, thumbs up, tourist place, footer like the 'beware of fraudsters' post",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34c586-9154-83ea-8ebc-e8a25f0cebec",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2679,6 +2692,14 @@
    "bg": "toy and gift shop, blurred shelves, Christmas tree left, gifts and wooden train on counter",
    "footer": "cream rounded card, three sections, brown pieces, large yellow bee arc above the card on the wood",
    "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nib-mastercard-glass": {
+   "headline": "top-left single line honey + white, white support line (reused from nibtera-vcard-window at Bamlak's request)",
+   "subject": "giant tilted see-through Mastercard, woman breaking out of the top edge with a thumbs up",
+   "support": "none",
+   "bg": "Marina Bay, Singapore: sharp inside the card, blurred NIB brown outside",
+   "footer": "full-width yellow band with brown rounded left cap, stitched edges, cream bee line above",
+   "logos": "Mastercard + NIB white pill left, honey 'Spend Worldwide. Get Rewarded!' pill right"
   }
  },
  "feedback_log": [
