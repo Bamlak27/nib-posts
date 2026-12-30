@@ -1839,7 +1839,20 @@
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34a7f9-d128-83ea-aa84-701709a85e68",
    "claude_chat": "Dec 30 2026, Christmas Remit design",
    "note": "Raw 1254 image: source/photo_remit_gena_raw.png",
-   "feedback_log": []
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBd0Dbqjl5mmSDCK",
+    "page_number": 30,
+    "locator": "PBd0Dbqjl5mmSDCK-LBJNXDVNYnZlcc1y"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 385,
+    "file_size": 3242034,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
