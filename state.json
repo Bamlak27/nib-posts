@@ -1950,7 +1950,7 @@
   },
   "nib-mastercard-glass": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "Nib Mastercard",
    "headline": "ካርድዎ በእጅዎ! / ዓለም አቀፍ ግብይት በቀላሉ!",
    "source": "source/nib-mastercard-glass.html",
@@ -1966,8 +1966,8 @@
     "page_id": "PBCq51072NmPNwwn",
     "page_number": 34
    },
-   "telegram_message_id": 399,
-   "telegram_file_size": 2489423,
+   "telegram_message_id": 400,
+   "telegram_file_size": 2255850,
    "note": "Telegram got the Canva pro export; not opened from the sandbox."
   }
  },
@@ -2703,12 +2703,11 @@
    "logos": "NIB white pill left, NIBtera QR white pill right"
   },
   "nib-mastercard-glass": {
-   "headline": "top-left single line honey + white, white support line (reused from nibtera-vcard-window at Bamlak's request)",
-   "subject": "giant tilted see-through Mastercard, woman breaking out of the top edge with a thumbs up",
-   "support": "none",
-   "bg": "Marina Bay, Singapore: sharp inside the card, blurred NIB brown outside",
-   "footer": "full-width yellow band with brown rounded left cap, stitched edges, cream bee line above",
-   "logos": "Mastercard + NIB white pill left, honey 'Spend Worldwide. Get Rewarded!' pill right"
+   "headline": "top-left single line, brown, with brown pill tagline",
+   "subject": "woman thumbs up inside giant glass card, head breaking out",
+   "support": "giant see-through Mastercard",
+   "bg": "yellow with very light honeycomb",
+   "footer": "yellow band with brown Follow Us cap"
   }
  },
  "feedback_log": [
