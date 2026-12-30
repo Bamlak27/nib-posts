@@ -1,0 +1,27 @@
+<!doctype html><meta charset="utf-8"><style>
+@font-face{font-family:NokiaB;src:url(NokiaBold.ttf)}
+*{margin:0;box-sizing:border-box}
+body{width:1254px;height:1254px;position:relative;overflow:hidden;font-family:Helvetica,Arial,sans-serif;background:#4a2412}
+.bg{position:absolute;left:0;top:0;width:1254px;height:1254px}
+.lg{position:absolute;left:62px;top:28px;padding:8px 28px 8px 16px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.26);display:flex;align-items:center}.lg img{height:56px;display:block}
+.pill{position:absolute;right:62px;top:28px;padding:8px 26px;background:#fff;border-radius:999px;box-shadow:0 8px 22px rgba(60,32,12,.26);display:flex;align-items:center}.pill img{height:68px;display:block}
+h1{position:absolute;left:66px;top:878px;font-family:NokiaB;font-weight:400;font-size:116px;line-height:117px;color:#fff6ed;-webkit-text-stroke:5px #fff6ed;white-space:nowrap;text-shadow:0 5px 14px rgba(35,14,4,.45)}
+h1 .y{color:#fdb913;-webkit-text-stroke:5px #fdb913;margin-left:30px}
+.rib{position:absolute;right:62px;top:908px;display:flex;align-items:center;background:#fdb913;color:#81481d;font-family:NokiaB;font-size:50px;line-height:1;-webkit-text-stroke:1.4px #81481d;padding:2px 40px 8px 38px;border-radius:999px;box-shadow:0 8px 20px rgba(35,14,4,.32);white-space:nowrap}.rib .big{font-size:78px;-webkit-text-stroke:2px #81481d;line-height:1}
+.foot{position:absolute;left:34px;width:1186px;bottom:22px;height:98px;border-radius:26px;background:#fff6ed;box-shadow:0 10px 26px rgba(30,14,4,.3)}
+.foot img{position:absolute;display:block}</style>
+<img class="bg" src="photo_qr_genna.png">
+<div class="lg"><img src="logo3.png"></div>
+<div class="pill"><img src="nt_qr.png"></div>
+<h1>በንብ<span class="y">'QR'</span><br>ያገበያዩ!</h1>
+<div class="rib"><span>የ</span><span class="big">5%</span><span style="margin-left:18px">ጉርሻ ያግኙ!</span></div>
+<div class="foot" id="ft"></div>
+<!-- bee line: full size (about 280px of dots), yellow because it sits on the dark counter -->
+<img src="sig_arc_yellow.png" style="position:absolute;left:841px;top:1026px;width:333px;filter:drop-shadow(0 2px 3px rgba(35,14,4,.45))">
+<script>
+const F=document.getElementById('ft'),W=1186,H=98;
+// three sections: hotline dead centre, the other two at equal margins from the ends
+const it=[['b_soc',1776/580,68],['b_hot',1873/503,58],['sig_text_brown',1352/331,70]];
+const ws=it.map(i=>i[1]*i[2]),M2=46,xs=[M2,(W-ws[1])/2,W-M2-ws[2]];
+it.forEach((i,k)=>{const e=new Image();e.src=i[0]+'.png';e.style.cssText=`left:${xs[k]}px;height:${i[2]}px;width:${ws[k]}px;top:${(H-i[2])/2}px`;F.appendChild(e)});
+</script>

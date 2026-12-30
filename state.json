@@ -1917,6 +1917,23 @@
     "file_size": 2645067,
     "sent": "Canva export v3 (pro) via export URL, reply to 390"
    }
+  },
+  "nibtera-qr-genna": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera QR (Christmas)",
+   "headline": "በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "source": "source/nibtera-qr-genna.html",
+   "image": "source/renders/nibtera-qr-genna.png",
+   "size": 1654,
+   "model": "NIB Male Model 2",
+   "inspo": "https://www.pinterest.com/pin/553239135500073555/",
+   "image_tool": "ChatGPT (NIB Visuals, 6 High), image 2",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34bb82-b70c-83e8-a46c-d9831fb80888",
+   "claude_chat": "Dec 30 2026, QR Christmas merchant with Male Model 2",
+   "feedback_log": [
+    "v1 (Bamlak Dec 30): merchant side, Male Model 2, Christmas tree + gifts on counter, off-brand attire (burgundy jumper, grey apron), new indoor place (toy and gift shop), same QR taglines"
+   ]
   }
  },
  "standing_rules": [
@@ -2641,6 +2658,14 @@
    "bg": "full photo, bright daylight Addis living room: sofa, jebena, sefed on wall",
    "footer": "full-width cream band, brown pieces, bee arc inside the band",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-qr-genna": {
+   "headline": "bottom-left on the dark counter front, 2 stacked lines cream + honey QR, honey 5% pill on the right",
+   "subject": "Male Model 2 centred behind the counter, hand on a gift, open palm to small QR stand right",
+   "support": "none (QR first draft rule)",
+   "bg": "toy and gift shop, blurred shelves, Christmas tree left, gifts and wooden train on counter",
+   "footer": "cream rounded card, three sections, brown pieces, large yellow bee arc above the card on the wood",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
   }
  },
  "feedback_log": [
