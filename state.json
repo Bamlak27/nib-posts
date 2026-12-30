@@ -1885,6 +1885,20 @@
     "file_size": 3652844,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
    }
+  },
+  "nibtera-tree-phone": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Online (Ethiopian Christmas)",
+   "headline": "ንብተራ ኦንላይን ለበዓልዎ ሁነኛ መፍትሄ!",
+   "source": "source/nibtera-tree-phone.html + work/xmasphone (icons.py, icons2.py, ui.html, build.py)",
+   "file": "source/renders/nibtera-tree-phone.png",
+   "inspo": "Injera Digitals Christmas-tree Instagram phone (supplied by Bamlak Dec 30)",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), NIB Visuals project, image 3 of 3",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34af29-effc-83e8-bb17-4345c52e8286",
+   "claude_chat": "Dec 30 2026, Christmas tree phone design",
+   "note": "App home screen re-arranged to the tree shape with the exact icons, wording and colours; Promo banner left out",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2600,6 +2614,14 @@
    "support": "one-line yellow download text over badges, centred low; pine and bauble branches in both lower corners",
    "bg": "full photo, Genna market at dusk: fairy lights, two Christmas trees, sefed, candles, Genna sticks, grass",
    "footer": "floating honey pill, brown pieces, brown bee arc inside",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-tree-phone": {
+   "headline": "left, high on the wall: honey pill, then two stacked brown lines",
+   "subject": "no people: tree-shaped brown phone with the NIBtera home screen, right of centre, 8 pearl balls with app icons, gifts, woven basket",
+   "support": "one-line yellow download text over badges, centred low",
+   "bg": "full photo, bright daylight Addis living room: sofa, jebena, sefed on wall",
+   "footer": "full-width cream band, brown pieces, bee arc inside the band",
    "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
