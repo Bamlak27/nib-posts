@@ -1799,7 +1799,7 @@
   },
   "nib-gena-balls": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "Up to 10% bonus on money received/exchanged (remittance partners), Christmas-ball edition",
    "headline": "ለበዓሉ በባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ እስከ / 10% / ጉርሻ ጨምረን / በክብር እንሸኝዎታል! / እንኳን ለብርሃነ ልደቱ በሰላም አደረሳችሁ!",
    "source": "source/nib-gena-balls.html",
@@ -1819,8 +1819,8 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 396,
-    "file_size": 1811663
+    "message_id": 397,
+    "file_size": 1810720
    }
   },
   "nibtera-remit-gena": {
