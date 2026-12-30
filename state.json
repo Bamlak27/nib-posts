@@ -1959,7 +1959,16 @@
    "model": "NIB Female Model 3",
    "service_source": "Bamlak (Dec 30): Mastercard version of nibtera-vcard-window: giant see-through card, no phone, no download line/badges, thumbs up, tourist place, footer like the 'beware of fraudsters' post",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34c586-9154-83ea-8ebc-e8a25f0cebec",
-   "feedback_log": []
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBCq51072NmPNwwn",
+    "page_number": 34
+   },
+   "telegram_message_id": 399,
+   "telegram_file_size": 2489423,
+   "note": "Telegram got the Canva pro export; not opened from the sandbox."
   }
  },
  "standing_rules": [
