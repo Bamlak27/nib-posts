@@ -1888,18 +1888,19 @@
   },
   "nibtera-tree-phone": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Online (Ethiopian Christmas)",
    "headline": "ንብተራ ኦንላይን ለበዓልዎ ሁነኛ መፍትሄ!",
    "source": "source/nibtera-tree-phone.html + work/xmasphone (icons.py, icons2.py, ui.html, build.py)",
    "file": "source/renders/nibtera-tree-phone.png",
    "inspo": "Injera Digitals Christmas-tree Instagram phone (supplied by Bamlak Dec 30)",
-   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), NIB Visuals project, image 4 of 4 (same chat)",
+   "image_tool": "ChatGPT GPT-6 High, NIB Visuals project, image 5 (same chat)",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34af29-effc-83e8-bb17-4345c52e8286",
    "claude_chat": "Dec 30 2026, Christmas tree phone design",
    "note": "App home screen re-arranged to the tree shape with the exact icons, wording and colours; Promo banner left out",
    "feedback_log": [
-    "v1 (Bamlak): tree flat/no life; surroundings too busy vs flat screen; jebena unnatural; first tagline huge on two lines, second on one line with big gap. Fixed in v2."
+    "v1 (Bamlak): tree flat/no life; surroundings too busy vs flat screen; jebena unnatural; first tagline huge on two lines, second on one line with big gap. Fixed in v2.",
+    "v2 (Bamlak): remove right side slab; gift boxes one colour; tagline a bit higher. Fixed in v3 (all boxes honey yellow)."
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -1910,9 +1911,9 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 390,
-    "file_size": 2697713,
-    "sent": "Canva export v2 (pro, 1654px) via export URL, reply to 389"
+    "message_id": 391,
+    "file_size": 2645067,
+    "sent": "Canva export v3 (pro) via export URL, reply to 390"
    }
   }
  },
