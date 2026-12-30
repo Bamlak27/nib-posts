@@ -136,9 +136,12 @@ def shadow(al,dx,dy,blur,k):
     sh=cv2.warpAffine(al,np.float32([[1,0,dx],[0,1,dy]]),(N,N))
     sh=cv2.GaussianBlur(sh,(0,0),blur)*k
     over(np.zeros((N,N,3),np.float32)+bgr('#8a5a2a' if LIGHT else '#2e1503'),sh*(.6 if LIGHT else 1))
-for m in (True,False):
+BG='bg' in sys.argv
+for m in (() if BG else (True,False)):
     col,al=place(m);shadow(al,8,18,13,.55);over(col,al)
 
+if BG:
+    cv2.imwrite('../../source/photo_gena_bg_light.png' if LIGHT else '../../source/photo_gena_bg.png',(base.clip(0,255)+.5).astype(np.uint8));sys.exit()
 # ---- NIB disc ----
 R=162
 disc=raw

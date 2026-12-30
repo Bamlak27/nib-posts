@@ -14,18 +14,27 @@ body{background:#81481d}
 .blob{position:absolute;left:0;top:0;width:302px;height:82px;border-radius:0 41px 41px 0;background:linear-gradient(#8a4c1e 25%,#4f2805);box-shadow:3px 0 0 #e9a50c}
 .bee{right:50px;top:1086px;width:150px}
 .under{left:0;top:1226px;width:1254px;height:28px;background:#81481d}
+.deco{left:0;top:0;width:1254px;height:1254px;overflow:hidden}.deco>*{position:absolute;display:block}
+.tree{left:419px;top:416px;height:652px;filter:drop-shadow(0 16px 18px rgba(110,70,30,.3))}
+.halo{left:327px;top:440px;width:600px;height:620px;background:radial-gradient(closest-side,rgba(253,185,19,0.2),rgba(253,185,19,0))}
+.h3{top:1075px;font-size:44px;color:#81481d;-webkit-text-stroke:1px #81481d;left:0;right:0}
+.bee{z-index:5;filter:brightness(0) invert(1) drop-shadow(0 0 3px rgba(20,8,0,.95)) drop-shadow(0 0 5px rgba(20,8,0,.7))}
 </style>
-<img class="scene" src="photo_genabonus2_light.png">
+<img class="scene" src="photo_gena_bg_light.png">
+<div class="deco" id="deco"></div>
+<div class="halo"></div>
+<img class="tree" src="gena_tree.png">
+<div class="hd h3">እንኳን ለብርሃነ ልደቱ በሰላም አደረሳችሁ!</div>
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo_clear.png"></div>
-<div class="hd h1">ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ</div>
+<div class="hd h1">ለበዓሉ ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ</div>
 <div class="hd h2">እስከ<span style="margin-left:-11px"> 10%</span> ጉርሻ</div>
 <div class="pw"><span class="pill">ጨምረን በክብር እንሸኝዎታል!</span></div>
 <div id="hexes" style="left:0;top:0"></div>
-<img class="bee" src="sig_arc_brown.png"><div class="under"></div>
+<img class="bee" src="sig_arc_yellow.png"><div class="under"></div>
 <div class="ft" id="ft"><div class="blob"></div></div>
 <script>
 // partner tiles
-const H=[['kacha',168,476],['dahabshiil',143,728],['western',168,980],['swift',1086,434],['moneygram',1111,624],['ria',1111,814],['mastercard',1086,1004]];
+const H=[['kacha',168,480],['dahabshiil',143,710],['western',168,940],['swift',1086,436],['moneygram',1111,606],['ria',1111,776],['mastercard',1086,946]];
 const hx=document.getElementById('hexes');
 H.forEach(([k,x,y])=>{const e=new Image();e.className='hx';e.src='gb_'+k+'.png';e.style.cssText=`position:absolute;left:${x-81}px;top:${y-73}px`;hx.appendChild(e)});
 // footer: gold band, brown rounded blob for the socials, equal gaps for the rest
@@ -35,4 +44,22 @@ Promise.all(['b_soc_gold','b_qr','b_hot','sig_text_brown'].map(load)).then(([s,.
  s.style.cssText='left:62px;top:11px;height:60px';F.appendChild(s);
  const h=[56,56,62],ws=E.map((e,i)=>e.naturalWidth/e.naturalHeight*h[i]),gap=(W-BL-MR-ws.reduce((a,b)=>a+b))/3;let x=BL+gap;
  E.forEach((e,i)=>{e.style.cssText=`left:${x}px;top:${(HH-h[i])/2}px;height:${h[i]}px`;F.appendChild(e);x+=ws[i]+gap});});
+</script>
+<script>
+// festive background: fir branches at the edges, hanging baubles up top, soft lights
+const D=document.getElementById('deco');
+const add=(src,css)=>{const e=new Image();e.src=src;e.style.cssText=css;D.appendChild(e)};
+const sh='filter:drop-shadow(0 8px 10px rgba(110,70,30,.22));';
+// bottom corners
+add('gena_branch.png',sh+'left:-34px;top:828px;width:330px');
+add('gena_branch.png',sh+'right:-34px;top:828px;width:330px;transform:scaleX(-1)');
+// side sprigs beside the headline
+add('gena_branch.png',sh+'left:-112px;top:146px;width:250px;transform:rotate(45deg)');
+add('gena_branch.png',sh+'right:-112px;top:146px;width:250px;transform:scaleX(-1) rotate(45deg)');
+[['gold',392,48,44],['brown',476,22,40],['yellow',778,20,42],['cream',862,62,40],['yellow',942,28,34]].forEach(([n,x,len,w])=>{
+ const l=document.createElement('div');l.style.cssText=`left:${x-1}px;top:0;width:2px;height:${len+4}px;background:#d9a43a`;D.appendChild(l);
+ add(`gena_ball_${n}.png`,sh+`left:${x-w/2}px;top:${len}px;width:${w}px`)});
+let s=7;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+for(let i=0;i<70;i++){const x=R()*1254,y=110+R()*990;if(x>250&&x<1004&&y<1060)continue;const r=2+R()*5;
+ const d=document.createElement('div');d.style.cssText=`left:${x}px;top:${y}px;width:${r*2}px;height:${r*2}px;border-radius:50%;background:#f3b93a;opacity:${.25+R()*.55};box-shadow:0 0 ${r*3}px ${r}px rgba(253,185,19,.45)`;D.appendChild(d)}
 </script>
