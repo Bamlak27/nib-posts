@@ -10,7 +10,7 @@ import subprocess;subprocess.run(['python3','r.py','ui.html','ui.png','4'],check
 im=cv2.imread('scene_raw.png')
 # cushion: rust -> NIB brown
 h=cv2.cvtColor(im,cv2.COLOR_BGR2HSV).astype(np.float32)
-m=np.zeros(im.shape[:2],np.float32);R=(slice(660,850),slice(40,232))
+m=np.zeros(im.shape[:2],np.float32);R=(slice(712,882),slice(0,175))
 f=im.astype(np.float32);ratio=(f[...,2]-f[...,1])/np.maximum(f[...,2],1)
 mm=((h[...,0]<13)&(ratio>.36)&(f[...,2]>50)).astype(np.uint8);mm=cv2.morphologyEx(cv2.morphologyEx(mm,cv2.MORPH_OPEN,np.ones((5,5))),cv2.MORPH_CLOSE,np.ones((9,9)));m[R]=mm[R]
 n,l,s,_=cv2.connectedComponentsWithStats(m.astype(np.uint8));m=(l==1+s[1:,4].argmax()).astype(np.uint8)
@@ -38,16 +38,16 @@ ui=cv2.resize(cv2.imread('ui.png'),(1254*S,1254*S),interpolation=cv2.INTER_AREA)
 d=cv2.distanceTransform((A>.5).astype(np.uint8),cv2.DIST_L2,5)/S
 ui*=(1-.22*np.exp(-d/5))[...,None]
 yy,xx=np.mgrid[0:1254*S,0:1254*S]/S
-g=np.clip(1-np.abs((xx-795)*.8+(yy-300)*.55+95)/62,0,1)*.10
+g=np.clip(1-np.abs((xx-830)*.8+(yy-300)*.55+95)/62,0,1)*.10
 ui=ui+(255-ui)*g[...,None]
 out=ui*A[...,None]+cl*(1-A[...,None])
 # camera: clean punch hole
-cv2.circle(ui0:=out.astype(np.uint8).copy(),(int(797.5*S*8),int(141.5*S*8)),int(10.6*S*8),(26,24,24),-1,cv2.LINE_AA,3)
-cv2.circle(ui0,(int(797.5*S*8),int(141.5*S*8)),int(6*S*8),(48,40,38),-1,cv2.LINE_AA,3);cv2.circle(ui0,(int(797.5*S*8),int(141.5*S*8)),int(3.6*S*8),(20,14,12),-1,cv2.LINE_AA,3)
-cv2.circle(ui0,(int(795.6*S*8),int(139.6*S*8)),int(1.3*S*8),(190,170,160),-1,cv2.LINE_AA,3);out=ui0.astype(np.float32)
+cv2.circle(ui0:=out.astype(np.uint8).copy(),(int(832*S*8),int(155*S*8)),int(10.6*S*8),(26,24,24),-1,cv2.LINE_AA,3)
+cv2.circle(ui0,(int(832*S*8),int(155*S*8)),int(6*S*8),(48,40,38),-1,cv2.LINE_AA,3);cv2.circle(ui0,(int(832*S*8),int(155*S*8)),int(3.6*S*8),(20,14,12),-1,cv2.LINE_AA,3)
+cv2.circle(ui0,(int(830.1*S*8),int(153.1*S*8)),int(1.3*S*8),(190,170,160),-1,cv2.LINE_AA,3);out=ui0.astype(np.float32)
 # balls
-B=[('telebirr',612.5,291.5,50),('send',565,485.5,54),('cardless',510.5,689.5,54),('airtime',459.5,879.5,50),
-   ('nibtap',981,291.5,50),('banks',1028.5,485.5,54),('card',1076,689.5,54),('wallet',1129.5,879.5,50)]
+B=[('telebirr',672.5,324.5,46),('send',604.5,528,52),('cardless',567.5,706,52),('airtime',533,874,52),
+   ('nibtap',985,320,49),('banks',1030,522,53),('card',1066.5,707,54),('wallet',1096.5,884,54)]
 W={'telebirr':1.02,'send':1.08,'cardless':1.16,'airtime':1.0,'nibtap':1.04,'banks':1.02,'card':1.1,'wallet':1.02}
 for n,cx,cy,r in B:
     ic=cv2.imread(f'ic_{n}.png',-1).astype(np.float32)
@@ -69,4 +69,4 @@ for n,cx,cy,r in B:
     roi[:]=roi*(1-al)+col*(1-hi)+roi*al*hi
 out=out.clip(0,255).astype(np.uint8)
 cv2.imwrite('../../source/photo_tree_phone.png',out)
-cv2.imwrite('/tmp/a.png',out[180:1920,860:2340])
+cv2.imwrite('/tmp/a.png',out[240:1960,940:2400])
