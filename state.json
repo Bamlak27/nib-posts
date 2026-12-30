@@ -1710,9 +1710,9 @@
   },
   "nib-gena": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "Ethiopian Christmas (Gena) greeting + NIBtera Online",
-   "headline": "መልካም / የገና በዓል / ይሁንላችሁ!",
+   "headline": "የበዓል ድባብን / ከንብተራ ኦንላይን / ጋር!",
    "source": "source/nib-gena.html",
    "file": "source/renders/nib-gena.png",
    "models": [
@@ -1722,11 +1722,12 @@
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), last image in chat",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b336b4b-43e0-83e8-bf13-e2170c29087c",
    "claude_chat": "Dec 29 2026, Ethiopian Christmas holiday post",
-   "font": "Nokia (መልካም, ይሁንላችሁ!) white + AZ Alkmar (የገና በዓል) honey, tilted -4deg",
+   "font": "Nokia (የበዓል ድባብን, ጋር!) white + AZ Alkmar (ከንብተራ ኦንላይን) honey, tilted -4deg",
    "note": "Homepage UI overlaid in code (work/gena/build3.py). No year on the design.",
    "feedback_log": [
     "v2 (Bamlak Dec 29): standing and about to play, normal hands, lived-in hat, all sticks same colour, players scattered in action, new tagline in Nokia + AZ; keep natural environment and Sony 30mm look",
-    "v3 (Bamlak Dec 29): man upright, off to the side, distracted by phone with stick hanging; players closer and playing the ball in the middle; hat softer/more lived in; keep natural look, tagline, phone"
+    "v3 (Bamlak Dec 29): man upright, off to the side, distracted by phone with stick hanging; players closer and playing the ball in the middle; hat softer/more lived in; keep natural look, tagline, phone",
+    "v4 (Bamlak Dec 30): tagline changed to የበዓል ድባብን ከንብተራ ኦንላይን ጋር!; image unchanged"
    ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -1737,10 +1738,10 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 358,
-    "reply_to": 356,
-    "file_size": 3160017,
-    "sent": "Canva export v3 (pro, 1654px) via export URL"
+    "message_id": 392,
+    "reply_to": 358,
+    "file_size": 3212770,
+    "sent": "Canva export v4 (pro, 1654px) via export URL"
    }
   },
   "nib-gena-bonus": {
