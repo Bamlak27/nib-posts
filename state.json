@@ -1824,7 +1824,7 @@
   },
   "nibtera-remit-gena": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Remit (Ethiopian Christmas)",
    "headline": "ለበዓል ለወዳጅ ዘመድዎ / ከልዩ ማበረታቻ ጋር / በንብተራ ሬሚት ገንዘብዎን ይላኩ!",
    "source": "source/nibtera-remit-gena.html",
@@ -1849,10 +1849,11 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 385,
-    "file_size": 3242034,
+    "message_id": 387,
+    "file_size": 3221295,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
-   }
+   },
+   "v2_changes": "real jebena and plain tree balls (composited from a ChatGPT edit in the original chat); headline moved right, colour split after first word"
   },
   "nibtera-genna-shopping": {
    "status": "awaiting_review",
