@@ -1933,7 +1933,20 @@
    "claude_chat": "Dec 30 2026, QR Christmas merchant with Male Model 2",
    "feedback_log": [
     "v1 (Bamlak Dec 30): merchant side, Male Model 2, Christmas tree + gifts on counter, off-brand attire (burgundy jumper, grey apron), new indoor place (toy and gift shop), same QR taglines"
-   ]
+   ],
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBh6hB1zQyQBrLK1",
+    "page_number": 33,
+    "image_locator": "PBh6hB1zQyQBrLK1-LBtKx9pcbDjfY61R"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 398,
+    "file_size": 2909897,
+    "sent": "Canva pro export v1 via export URL"
+   },
+   "file_note": "Telegram got the Canva pro export by URL; repo holds the 1654 render"
   }
  },
  "standing_rules": [
