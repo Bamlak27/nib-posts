@@ -1,18 +1,18 @@
 <!doctype html><meta charset="utf-8"><link rel="stylesheet" href="remit2_common.css"><style>
 .scene{left:0;top:0;width:1254px;height:1254px;object-fit:cover}
-.scrim{left:0;right:0;bottom:0;height:500px;background:linear-gradient(180deg,rgba(94,48,14,0),rgba(88,44,12,.6) 27%,rgba(88,44,12,.86) 48%,rgba(94,48,14,.96) 78%)}
+.scrim{left:0;right:0;bottom:0;height:500px;background:linear-gradient(180deg,rgba(94,48,14,0),rgba(88,44,12,.6) 27%,rgba(88,44,12,.86) 48%,rgba(94,48,14,.97) 78%)}
 .hex{left:0;right:0;bottom:0;height:560px;opacity:.55}
 .glow{left:127px;top:760px;width:1000px;height:420px;background:radial-gradient(closest-side,rgba(253,185,19,.28),rgba(253,185,19,0))}
-.pw{left:0;right:0;top:822px;text-align:center}
+.pw{left:0;right:0;top:819px;text-align:center}
 .pill{display:inline-block;font-family:NokiaB;font-size:66px;line-height:1;white-space:nowrap;color:#81481d;-webkit-text-stroke:2px #81481d;background:#fdb913;border-radius:999px;padding:10px 40px 14px;box-shadow:0 8px 20px rgba(50,22,4,.4)}
-.h{left:0;right:0;top:922px;text-align:center;font-family:NokiaB;font-size:108px;line-height:1;white-space:nowrap;color:#fff;-webkit-text-stroke:4px #fff;transform:skewX(-9deg);text-shadow:0 6px 16px rgba(50,22,4,.55)}
+.h{left:0;right:0;top:915px;text-align:center;font-family:NokiaB;font-size:108px;line-height:1;white-space:nowrap;color:#fff;-webkit-text-stroke:4px #fff;transform:skewX(-9deg);text-shadow:0 6px 16px rgba(50,22,4,.55)}
 .h b{font-weight:400;color:#fdb913;-webkit-text-stroke:4px #fdb913}
-.dlr{left:0;right:0;top:1050px;text-align:center}
+.dlr{left:0;right:0;top:1034px;text-align:center}
 .dl{font-family:NokiaB;font-size:21px;line-height:1;color:#fdb913;-webkit-text-stroke:.4px #fdb913;white-space:nowrap}
 .cta{display:flex;gap:9px;justify-content:center;margin:9px auto 0;zoom:.72}
 .br{width:300px;filter:drop-shadow(0 10px 14px rgba(35,14,0,.5))}
-.bl{left:-34px;bottom:110px}.brr{right:-34px;bottom:110px;transform:scaleX(-1)}
-.ft{left:0;right:0;bottom:0;height:118px;background:#81481d;border-top:4px solid #fdb913}
+.bl{left:-34px;bottom:104px}.brr{right:-34px;bottom:104px;transform:scaleX(-1)}
+.ft{left:44px;right:44px;bottom:30px;height:104px;background:#fdb913;border-radius:999px;box-shadow:0 10px 24px rgba(40,16,2,.45)}
 .ft img{position:absolute;display:block}
 .sp{pointer-events:none}
 </style>
@@ -41,9 +41,9 @@ hx.innerHTML=s;
 const S=[[232,186,9],[1106,196,8],[52,560,10],[212,770,9],[1062,790,9],[1212,640,10]];
 sp.innerHTML=S.map(([x,y,r])=>`<path d="M${x} ${y-r*2}Q${x} ${y} ${x+r*2} ${y}Q${x} ${y} ${x} ${y+r*2}Q${x} ${y} ${x-r*2} ${y}Q${x} ${y} ${x} ${y-r*2}Z" fill="#ffe08a" style="filter:drop-shadow(0 0 7px #fdb913)"/>`).join('');
 // footer: four pieces, equal gaps
-(async()=>{const P=[['c_soc.png',68],['c_qr.png',62],['c_hot.png',58],['sig_text_yellow.png',58]],F=document.getElementById('ft'),M=62,T=1254,els=[];
+(async()=>{const P=[['br_soc.png',64],['br_qr.png',60],['br_hot.png',55],['sig_text_brown.png',54]],F=document.getElementById('ft'),M=48,T=1166,els=[];
 for(const[n,h]of P){const e=new Image();e.src=n;await e.decode();e.style.height=h+'px';e.w=h*e.naturalWidth/e.naturalHeight;els.push(e)}
-const g=(T-2*M-els.reduce((a,e)=>a+e.w,0))/3;let x=M;els.forEach((e,i)=>{e.style.left=x+'px';e.style.top=(114-P[i][1])/2+'px';F.appendChild(e);x+=e.w+g});
-const a=new Image();a.src='sig_arc_yellow.png';await a.decode();const l=els[3];a.style.cssText=`position:absolute;width:132px;right:${M}px;top:1px`;F.appendChild(a);l.style.top='43px';
+const g=(T-2*M-els.reduce((a,e)=>a+e.w,0))/3;let x=M;els.forEach((e,i)=>{e.style.left=x+'px';e.style.top=(104-P[i][1])/2+'px';F.appendChild(e);x+=e.w+g});
+const a=new Image();a.src='sig_arc_brown.png';await a.decode();const l=els[3];a.style.cssText=`position:absolute;width:118px;right:${M+6}px;top:3px`;F.appendChild(a);l.style.top='40px';
 })();
 </script>
