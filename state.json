@@ -1898,7 +1898,20 @@
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34af29-effc-83e8-bb17-4345c52e8286",
    "claude_chat": "Dec 30 2026, Christmas tree phone design",
    "note": "App home screen re-arranged to the tree shape with the exact icons, wording and colours; Promo banner left out",
-   "feedback_log": []
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBlwmTbcjD6zRy89",
+    "page_number": 32,
+    "locator": "PBlwmTbcjD6zRy89-LBhXrGbttb2NnW6K"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 389,
+    "file_size": 2635436,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
