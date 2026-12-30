@@ -1862,9 +1862,9 @@
   },
   "nibtera-genna-shopping": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "NIBtera Online (Ethiopian Christmas holiday shopping)",
-   "headline": "የበዓል ሸመታዎን / በንብተራ ኦንላይን ቀለል!",
+   "headline": "የበዓል ግብይትዎን / በንብተራ ኦንላይን ቀለል፣ ፈጠን ያድርጉ!",
    "source": "source/nibtera-genna-shopping.html",
    "file": "source/renders/nibtera-genna-shopping.png",
    "models": [
@@ -1875,7 +1875,9 @@
    "image_chat_url": "https://chatgpt.com/c/6a9a712b-2290-83ea-b4d7-a1d14edcd6f8",
    "claude_chat": "Dec 30 2026, Genna remake of the sheep post",
    "note": "Homepage UI overlaid in code (work/genasheep/build.py); raw scene work/genasheep/scene_raw.png",
-   "feedback_log": [],
+   "feedback_log": [
+    "2026-12-30: new tagline (Bamlak)"
+   ],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
     "design_title": "NIB Graphics 2",
@@ -1885,9 +1887,9 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 386,
-    "file_size": 3652844,
-    "sent": "Canva export v1 (pro, 1654px) via export URL"
+    "message_id": 404,
+    "file_size": 3619190,
+    "sent": "Canva export v2 (pro) via export URL, reply to 386"
    }
   },
   "nibtera-tree-phone": {
