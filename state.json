@@ -1821,6 +1821,25 @@
     "file_size": 2281499,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
    }
+  },
+  "nibtera-remit-gena": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Remit (Ethiopian Christmas)",
+   "headline": "ለበዓል ለወዳጅ ዘመድዎ / ከልዩ ማበረታቻ ጋር / በንብተራ ሬሚት ገንዘብዎን ይላኩ!",
+   "source": "source/nibtera-remit-gena.html",
+   "file": "source/renders/nibtera-remit-gena.png",
+   "models": [
+    "NIB Male Model 1 (abroad, sender)",
+    "NIB Female Model 4 (Addis, receiver)"
+   ],
+   "service_source": "Bamlak (Dec 30)",
+   "inspo": "https://www.pinterest.com/pin/927389748263139721/",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), last image in chat",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b34a7f9-d128-83ea-aa84-701709a85e68",
+   "claude_chat": "Dec 30 2026, Christmas Remit design",
+   "note": "Raw 1254 image: source/photo_remit_gena_raw.png",
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2521,6 +2540,14 @@
    "bg": "cool white with faint world map and snow, pine corners bottom",
    "footer": "full-width yellow band, brown pieces",
    "logos": "plain, no pills"
+  },
+  "nibtera-remit-gena": {
+   "headline": "upper-left, white + large honey lines on the dusk sky, last word brown past the seam, honey pill under",
+   "subject": "vertical half split, two people back to back in the centre: Male Model 1 abroad in snow left, Female Model 4 in Addis living room right; dollar-bill arc phone to phone over their heads",
+   "support": "one-line yellow download text over badges, centred low",
+   "bg": "full photo, snowy brick city left / living room with Christmas tree, sefed, Genna sticks, jebena right",
+   "footer": "full-width brown band, honey pieces, yellow bee arc inside the band",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
