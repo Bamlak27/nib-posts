@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><link rel="stylesheet" href="remit2_common.css"><style>
+body{background:#eef2f7}
+.bg{left:0;top:0;width:1254px;height:1254px;background:radial-gradient(circle at 48% 34%,#fff 0,#f7f9fc 34%,#e6ebf2 78%,#dfe6ef 100%)}
+.map{left:0;top:0;opacity:.62;filter:blur(.5px)}
+.lg,.rl{background:none;box-shadow:none;padding:0}.lg{left:62px;top:46px}.rl{right:62px;top:40px}
+.lg img{height:62px}.rl img{height:82px}
+.c{left:0;right:0;text-align:center;font-family:NokiaB;line-height:1;white-space:nowrap;color:#81481d}
+.pw{left:0;right:0;top:162px;text-align:center}
+.pill{display:inline-block;font-family:NokiaB;font-size:41px;line-height:1;white-space:nowrap;color:#81481d;-webkit-text-stroke:.6px #81481d;background:#fdb913;border-radius:999px;padding:12px 32px 14px}
+.num{left:273px;top:238px;width:712px;filter:drop-shadow(0 12px 12px rgba(40,50,70,.28))}
+.h2{top:614px;font-size:104px;-webkit-text-stroke:3px #81481d}
+.h3{top:722px;font-size:54px;-webkit-text-stroke:1.4px #81481d}
+.gr{top:1031px;font-size:47px;-webkit-text-stroke:1.2px #81481d}
+.hx{position:absolute;filter:drop-shadow(7px 13px 11px rgba(20,28,45,.42))}
+.ft{left:0;top:1112px;width:1254px;height:142px;background:#fdb913}.ft img{position:absolute;display:block}
+.deco{left:0;top:0;width:1254px;height:1254px;overflow:hidden}.deco>*{position:absolute;display:block}
+</style>
+<div class="bg"></div><img class="map" src="snow_map.svg">
+<div class="deco" id="deco"></div>
+<div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo_clear.png"></div>
+<div class="pw"><span class="pill">ለበዓሉ በባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ እስከ</span></div>
+<img class="num" src="gena_balls_10.png">
+<div class="c h2">ጉርሻ ጨምረን</div>
+<div class="c h3">በክብር እንሸኝዎታል!</div>
+<div id="hexes" style="left:0;top:0"></div>
+<div class="c gr">እንኳን ለብርሃነ ልደቱ በሰላም አደረሳችሁ!</div>
+<div class="ft" id="ft"></div>
+<script>
+// partner tiles, same ring as the New Year post (centre x, centre y, width)
+const H=[['western',137,398,188],['swift',178,628,196],['mastercard',360,850,184],['ria',627,890,196],['moneygram',894,850,190],['kacha',1070,628,192],['dahabshiil',1115,398,188]];
+const hx=document.getElementById('hexes');
+H.forEach(([k,x,y,w])=>{const e=new Image();e.className='hx';e.src='gb_'+k+'.png';e.style.width=w+'px';e.decode().then(()=>{const h=w*e.naturalHeight/e.naturalWidth;e.style.left=(x-w/2)+'px';e.style.top=(y-h/2)+'px'});hx.appendChild(e)});
+// footer: fixed four pieces, equal gaps, centred
+const F=document.getElementById('ft'),W=1254,HH=142,M=62;
+Promise.all(['br_soc','br_qr','br_hot','br_sig'].map(n=>{const e=new Image();e.src=n+'.png';return e.decode().then(()=>e)})).then(E=>{
+ const h=[74,64,64,120],ws=E.map((e,i)=>e.naturalWidth/e.naturalHeight*h[i]),gap=(W-2*M-ws.reduce((a,b)=>a+b))/3;let x=M;
+ const t=[39,44,44,8];
+ E.forEach((e,i)=>{e.style.cssText=`left:${x}px;top:${t[i]}px;height:${h[i]}px`;F.appendChild(e);x+=ws[i]+gap});});
+// pine corners, tucked behind the footer
+const D=document.getElementById('deco');
+[['left:-46px',''],['right:-46px',';transform:scaleX(-1)']].forEach(([a,b])=>{const e=new Image();e.src='gena_branch_rg.png';e.style.cssText=a+';top:828px;width:300px;filter:drop-shadow(0 8px 9px rgba(30,45,65,.3))'+b;D.appendChild(e)});
+// soft snow
+let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;
+for(let i=0;i<120;i++){const x=R()*1254,y=R()*1100,r=1.5+R()*R()*9;const d=document.createElement('div');
+ d.style.cssText=`left:${x}px;top:${y}px;width:${r*2}px;height:${r*2}px;border-radius:50%;background:#fff;opacity:${.5+R()*.5};filter:blur(${r>5?2:.6}px);box-shadow:0 1px 4px rgba(120,140,170,.35)`;D.appendChild(d)}
+</script>
