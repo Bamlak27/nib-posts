@@ -1745,7 +1745,7 @@
   },
   "nib-gena-bonus": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "Up to 10% bonus on money received/exchanged (remittance partners), Ethiopian Christmas edition",
    "headline": "ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ / እስከ 10% ጉርሻ / ጨምረን በክብር እንሸኝዎታል!",
    "source": "source/nib-gena-bonus.html",
@@ -1754,7 +1754,6 @@
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), last image in chat",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b337e06-b88c-83ea-b9e4-4c1821e67c90",
    "claude_chat": "Dec 29 2026, Genna version of the New Year 10% bonus post",
-   "note": "Partner tiles cut from the New Year post (work/genabonus/cut_logos.py); scene built by work/genabonus/build_scene.py .785 750. Keep the two sticks mirrored: a ring of sticks bending one way reads as a swastika.",
    "feedback_log": [],
    "canva_page": {
     "design_id": "DAHeodMOT5w",
@@ -1765,14 +1764,15 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 363,
-    "file_size": 1273287
+    "message_id": 382,
+    "file_size": 2065272
    },
-   "v2_changes": "Bamlak: centre is only NIB disc + crossed sticks; removed wheat, sefed, fendisha, tibeb strip, lights; footer restyled like the fraud-warning post. Built in code (work/genabonus/build_clean.py), no new image generation."
+   "v2_changes": "Bamlak: centre is only NIB disc + crossed sticks; removed wheat, sefed, fendisha, tibeb strip, lights; footer restyled like the fraud-warning post. Built in code (work/genabonus/build_clean.py), no new image generation.",
+   "design_note": "Christmas tree centre (no sticks/logo), branches and hanging baubles, greeting above footer. Art: source/gena_tree.png, gena_branch.png from ChatGPT chat 6b337e06-b88c-83ea-b9e4-4c1821e67c90."
   },
   "nib-gena-bonus-light": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "service": "Up to 10% bonus on money received/exchanged (remittance partners), Ethiopian Christmas edition",
    "headline": "ከባንካችን ገንዘብ ሲቀበሉ እና ሲመነዝሩ / እስከ 10% ጉርሻ / ጨምረን በክብር እንሸኝዎታል!",
    "source": "source/nib-gena-bonus.html",
@@ -1781,7 +1781,6 @@
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), last image in chat",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b337e06-b88c-83ea-b9e4-4c1821e67c90",
    "claude_chat": "Dec 29 2026, Genna version of the New Year 10% bonus post",
-   "note": "Partner tiles cut from the New Year post (work/genabonus/cut_logos.py); scene built by work/genabonus/build_scene.py .785 750. Keep the two sticks mirrored: a ring of sticks bending one way reads as a swastika.",
    "feedback_log": [],
    "canva_page": {
     "design": "DAHeodMOT5w",
@@ -1790,10 +1789,11 @@
    },
    "telegram": {
     "chat_id": 6864763984,
-    "message_id": 362,
-    "file_size": 1071866
+    "message_id": 383,
+    "file_size": 1906150
    },
-   "v2_changes": "Light-background variant of nib-gena-bonus v3 (source/nib-gena-bonus-light.html, build_clean.py light)."
+   "v2_changes": "Light-background variant of nib-gena-bonus v3 (source/nib-gena-bonus-light.html, build_clean.py light).",
+   "design_note": "Christmas tree centre (no sticks/logo), branches and hanging baubles, greeting above footer. Art: source/gena_tree.png, gena_branch.png from ChatGPT chat 6b337e06-b88c-83ea-b9e4-4c1821e67c90."
   }
  },
  "standing_rules": [
