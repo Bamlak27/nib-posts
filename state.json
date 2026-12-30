@@ -1853,6 +1853,36 @@
     "file_size": 3242034,
     "sent": "Canva export v1 (pro, 1654px) via export URL"
    }
+  },
+  "nibtera-genna-shopping": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "NIBtera Online (Ethiopian Christmas holiday shopping)",
+   "headline": "የበዓል ሸመታዎን / በንብተራ ኦንላይን ቀለል!",
+   "source": "source/nibtera-genna-shopping.html",
+   "file": "source/renders/nibtera-genna-shopping.png",
+   "models": [
+    "NIB Male Model 1"
+   ],
+   "inspo": "Bamlak's own unused holiday post (Sep 4 2026, man with sheep in floral shirt)",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 2 of 2",
+   "image_chat_url": "https://chatgpt.com/c/6a9a712b-2290-83ea-b4d7-a1d14edcd6f8",
+   "claude_chat": "Dec 30 2026, Genna remake of the sheep post",
+   "note": "Homepage UI overlaid in code (work/genasheep/build.py); raw scene work/genasheep/scene_raw.png",
+   "feedback_log": [],
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "design_title": "NIB Graphics 2",
+    "page_id": "PBXxLCVJ19ZvH9gM",
+    "page_number": 31,
+    "locator": "PBXxLCVJ19ZvH9gM-LBFtrbBd07qTSHx3"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 386,
+    "file_size": 3652844,
+    "sent": "Canva export v1 (pro, 1654px) via export URL"
+   }
   }
  },
  "standing_rules": [
@@ -2561,6 +2591,14 @@
    "bg": "full photo, snowy brick city left / living room with Christmas tree, sefed, Genna sticks, jebena right",
    "footer": "full-width brown band, honey pieces, yellow bee arc inside the band",
    "logos": "NIB white pill left, NIBtera Remit white pill right"
+  },
+  "nibtera-genna-shopping": {
+   "headline": "lower-centre: honey pill with brown text, then one slanted line honey + white",
+   "subject": "Male Model 1 centred, sheep on shoulders, gold phone right; white men's habesha libs + netela",
+   "support": "one-line yellow download text over badges, centred low; pine and bauble branches in both lower corners",
+   "bg": "full photo, Genna market at dusk: fairy lights, two Christmas trees, sefed, candles, Genna sticks, grass",
+   "footer": "floating honey pill, brown pieces, brown bee arc inside",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
