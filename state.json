@@ -1950,7 +1950,7 @@
   },
   "nib-mastercard-glass": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "Nib Mastercard",
    "headline": "ካርድዎ በእጅዎ! / ዓለም አቀፍ ግብይት በቀላሉ!",
    "source": "source/nib-mastercard-glass.html",
@@ -1966,8 +1966,8 @@
     "page_id": "PBCq51072NmPNwwn",
     "page_number": 34
    },
-   "telegram_message_id": 400,
-   "telegram_file_size": 2255850,
+   "telegram_message_id": 401,
+   "telegram_file_size": 2572632,
    "note": "Telegram got the Canva pro export; not opened from the sandbox."
   }
  },
@@ -2706,8 +2706,8 @@
    "headline": "top-left single line, brown, with brown pill tagline",
    "subject": "woman thumbs up inside giant glass card, head breaking out",
    "support": "giant see-through Mastercard",
-   "bg": "yellow with very light honeycomb",
-   "footer": "yellow band with brown Follow Us cap"
+   "bg": "blurred Singapore under yellow with light honeycomb; city inside card",
+   "footer": "brown band with yellow Follow Us cap"
   }
  },
  "feedback_log": [
