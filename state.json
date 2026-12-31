@@ -2006,9 +2006,9 @@
   },
   "nibtera-xmas-story": {
    "status": "awaiting_review",
-   "version": 2,
+   "version": 3,
    "service": "NIBtera Online (holiday post 4:5)",
-   "headline": "የበዓል ግብይትን በንብተራ እናሳምር!",
+   "headline": "የበዓል ግብይታችንን በንብተራ እናሳምር!",
    "source": "source/nibtera-xmas-45.html",
    "compositor": "work/xmasstory/comp45.py then fg45.py (run from source/); render_story.py ... 1350",
    "file": "source/renders/nibtera-xmas-45.png",
@@ -2029,7 +2029,8 @@
     "sent": "Canva pro export v2 via export URL; v1 msg 409"
    },
    "feedback_log": [
-    "v2 (Bamlak Dec 31): lights must form a Christmas tree on the tilted phone exactly like the inspo; string ends on the star, not the tagline; tagline at the bottom; inspo ratio (4:5) instead of 9:16"
+    "v2 (Bamlak Dec 31): lights must form a Christmas tree on the tilted phone exactly like the inspo; string ends on the star, not the tagline; tagline at the bottom; inspo ratio (4:5) instead of 9:16",
+    "v3 (Bamlak Dec 31): tagline ግብይትን -> ግብይታችንን"
    ]
   }
  },
