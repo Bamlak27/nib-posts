@@ -2032,8 +2032,17 @@
     "v2 (Bamlak Dec 31): lights must form a Christmas tree on the tilted phone exactly like the inspo; string ends on the star, not the tagline; tagline at the bottom; inspo ratio (4:5) instead of 9:16",
     "v3 (Bamlak Dec 31): tagline ግብይትን -> ግብይታችንን",
     "v4 (Bamlak Dec 31): download line + store badges moved to open space top-left, badges stacked",
-    "v5 (Bamlak Dec 31): removed download line and store badges; added ኦንላይን after ንብተራ"
-   ]
+    "v5 (Bamlak Dec 31): removed download line and store badges; added ኦንላይን after ንብተራ",
+    "Dec 31: Bamlak approved the still v5 (\"It's great!\"), asked for animation + SFX"
+   ],
+   "animation": {
+    "version": 1,
+    "file": "posts/nibtera-xmas-45-anim.mp4",
+    "source": "source/anim45/ (prep.py, build.py, render.py, sfx.py) -> source/nibtera-xmas-45-anim.html",
+    "spec": "10s 1080x1350 30fps, SFX only (no music)",
+    "sfx": "recorded samples, Versilian Community Sample Library, CC0",
+    "telegram_message_id": 414
+   }
   }
  },
  "standing_rules": [
