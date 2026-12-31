@@ -2043,6 +2043,20 @@
     "sfx": "recorded samples, Versilian Community Sample Library, CC0",
     "telegram_message_id": 414
    }
+  },
+  "nib-newyear-2027": {
+   "version": 1,
+   "file": "source/renders/nib-newyear-2027.png",
+   "note": "Canva export not downloadable here (proxy 403); Telegram got Canva export URL directly",
+   "telegram_message_id": 415,
+   "telegram_file_size": 1148764,
+   "image_chat_url": null,
+   "image_source": "code-drawn balloon (work/ny2027/balloon.py); Chrome extension disconnected",
+   "canva_page": {
+    "design_id": "DAHeodMOT5w",
+    "page_id": "PBT3TcwY6BRZdTCm",
+    "page_number": 38
+   }
   }
  },
  "standing_rules": [
@@ -2798,6 +2812,14 @@
    "bg": "warm brown Christmas bokeh, baubles, pine corners",
    "footer": "floating honey pill, brown pieces, yellow bee arc rising above",
    "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nib-newyear-2027": {
+   "headline": "centre: HAPPY caps + New Year brown script under the balloons",
+   "subject": "gold foil balloon 2027 top-centre with brown strings, 3 gold stars",
+   "support": "store badges centred",
+   "bg": "cream with soft small honeycomb fading in from right (as approved Christmas post)",
+   "footer": "yellow wave band, brown pieces, bee arc rising",
+   "logos": "plain NIB left, plain NIBtera Online right"
   }
  },
  "feedback_log": [
