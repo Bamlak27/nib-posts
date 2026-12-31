@@ -46,12 +46,21 @@ cv2.circle(ui0:=out.astype(np.uint8).copy(),(int(832*S*8),int(155*S*8)),int(10.6
 cv2.circle(ui0,(int(832*S*8),int(155*S*8)),int(6*S*8),(48,40,38),-1,cv2.LINE_AA,3);cv2.circle(ui0,(int(832*S*8),int(155*S*8)),int(3.6*S*8),(20,14,12),-1,cv2.LINE_AA,3)
 cv2.circle(ui0,(int(830.1*S*8),int(153.1*S*8)),int(1.3*S*8),(190,170,160),-1,cv2.LINE_AA,3);out=ui0.astype(np.float32)
 # balls
-B=[('telebirr',672.5,324.5,46),('send',604.5,528,52),('cardless',567.5,706,52),('airtime',533,874,52),
+B=[('telebirr',672.5,324.5,46),('banking',604.5,528,52),('cardless',567.5,706,52),('airtime',533,874,52),
    ('nibtap',985,320,49),('banks',1030,522,53),('card',1066.5,707,54),('wallet',1096.5,884,54)]
-W={'telebirr':1.02,'send':1.08,'cardless':1.16,'airtime':1.0,'nibtap':1.04,'banks':1.02,'card':1.1,'wallet':1.02}
+W={'telebirr':1.02,'send':1.08,'cardless':1.16,'airtime':1.0,'nibtap':1.04,'banks':1.02,'card':1.1,'wallet':1.02,'banking':1.08}
 for n,cx,cy,r in B:
     ic=cv2.imread(f'ic_{n}.png',-1).astype(np.float32)
-    w=W[n]*r;k=ic.shape[1]/w
+    # richer icon colour: solid brand brown for line icons, deeper saturation for coloured ones
+    if n in ('banking','cardless','card','airtime','wallet'):
+        ic[...,:3]=(29,72,129)
+        ic[...,3]=np.clip(cv2.dilate(ic[...,3],np.ones((3,3)))*1.35,0,255)
+    else:
+        hs=cv2.cvtColor(ic[...,:3].astype(np.uint8),cv2.COLOR_BGR2HSV).astype(np.float32)
+        hs[...,1]=np.clip(hs[...,1]*1.35,0,255);hs[...,2]*=.93
+        ic[...,:3]=cv2.cvtColor(hs.astype(np.uint8),cv2.COLOR_HSV2BGR)
+        ic[...,3]=np.clip(ic[...,3]*1.4,0,255)
+    w=W[n]*r*1.1;k=ic.shape[1]/w
     R_=int(r*S);X,Y=int(round(cx*S)),int(round(cy*S))
     v,uq=np.mgrid[-R_:R_+1,-R_:R_+1].astype(np.float32)/S
     rr=np.sqrt(uq*uq+v*v)/r;th=np.arcsin(np.minimum(rr,.999))/np.maximum(rr,1e-4)  # sphere bulge
@@ -62,9 +71,12 @@ for n,cx,cy,r in B:
     q=cv2.remap(p,mx,my,cv2.INTER_LINEAR);al=q[...,3:]/255
     roi=out[Y-R_:Y+R_+1,X-R_:X+R_+1]
     L=roi@np.float32([.114,.587,.299]);ref=np.percentile(L[rr<.7],50)
-    sh=np.clip(L/ref,.72,1.06)[...,None]
-    col=q[...,:3]*sh
-    hi=np.clip((L-ref*1.075)/14,0,1)[...,None]*.55
+    # white ball base, keeping the original shading and glints
+    wb=np.float32([250,253,255])*np.clip(1+(L/ref-1)*.6,.76,1.0)[...,None]
+    wt=np.clip((.99-rr)/.06,0,1)[...,None]*.92
+    roi[:]=roi*(1-wt)+wb*wt
+    col=q[...,:3]*np.clip(L/ref,.88,1.0)[...,None]
+    hi=np.clip((L-ref*1.075)/14,0,1)[...,None]*.25
     al=al*(rr<.97)[...,None]
     roi[:]=roi*(1-al)+col*(1-hi)+roi*al*hi
 out=out.clip(0,255).astype(np.uint8)
