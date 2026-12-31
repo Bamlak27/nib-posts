@@ -1974,6 +1974,32 @@
    "telegram_message_id": 401,
    "telegram_file_size": 2572632,
    "note": "Telegram got the Canva pro export; not opened from the sandbox."
+  },
+  "nib-genna-gift": {
+   "status": "awaiting_review",
+   "version": 1,
+   "service": "Genna holiday shopping: all NIB digital payment channels (NIBtera Online app, NIB debit card, NIBtera POS, NIBtera QR, NIBtera USSD)",
+   "headline": "መልካም የገና በዓል! / ለበዓል ግብይትዎ / ብዙ አማራጭ አለዎት!",
+   "source": "source/nib-genna-gift.html",
+   "file": "source/renders/nib-genna-gift.png",
+   "model": "NIB Female Model 1",
+   "inspo": "https://www.pinterest.com/pin/1072278992546731572/ (woman offering a gift box, Christmas trees in corners)",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 2 (zoomed-out edit)",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3607d8-6ed0-83ea-9f91-cd34781098ef",
+   "compositor": "work/gennagift/comp.py (exact homepage UI, QR stand sheet and NIB card overlaid in code)",
+   "claude_chat": "Dec 31 2026, Genna gift box of payment channels with Female Model 1",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PB65CddQJ3hxCPDZ",
+    "page_number": 35
+   },
+   "telegram": {
+    "message_id": 406,
+    "file_name": "0035-c3bb5ac1a7d9429f824876f9654593be.png",
+    "file_size": 2461390,
+    "note": "sent as Canva export URL; export download blocked from the sandbox so posts/ has no copy yet"
+   },
+   "feedback_log": []
   }
  },
  "standing_rules": [
@@ -2713,6 +2739,14 @@
    "support": "giant see-through Mastercard",
    "bg": "blurred Singapore under yellow with light honeycomb; city inside card",
    "footer": "brown band with yellow Follow Us cap"
+  },
+  "nib-genna-gift": {
+   "headline": "top-centre over plain wall: yellow pill greeting, brown line, yellow line with brown shadow",
+   "subject": "Female Model 1 centred waist-up offering one open gift box of 5 payment channels toward the viewer",
+   "support": "brown rounded card bottom-left with yellow download line over badges",
+   "bg": "full photo, warm Genna living room: gold trees in both lower corners, mesob, candles, gifts, ornaments top-left",
+   "footer": "full-width yellow band, brown pieces, brown bee arc rising above the band",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
   }
  },
  "feedback_log": [
