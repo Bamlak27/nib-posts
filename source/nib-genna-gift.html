@@ -18,12 +18,12 @@
 <div class="ft" id="ft"></div>
 <script>
 (async()=>{await document.fonts.load('100px NokiaB');
-// five services on one straight line, palm to palm, equal gaps: [file, height]
-const Y=796,L=52,Rt=1202,R=document.getElementById('row'),I=[];
-for(const[n,h]of[['phone',340],['pos',346],['card',140],['qr',300],['button',340]]){const e=new Image();e.src='gg_'+n+'.png';await e.decode();e.h=h;e.wd=h*e.naturalWidth/e.naturalHeight;e.n=n;I.push(e)}
-const gp=(Rt-L-I.reduce((a,e)=>a+e.wd,0))/4;let q=L;
-for(const e of I){const cx=q+e.wd/2;if(e.n=='phone'||e.n=='button'){const g=document.createElement('div');g.className='glow';g.style.cssText=`position:absolute;left:${cx}px;top:${Y}px`;R.appendChild(g)}
- e.className='it';e.style.cssText=`position:absolute;left:${cx}px;top:${Y}px;height:${e.h}px`;R.appendChild(e);q+=e.wd+gp}
+// five services in one straight row, all standing on the same line just above her palms, equal gaps: [file, height]
+const B=984,GAP=34,CX=627,R=document.getElementById('row'),I=[];
+for(const[n,h]of[['phone',306],['pos',306],['card',138],['qr',330],['button',262]]){const e=new Image();e.src='gg_'+n+'.png';await e.decode();e.h=h;e.wd=h*e.naturalWidth/e.naturalHeight;e.n=n;I.push(e)}
+let q=CX-(I.reduce((a,e)=>a+e.wd,0)+4*GAP)/2;
+for(const e of I){const cx=q+e.wd/2,cy=B-e.h/2;if(e.n=='phone'||e.n=='button'){const g=document.createElement('div');g.className='glow';g.style.cssText=`position:absolute;left:${cx}px;top:${cy}px`;R.appendChild(g)}
+ e.className='it';e.style.cssText=`position:absolute;left:${cx}px;top:${cy}px;height:${e.h}px`;R.appendChild(e);q+=e.wd+GAP}
 const P=[['br_soc.png',78],['br_qr.png',70],['br_hot.png',64],['br_sig.png',138]],F=document.getElementById('ft'),M=52,els=[];
 for(const[n,h]of P){const e=new Image();e.src=n;await e.decode();e.style.height=h+'px';e.w=h*e.naturalWidth/e.naturalHeight;els.push(e)}
 const g=(1254-2*M-els.reduce((a,e)=>a+e.w,0))/3;let x=M;els.forEach((e,i)=>{e.style.left=x+'px';e.style.top=(i==3?6:(158-P[i][1])/2)+'px';F.appendChild(e);x+=e.w+g});
