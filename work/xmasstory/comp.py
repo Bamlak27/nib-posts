@@ -17,7 +17,7 @@ a=a*region
 ring=cv2.dilate(region,np.ones((15,15),np.uint8)).astype(bool)
 mx=np.maximum(s[:,:,0],s[:,:,2])
 s[:,:,1]=np.where(ring&(s[:,:,1]>mx),mx,s[:,:,1])
-ui=Image.open(glob.glob('/tmp/claude-tool-results/*/project-files/*Homepage_Interface.PNG')[0]).convert('RGB').crop((0,0,1170,2420))
+ui=Image.open(d+'home_ui.png').convert('RGB').crop((0,0,1170,2420))
 top=ui.getpixel((500,6)); bot=ui.getpixel((60,2405))
 p=Image.new('RGB',(1170,2812),bot); dr=ImageDraw.Draw(p); dr.rectangle((0,0,1170,200),fill=top); p.paste(ui,(0,200))
 f=ImageFont.truetype('Poppins-600.ttf',46); ink=(60,40,20)
