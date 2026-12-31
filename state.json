@@ -2006,7 +2006,7 @@
   },
   "nibtera-xmas-story": {
    "status": "awaiting_review",
-   "version": 3,
+   "version": 4,
    "service": "NIBtera Online (holiday post 4:5)",
    "headline": "የበዓል ግብይታችንን በንብተራ እናሳምር!",
    "source": "source/nibtera-xmas-45.html",
@@ -2030,7 +2030,8 @@
    },
    "feedback_log": [
     "v2 (Bamlak Dec 31): lights must form a Christmas tree on the tilted phone exactly like the inspo; string ends on the star, not the tagline; tagline at the bottom; inspo ratio (4:5) instead of 9:16",
-    "v3 (Bamlak Dec 31): tagline ግብይትን -> ግብይታችንን"
+    "v3 (Bamlak Dec 31): tagline ግብይትን -> ግብይታችንን",
+    "v4 (Bamlak Dec 31): download line + store badges moved to open space top-left, badges stacked"
    ]
   }
  },
