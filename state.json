@@ -2122,7 +2122,7 @@
   },
   "nibtera-remit-snowglobe": {
    "status": "awaiting_review",
-   "version": 1,
+   "version": 2,
    "size": 1654,
    "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 1",
    "claude_chat": "Jan 1 2027, three Genna holiday posts (Online, QR, Remit)",
@@ -2138,7 +2138,7 @@
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3749ec-97c0-83ea-9fca-46d60cdb6315",
    "source": "source/nibtera-remit-snowglobe.html",
    "file": "source/renders/nibtera-remit-snowglobe.png",
-   "note": "Snowy North American street, no Paris",
+   "note": "Snowy North American street, no Paris; v2 (2027-01-01): characters swapped in original ChatGPT chat, Telegram msg 425",
    "canva_page": {
     "design": "DAHeodMOT5w",
     "page_id": "PB2stQMQTrC8pCCm",
@@ -2150,7 +2150,8 @@
     "message_id": 419,
     "file_name": "0041-a0ce32a9408a437f92c840cd6ecbd532.png",
     "file_size": 3411355
-   }
+   },
+   "model": "NIB Female Model 8 (Addis) + requester-supplied male character (inside globe)"
   },
   "nibtera-referral-square": {
    "status": "awaiting_review",
@@ -2189,7 +2190,8 @@
   "Sign-off must look like the supplied yellow/honey bee-line artwork (use c_sig on brown); download tagline is ንብተራ ኦንላይንን አውርደው ይጠቀሙ! written plain, no card needed; the NIB ATM must be slim/tall like the reference (Bamlak, Nov 26)",
   "ALWAYS generate the image scene with ChatGPT (never hand-cut models); correct it with detailed prompts + face close-up references until faces match; follow the inspo placement/pose exactly; people waist-up with realistic scale to the building; empty background = honeycomb (Bamlak, Nov 26)",
   "Held objects (QR stand, cards) must be true-to-life size relative to the hands, never oversized. Ask for the smaller size inside the ChatGPT image, then overlay the exact art again at that size; never just shrink it in the design (blur) (Bamlak, Dec 16 2026)",
-  "Image edits through ChatGPT: upload the original as a ZIP (or via Attach files) because photo uploads get converted to lossy webp; ask ChatGPT to keep original pixels outside the edit and recolour on original pixels; verify sharpness (Laplacian variance) against the original before sending (Bamlak, Dec 21 2026)"
+  "Image edits through ChatGPT: upload the original as a ZIP (or via Attach files) because photo uploads get converted to lossy webp; ask ChatGPT to keep original pixels outside the edit and recolour on original pixels; verify sharpness (Laplacian variance) against the original before sending (Bamlak, Dec 21 2026)",
+  "2027-01-01: feature Female Model 1 and Male Model 2 much less; rotate other characters"
  ],
  "layouts": {
   "nibtera-apps": {
@@ -2950,7 +2952,7 @@
   },
   "nibtera-remit-snowglobe": {
    "headline": "top-left stacked: brown line, yellow line with brown shadow, brown pill",
-   "subject": "Female Model 1 right holding a snow globe with Male Model 2 inside, dollar bills floating out",
+   "subject": "Female Model 8 in Addis holding a snow globe; new male character abroad inside the globe",
    "support": "download line + badges centred low on her lap",
    "bg": "full photo, warm Addis living room, tree, jebena, candles",
    "footer": "full-width cream band, brown pieces, brown bee arc with cream glow",
