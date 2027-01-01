@@ -7,7 +7,7 @@ foot=h[h.index('(async()=>{'):h.index('</script>',h.index('(async()=>{'))]
 foot=foot.replace("(async()=>{","window.ready=(async()=>{")
 i=foot.index("const a=new Image();a.src='c_arc_y.png'"); j=foot.index("const l=els[3]")
 foot=foot[:i]+"document.getElementById('bee').style.display='block';"+foot[j:]
-words='የበዓል ግብይታችንን በንብተራ ኦንላይን'.split()
+words='የበዓል ግብይትዎን በንብተራ ኦንላይን'.split()
 html=head.replace('</style>','''
 #cam{left:0;top:0;width:1080px;height:1350px;transform-origin:540px 520px;will-change:transform}
 #cam>*{position:absolute;left:0;top:0;width:1080px;height:1350px}
@@ -34,7 +34,7 @@ const $=i=>document.getElementById(i),cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),
 const eo=x=>1-Math.pow(1-x,3),eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2,back=x=>1+2.2*Math.pow(x-1,3)+1.2*Math.pow(x-1,2);
 let sd=5;const rnd=()=>(sd=(sd*16807)%2147483647)/2147483647;
 const star=(cx,cy,R)=>{let s='';for(let k=0;k<10;k++){const r=k%2?R*.45:R,a=-Math.PI/2+k*Math.PI/5;s+=(cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)+' '}return s};
-const W=a=>`<text x="54" y="1283" font-family="Menbere" font-weight="400" font-size="108" textLength="500" lengthAdjust="spacingAndGlyphs" ${a}>እናሳምር!</text>`;
+const W=a=>`<text x="54" y="1283" font-family="Menbere" font-weight="400" font-size="108" textLength="500" lengthAdjust="spacingAndGlyphs" ${a}>ያቀላጥፉ!</text>`;
 const DEFS=`'''+defs+r'''`;
 // bottom wrap -> star. [group,index,reversed,pause after (hidden stretch behind the phone)]
 const SEQ=[['B',6,1],['F',3,1],['B',5,0,.07],['B',3,1],['F',2,1],['B',2,0,.07],['B',4,1],['F',1,1],['B',1,0,.06],['B',0,1],['F',0,1]];

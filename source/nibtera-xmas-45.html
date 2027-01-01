@@ -18,7 +18,7 @@ body>*{position:absolute}
 </style>
 <img class="scene" src="photo_xmas_45.png">
 <svg id="sv" style="left:0;top:0" width="1080" height="1350" viewBox="0 0 1122 1402.5"></svg>
-<div class="t">የበዓል ግብይታችንን በንብተራ ኦንላይን</div>
+<div class="t">የበዓል ግብይትዎን በንብተራ ኦንላይን</div>
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo.png"></div>
 
 <div class="ft" id="ft"></div>
@@ -35,7 +35,7 @@ const B=[
  'M712 457 C707 468 685 474 655 478','M279 780 C282 756 310 748 360 752','M890 738 C888 758 860 768 815 772'];
 const rd='stroke-linecap="round" stroke-linejoin="round" fill="none"';
 const Q=(S,a)=>S.map(x=>`<path d="${x}" ${rd} ${a}/>`).join('');
-const W=a=>`<text x="54" y="1283" font-family="Menbere" font-weight="400" font-size="108" textLength="500" lengthAdjust="spacingAndGlyphs" ${a}>እናሳምር!</text>`;
+const W=a=>`<text x="54" y="1283" font-family="Menbere" font-weight="400" font-size="108" textLength="500" lengthAdjust="spacingAndGlyphs" ${a}>ያቀላጥፉ!</text>`;
 const star=(cx,cy,R)=>{let s='';for(let k=0;k<10;k++){const r=k%2?R*.45:R,a=-Math.PI/2+k*Math.PI/5;s+=(cx+r*Math.cos(a)).toFixed(1)+','+(cy+r*Math.sin(a)).toFixed(1)+' '}return s};
 const str=S=>`<g filter="url(#g2)" opacity=".55">${Q(S,'stroke="#fdb913" stroke-width="22"')}</g><g filter="url(#g1)">${Q(S,'stroke="#f59a00" stroke-width="19"')}</g><g filter="url(#tin)">${Q(S,'stroke="#fffdf6" stroke-width="13.5"')}</g>`;
 sv.innerHTML=`<defs>
