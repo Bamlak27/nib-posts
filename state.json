@@ -2175,7 +2175,9 @@
     "nib-fb-cover-christmas": {
       "version": 1,
       "file": "posts/nib-fb-cover-christmas.jpg",
-      "note": "Existing FB cover (1702x630) with Christmas decor overlaid in code; original untouched. Source: /home/claude/xmas/gen.py (not in repo)"
+      "note": "Existing FB cover (1702x630) with Christmas decor overlaid in code; original untouched. Source: /home/claude/xmas/gen.py (not in repo)",
+      "telegram_msg": 427,
+      "sha": "c7919714a2007f0de6f952b13c06bc9feb658154"
     }
   },
   "standing_rules": [
