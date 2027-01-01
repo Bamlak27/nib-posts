@@ -2006,9 +2006,9 @@
   },
   "nibtera-xmas-story": {
    "status": "awaiting_review",
-   "version": 5,
+   "version": 6,
    "service": "NIBtera Online (holiday post 4:5)",
-   "headline": "የበዓል ግብይታችንን በንብተራ ኦንላይን እናሳምር!",
+   "headline": "የበዓል ግብይትዎን በንብተራ ኦንላይን ያቀላጥፉ!",
    "source": "source/nibtera-xmas-45.html",
    "compositor": "work/xmasstory/comp45.py then fg45.py (run from source/); render_story.py ... 1350",
    "file": "source/renders/nibtera-xmas-45.png",
@@ -2033,16 +2033,18 @@
     "v3 (Bamlak Dec 31): tagline ግብይትን -> ግብይታችንን",
     "v4 (Bamlak Dec 31): download line + store badges moved to open space top-left, badges stacked",
     "v5 (Bamlak Dec 31): removed download line and store badges; added ኦንላይን after ንብተራ",
-    "Dec 31: Bamlak approved the still v5 (\"It's great!\"), asked for animation + SFX"
+    "Dec 31: Bamlak approved the still v5 (\"It's great!\"), asked for animation + SFX",
+    "v6: tagline changed to የበዓል ግብይትዎን በንብተራ ኦንላይን ያቀላጥፉ! (still + animation)"
    ],
    "animation": {
-    "version": 1,
+    "version": 2,
     "file": "posts/nibtera-xmas-45-anim.mp4",
     "source": "source/anim45/ (prep.py, build.py, render.py, sfx.py) -> source/nibtera-xmas-45-anim.html",
     "spec": "10s 1080x1350 30fps, SFX only (no music)",
     "sfx": "recorded samples, Versilian Community Sample Library, CC0",
-    "telegram_message_id": 414
-   }
+    "telegram_message_id": 423
+   },
+   "telegram_still_v6_message_id": 422
   },
   "nib-newyear-2027": {
    "version": 2,
