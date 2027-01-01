@@ -2,8 +2,9 @@
 .scene{left:0;top:-40px;width:1254px;height:1254px}
 .wash{left:207px;top:60px;width:840px;height:330px;background:radial-gradient(closest-side,rgba(255,246,237,.6),rgba(255,246,237,0))}
 .c{left:0;right:0;text-align:center;font-family:NokiaB;line-height:1;white-space:nowrap}
-.h1{top:120px;font-size:87px;color:#81481d;-webkit-text-stroke:3.3px #81481d}
-.h2{top:206px;font-size:87px;color:#fdb913;-webkit-text-stroke:3.3px #fdb913;text-shadow:0 4px 0 #81481d,0 7px 14px rgba(80,40,8,.5)}
+.h1{top:114px;font-size:87px;color:#81481d;-webkit-text-stroke:3.3px #81481d}
+.h2{top:200px;font-size:87px;color:#fdb913;-webkit-text-stroke:3.3px #fdb913;text-shadow:0 4px 0 #81481d,0 7px 14px rgba(80,40,8,.5)}
+.t2{top:1031px;z-index:5}.t2 span{display:inline-block;background:#81481d;color:#fdb913;font-size:38px;-webkit-text-stroke:1.1px #fdb913;border-radius:999px;padding:7px 34px 10px;box-shadow:0 6px 14px rgba(60,28,6,.3)}
 .it{transform:translate(-50%,-50%);filter:drop-shadow(0 3px 3px rgba(50,24,6,.35)) drop-shadow(0 16px 16px rgba(50,24,6,.42))}
 .glow{width:270px;height:430px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(255,236,190,.6),rgba(255,236,190,0))}
 .ft{left:0;right:0;bottom:0;height:158px;background:#fdb913;box-shadow:0 -6px 18px rgba(60,28,6,.25)}
@@ -12,20 +13,22 @@
 <img class="scene" src="photo_genna_hands.png">
 <div class="wash"></div>
 <div class="lg"><img src="logo3.png"></div><div class="rl"><img src="nt_online_logo.png"></div>
-<div class="c h1">ለበዓልዎ እንዳሻዎ</div>
-<div class="c h2">መርጠው ይገበያዩ!</div>
+<div class="c h1">የበዓል ግብይትዎን</div>
+<div class="c h2">በዓሻዎ!</div>
+<div class="c t2"><span>የንብተራ ዓለም ሰፊ ነው!</span></div>
 <div id="row" style="left:0;top:0"></div>
 <div class="ft" id="ft"></div>
 <script>
 (async()=>{await document.fonts.load('100px NokiaB');
-// five services in one straight row, all standing on the same line just above her palms, equal gaps: [file, height]
-const B=984,GAP=34,CX=627,R=document.getElementById('row'),I=[];
-for(const[n,h]of[['phone',306],['pos',306],['card',138],['qr',330],['button',262]]){const e=new Image();e.src='gg_'+n+'.png';await e.decode();e.h=h;e.wd=h*e.naturalWidth/e.naturalHeight;e.n=n;I.push(e)}
+// five services in one straight row, all standing on the same line, level with her palms, equal gaps: [file, height]
+const B=1018,GAP=22,CX=627,R=document.getElementById('row'),I=[];
+for(const[n,h]of[['phone',290],['pos',290],['vcard',290],['qr',312],['button',248]]){const e=new Image();e.src='gg_'+n+'.png';await e.decode();e.h=h;e.wd=h*e.naturalWidth/e.naturalHeight;e.n=n;I.push(e)}
 let q=CX-(I.reduce((a,e)=>a+e.wd,0)+4*GAP)/2;
 for(const e of I){const cx=q+e.wd/2,cy=B-e.h/2;if(e.n=='phone'||e.n=='button'){const g=document.createElement('div');g.className='glow';g.style.cssText=`position:absolute;left:${cx}px;top:${cy}px`;R.appendChild(g)}
  e.className='it';e.style.cssText=`position:absolute;left:${cx}px;top:${cy}px;height:${e.h}px`;R.appendChild(e);q+=e.wd+GAP}
 const P=[['br_soc.png',78],['br_qr.png',70],['br_hot.png',64],['br_sig.png',138]],F=document.getElementById('ft'),M=52,els=[];
 for(const[n,h]of P){const e=new Image();e.src=n;await e.decode();e.style.height=h+'px';e.w=h*e.naturalWidth/e.naturalHeight;els.push(e)}
 const g=(1254-2*M-els.reduce((a,e)=>a+e.w,0))/3;let x=M;els.forEach((e,i)=>{e.style.left=x+'px';e.style.top=(i==3?6:(158-P[i][1])/2)+'px';F.appendChild(e);x+=e.w+g});
+document.body.dataset.ready='1';
 })();
 </script>
