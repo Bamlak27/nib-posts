@@ -60,7 +60,7 @@ qr=HEAD+'''<style>
 <div class="rl"><img src="nt_qr.png" style="height:66px"></div>
 <div class="nk r h0">የበዓል ሽያጭዎን</div>
 <div class="nk r h1">በንብ 'QR'</div>
-<div class="nk r h2">ያገበያዩ!</div>
+<div class="nk r h2">ያድርጉ!</div>
 <div class="nk r rib"><span>የ</span><span class="big">5%</span><span style="margin-left:16px">ጉርሻ ያግኙ!</span></div>
 <div class="fp ftp" id="ft"></div>
 <img src="sig_arc_yellow.png" style="position:absolute;left:896px;top:1080px;width:284px;filter:drop-shadow(0 2px 3px rgba(30,12,2,.6))">
