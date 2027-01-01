@@ -2057,6 +2057,96 @@
     "page_id": "PBT3TcwY6BRZdTCm",
     "page_number": 38
    }
+  },
+  "nibtera-genna-travel": {
+   "status": "awaiting_review",
+   "version": 1,
+   "size": 1654,
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 1",
+   "claude_chat": "Jan 1 2027, three Genna holiday posts (Online, QR, Remit)",
+   "feedback_log": [],
+   "file_note": "Telegram got the Canva pro export by URL (export host blocked from sandbox); repo holds the 1654 render",
+   "service": "NIBtera Online (Genna, bus tickets home)",
+   "headline": "የበዓል ጉዞዎን / በንብተራ ኦንላይን / ቀለል ያድርጉ!",
+   "model": "NIB Female Model 2",
+   "inspo": "https://www.pinterest.com/pin/389702174028521907/",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b374944-cc94-83ea-8017-50465e0f260a",
+   "source": "source/nibtera-genna-travel.html",
+   "file": "source/renders/nibtera-genna-travel.png",
+   "note": "Bus Tickets UI overlaid on her phone + floating phone (work/hol3); raw work/hol3/online_raw.png",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBn4zzKD9PWj3nV1",
+    "page_number": 39,
+    "asset": "MAHfXidl2yU"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 418,
+    "file_name": "0039-c4dc450c66924c21be1644cd47bb8551.png",
+    "file_size": 3020690
+   }
+  },
+  "nibtera-qr-treestall": {
+   "status": "awaiting_review",
+   "version": 1,
+   "size": 1654,
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 1",
+   "claude_chat": "Jan 1 2027, three Genna holiday posts (Online, QR, Remit)",
+   "feedback_log": [],
+   "file_note": "Telegram got the Canva pro export by URL (export host blocked from sandbox); repo holds the 1654 render",
+   "service": "NIBtera QR (Genna, merchant)",
+   "headline": "የበዓል ሽያጭዎን / በንብ 'QR' ያገበያዩ! / የ5% ጉርሻ ያግኙ!",
+   "model": "NIB Male Model 1",
+   "inspo": "https://www.pinterest.com/pin/719942690465840845/",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b374991-e0e8-83ea-8165-3857e01280ac",
+   "source": "source/nibtera-qr-treestall.html",
+   "file": "source/renders/nibtera-qr-treestall.png",
+   "note": "Exact stand art overlaid by SIFT homography; scene cropped x114-1254,y0-1140 and scaled 1.1 to hide the customer's face",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PBC58mr0Z5r8bhMK",
+    "page_number": 40,
+    "asset": "MAHfXlGBiOo"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 417,
+    "file_name": "0040-48287d99f2534358b25c6866913f404b.png",
+    "file_size": 3195032
+   }
+  },
+  "nibtera-remit-snowglobe": {
+   "status": "awaiting_review",
+   "version": 1,
+   "size": 1654,
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 1",
+   "claude_chat": "Jan 1 2027, three Genna holiday posts (Online, QR, Remit)",
+   "feedback_log": [],
+   "file_note": "Telegram got the Canva pro export by URL (export host blocked from sandbox); repo holds the 1654 render",
+   "service": "NIBtera Remit (Genna)",
+   "headline": "የበዓል ስጦታዎን / በንብተራ ሬሚት! / ከባሕር ማዶ በቅፅበት ይላኩ!",
+   "models": [
+    "NIB Male Model 2 (abroad, inside the snow globe)",
+    "NIB Female Model 1 (Addis, receiver)"
+   ],
+   "inspo": "https://www.pinterest.com/pin/1147714286324876555/",
+   "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3749ec-97c0-83ea-9fca-46d60cdb6315",
+   "source": "source/nibtera-remit-snowglobe.html",
+   "file": "source/renders/nibtera-remit-snowglobe.png",
+   "note": "Snowy North American street, no Paris",
+   "canva_page": {
+    "design": "DAHeodMOT5w",
+    "page_id": "PB2stQMQTrC8pCCm",
+    "page_number": 41,
+    "asset": "MAHfXuK8wOM"
+   },
+   "telegram": {
+    "chat_id": 6864763984,
+    "message_id": 419,
+    "file_name": "0041-a0ce32a9408a437f92c840cd6ecbd532.png",
+    "file_size": 3411355
+   }
   }
  },
  "standing_rules": [
@@ -2820,6 +2910,30 @@
    "bg": "cream with soft small honeycomb fading in from right (as approved Christmas post)",
    "footer": "yellow wave band, brown pieces, bee arc rising",
    "logos": "plain NIB left, plain NIBtera Online right"
+  },
+  "nibtera-genna-travel": {
+   "headline": "right, upper-middle: brown line, yellow line with brown shadow, brown pill",
+   "subject": "Female Model 2 left-centre, knees up, phone held out with Bus Tickets screen, suitcase + bag",
+   "support": "floating tilted phone with Bus Tickets UI right; download line + badges low centre-right",
+   "bg": "full photo, Genna living room, tree far left, plain cream wall right",
+   "footer": "full-width brown band, yellow pieces, yellow bee arc rising on the wall",
+   "logos": "NIB white pill left, NIBtera Online white pill right"
+  },
+  "nibtera-qr-treestall": {
+   "headline": "bottom-right, right-aligned: cream small line, yellow 'QR' line, cream line, yellow 5% pill",
+   "subject": "Male Model 1 waist-up left, holding QR stand out to a customer's phone (customer from behind, face hidden)",
+   "support": "none (QR first draft rule)",
+   "bg": "full photo, outdoor Christmas-tree stall, golden light, dark scrim bottom-right",
+   "footer": "floating brown rounded pill, yellow pieces, yellow bee arc above",
+   "logos": "NIB white pill left, NIBtera QR white pill right"
+  },
+  "nibtera-remit-snowglobe": {
+   "headline": "top-left stacked: brown line, yellow line with brown shadow, brown pill",
+   "subject": "Female Model 1 right holding a snow globe with Male Model 2 inside, dollar bills floating out",
+   "support": "download line + badges centred low on her lap",
+   "bg": "full photo, warm Addis living room, tree, jebena, candles",
+   "footer": "full-width cream band, brown pieces, brown bee arc with cream glow",
+   "logos": "NIB white pill left, NIBtera Remit white pill right"
   }
  },
  "feedback_log": [
