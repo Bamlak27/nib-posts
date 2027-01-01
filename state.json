@@ -1977,14 +1977,14 @@
   },
   "nib-genna-gift": {
    "status": "awaiting_review",
-   "version": 3,
-   "service": "Genna holiday shopping: all NIB digital payment channels (NIBtera Online app, NIB debit card, NIBtera POS, NIBtera QR, NIBtera USSD)",
-   "headline": "ለበዓልዎ እንዳሻዎ / መርጠው ይገበያዩ!",
+   "version": 4,
+   "service": "Genna holiday shopping: NIBtera Online app, NIBtera POS, NIB Virtual Card, NIBtera QR, NIBtera USSD",
+   "headline": "የበዓል ግብይትዎን / በዓሻዎ! + የንብተራ ዓለም ሰፊ ነው!",
    "source": "source/nib-genna-gift.html",
    "file": "source/renders/nib-genna-gift.png",
-   "model": "NIB Female Model 1",
+   "model": "NIB Female Model 8",
    "inspo": "https://www.pinterest.com/pin/1072278992546731572/ (woman offering a gift box, Christmas trees in corners)",
-   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 4 (face regenerated from original Female Model 1 photos: work/gennagift/scene_v4.png)",
+   "image_tool": "ChatGPT GPT-6 High (ChatGPT mode), image 5 (Female Model 8: work/gennagift/scene_v5.png)",
    "image_chat_url": "https://chatgpt.com/g/g-p-6a6876cd004881919bc49a9a10ecb01e-nib-visuals/c/6b3607d8-6ed0-83ea-9f91-cd34781098ef",
    "compositor": "work/gennagift/items.py builds the item cut-outs (source/gg_*.png); placed in a row by source/nib-genna-gift.html",
    "claude_chat": "Dec 31 2026, Genna gift box of payment channels with Female Model 1",
@@ -1994,15 +1994,17 @@
     "page_number": 35
    },
    "telegram": {
-    "message_id": 408,
-    "file_name": "0035-7e6a90c865bb456c920f6cf8dd452a15.png",
-    "file_size": 2538047,
-    "note": "Canva export URL; v1 msg 406, v2 msg 407"
+    "message_id": 424,
+    "file_name": "0035-d751b62693f941c08ad6c51e5525feda.png",
+    "file_size": 2386059,
+    "note": "Canva export URL; v1 406, v2 407, v3 408"
    },
    "feedback_log": [
     "v2 (Bamlak Dec 31): new tagline; no gift box, hands open; five services in a straight row hand to hand with space; USSD interface on button phone; no download line/badges; no mini trees; ornaments on the bare wall; 'Pretty woman hands' style hands",
-    "v3 (Bamlak Dec 31): QR stand bigger, button phone smaller (not the same size); face had drifted, regenerate from the original photos; five items lower and tighter so they don't crowd her face"
-   ]
+    "v3 (Bamlak Dec 31): QR stand bigger, button phone smaller (not the same size); face had drifted, regenerate from the original photos; five items lower and tighter so they don't crowd her face",
+    "v4 (Bamlak Jan 1): Female Model 8; headline የበዓል ግብይትዎን በዓሻዎ!; middle card replaced by phone with Virtual Card interface; items closer and lower, level with her hands; second tagline below the items የንብተራ ዓለም ሰፊ ነው!"
+   ],
+   "render_note": "render with source/render_ready.py (waits for all images)"
   },
   "nibtera-xmas-story": {
    "status": "awaiting_review",
@@ -2908,8 +2910,8 @@
   },
   "nib-genna-gift": {
    "headline": "top-centre, two lines: brown, then yellow with brown shadow",
-   "subject": "Female Model 1 centred waist-up, both arms open, palms up",
-   "support": "five services in one straight row standing on one line just above her palms, tight equal gaps, true relative sizes: phone, POS, card, QR stand (largest), USSD phone (smallest)",
+   "subject": "Female Model 8 centred waist-up, both arms open, palms up",
+   "support": "five services in a tight row at palm level: phone, POS, Virtual Card phone, QR stand, USSD phone; brown pill with second tagline under them",
    "bg": "full photo, Genna living room: garland, hanging ornaments, sefed on wall, big tree right, mesob, candles, gifts",
    "footer": "tall full-width yellow band, brown pieces, full bee line inside the band",
    "logos": "NIB white pill left, NIBtera Online white pill right"
